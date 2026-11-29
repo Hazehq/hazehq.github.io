@@ -1037,7 +1037,9 @@ window.FLED_COMMANDS = [
   "description": "Set up join-to-create voice channels",
   "syntax": ",voicemaster",
   "permissions": "manage_guild",
-  "aliases": []
+  "aliases": [
+   "vm"
+  ]
  },
  {
   "name": "voicemaster off",
