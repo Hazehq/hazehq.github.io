@@ -1396,6 +1396,17 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "automation",
+  "category": "Automation",
+  "description": "Set up the help desk, suggestions and update posts",
+  "syntax": ",automation",
+  "permissions": "manage_guild",
+  "aliases": [
+   "automations",
+   "auto"
+  ]
+ },
+ {
   "name": "afk",
   "category": "Utility",
   "description": "Set an AFK status that's shown when people ping you",
