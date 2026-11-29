@@ -110,9 +110,17 @@ window.FLED_COMMANDS = [
  {
   "name": "ban",
   "category": "Moderation",
-  "description": "Ban a member, or anyone by their ID even if they left",
+  "description": "Ban someone, optionally for a while (e.g. 7d), even if they left",
   "syntax": ",ban <user> [reason]",
   "permissions": "ban_members",
+  "aliases": []
+ },
+ {
+  "name": "case",
+  "category": "Moderation",
+  "description": "Look up a moderation case by its number",
+  "syntax": ",case <number>",
+  "permissions": "moderate_members",
   "aliases": []
  },
  {
@@ -137,6 +145,25 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "history",
+  "category": "Moderation",
+  "description": "See every moderation case for someone",
+  "syntax": ",history <user>",
+  "permissions": "moderate_members",
+  "aliases": [
+   "modlogs",
+   "cases"
+  ]
+ },
+ {
+  "name": "jail",
+  "category": "Moderation",
+  "description": "Lock a member in the jail channel, optionally for a while (e.g. 1h)",
+  "syntax": ",jail <member> [reason]",
+  "permissions": "moderate_members",
+  "aliases": []
+ },
+ {
   "name": "kick",
   "category": "Moderation",
   "description": "Kick a member",
@@ -150,6 +177,14 @@ window.FLED_COMMANDS = [
   "description": "Stop everyone from talking in a channel",
   "syntax": ",lock [channel]",
   "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
+  "name": "lockdown",
+  "category": "Moderation",
+  "description": "Stop everyone from talking in every channel",
+  "syntax": ",lockdown [reason]",
+  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -174,6 +209,14 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "reason",
+  "category": "Moderation",
+  "description": "Change the reason on a moderation case",
+  "syntax": ",reason <number> <text>",
+  "permissions": "moderate_members",
+  "aliases": []
+ },
+ {
   "name": "role",
   "category": "Moderation",
   "description": "Give or take away a role from a member",
@@ -184,6 +227,14 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "setup",
+  "category": "Moderation",
+  "description": "Create the jail role, jail channel and log channels",
+  "syntax": ",setup",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "slowmode",
   "category": "Moderation",
   "description": "Set the channel's slowmode in seconds (0 to turn off)",
@@ -192,6 +243,14 @@ window.FLED_COMMANDS = [
   "aliases": [
    "slow"
   ]
+ },
+ {
+  "name": "softban",
+  "category": "Moderation",
+  "description": "Ban and instantly unban someone to wipe their recent messages",
+  "syntax": ",softban <member> [reason]",
+  "permissions": "ban_members",
+  "aliases": []
  },
  {
   "name": "timeout",
@@ -213,11 +272,27 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "unjail",
+  "category": "Moderation",
+  "description": "Let a member out of jail and give their roles back",
+  "syntax": ",unjail <member> [reason]",
+  "permissions": "moderate_members",
+  "aliases": []
+ },
+ {
   "name": "unlock",
   "category": "Moderation",
   "description": "Let everyone talk in a channel again",
   "syntax": ",unlock [channel]",
   "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
+  "name": "unlockdown",
+  "category": "Moderation",
+  "description": "End a lockdown and unlock the channels it locked",
+  "syntax": ",unlockdown",
+  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -290,6 +365,78 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "antiraid",
+  "category": "Security",
+  "description": "Stop raids: mass joins, new accounts and bait channels",
+  "syntax": ",antiraid",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid action",
+  "category": "Security",
+  "description": "What happens to accounts antiraid catches",
+  "syntax": ",antiraid action <action>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid age",
+  "category": "Security",
+  "description": "Catch accounts younger than this many days (0 turns it off)",
+  "syntax": ",antiraid age <days>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid avatar",
+  "category": "Security",
+  "description": "Catch accounts with no profile picture",
+  "syntax": ",antiraid avatar <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid clean",
+  "category": "Security",
+  "description": "Kick or ban everyone who joined recently (e.g. 10m)",
+  "syntax": ",antiraid clean <within> [action]",
+  "permissions": "administrator",
+  "aliases": []
+ },
+ {
+  "name": "antiraid honeypot",
+  "category": "Security",
+  "description": "Set a bait channel: anyone who posts there is softbanned",
+  "syntax": ",antiraid honeypot [channel]",
+  "permissions": "administrator",
+  "aliases": []
+ },
+ {
+  "name": "antiraid joins",
+  "category": "Security",
+  "description": "How many joins in 10 seconds count as a raid",
+  "syntax": ",antiraid joins <amount>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid toggle",
+  "category": "Security",
+  "description": "Turn antiraid on or off",
+  "syntax": ",antiraid toggle <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "antiraid whitelist",
+  "category": "Security",
+  "description": "Let someone join once without antiraid catching them",
+  "syntax": ",antiraid whitelist <user>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "automod",
   "category": "Security",
   "description": "Automatically block invites, spam, mass pings and bad words",
@@ -334,6 +481,14 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Time out members who send messages too fast",
   "syntax": ",automod spam <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "dmnotices",
+  "category": "Settings",
+  "description": "Turn on or off the DMs members get when they're punished",
+  "syntax": ",dmnotices <state>",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -586,6 +741,38 @@ window.FLED_COMMANDS = [
    "lvl",
    "xp"
   ]
+ },
+ {
+  "name": "logs",
+  "category": "Logging",
+  "description": "Log messages, members, roles, channels and voice",
+  "syntax": ",logs",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "logs ignore",
+  "category": "Logging",
+  "description": "Stop or start logging a channel, category or member",
+  "syntax": ",logs ignore [channel] [member]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "logs off",
+  "category": "Logging",
+  "description": "Stop logging server events",
+  "syntax": ",logs off",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "logs set",
+  "category": "Logging",
+  "description": "Choose the channel server events are logged to",
+  "syntax": ",logs set <channel>",
+  "permissions": "manage_guild",
+  "aliases": []
  },
  {
   "name": "afk",

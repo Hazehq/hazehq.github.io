@@ -30,18 +30,20 @@
     <p>This policy explains what the Fled Discord bot ("Fled", "we") stores about you and your server, why, and how to have it removed. By adding Fled to a server or using its commands, you agree to this policy.</p>
 
     <h2>What we store</h2>
-    <p><b>About servers</b> (only what server staff set up): the server's ID and its Fled settings, such as the prefix, log, welcome and level-up channels, welcome, goodbye and level-up messages, autorole and level roles, automod settings and blocked words, and antinuke settings.</p>
+    <p><b>About servers</b> (only what server staff set up): the server's ID and its Fled settings, such as the prefix, log, jail, welcome and level-up channels, welcome, goodbye and level-up messages, autorole, jail and level roles, automod settings and blocked words, and antinuke and antiraid settings. During a lockdown we also remember which channels were locked, so they can be unlocked again.</p>
     <p><b>About members</b>, linked to their Discord user ID:</p>
     <ul>
-      <li><b>Warnings</b> given by moderators, including the reason, the moderator's ID and when it happened.</li>
+      <li><b>Warnings and moderation cases</b> (bans, kicks, timeouts, jails and so on), including the action, reason, length, the moderator's ID and when it happened.</li>
+      <li><b>Jail and temporary bans</b>: while you're jailed, the roles you had (so they can be given back), and when a temporary ban or jail ends.</li>
       <li><b>XP</b> earned by chatting, used for levels, rank cards and the leaderboard.</li>
       <li><b>AFK status</b> and the reason you gave, while you're AFK.</li>
-      <li><b>Antinuke trusted list</b>: members the server owner has marked as trusted.</li>
+      <li><b>Antinuke trusted list and antiraid whitelist</b>: members staff have marked as trusted or allowed to join.</li>
     </ul>
 
     <h2>Messages</h2>
     <p>Fled reads messages in channels it can see so it can respond to commands, run automod, award XP and handle AFK. Message content is processed as it arrives and is <b>not saved</b> to our database. For the <code>snipe</code> and <code>editsnipe</code> commands, Fled keeps only the most recently deleted or edited message in each channel in temporary memory. It's never written to disk and is gone whenever the bot restarts.</p>
-    <p>When automod removes a message or a moderation action happens, a record may be posted in the server's own mod log channel, if staff set one up. That post lives in the server, not with us.</p>
+    <p>If a server turns on logging, Fled posts events such as deleted and edited messages (including their text), joins, leaves, role changes and voice activity to that server's own log channel. Moderation actions and automod removals can also be posted to its mod log channel. Those posts live in the server, not with us, and the server's staff control them.</p>
+    <p>When you're banned, kicked, timed out, jailed or warned, Fled may DM you the reason, unless the server turned that off.</p>
 
     <h2>What we don't do</h2>
     <ul>
@@ -55,8 +57,8 @@
 
     <h2>How long we keep it, and deleting it</h2>
     <ul>
-      <li>When Fled is <b>removed from a server</b>, that server's settings, warnings, XP, level roles and trusted list are <b>deleted automatically</b>.</li>
-      <li>Moderators can delete warnings with <code>,delwarn</code> or <code>,clearwarns</code>, and reset XP with <code>,levels reset</code>.</li>
+      <li>When Fled is <b>removed from a server</b>, that server's settings, warnings, cases, XP, level roles, jail records, temporary bans and trusted lists are <b>deleted automatically</b>.</li>
+      <li>Moderators can delete warnings with <code>,delwarn</code> or <code>,clearwarns</code>, and reset XP with <code>,levels reset</code>. Jail records are removed when someone is unjailed.</li>
       <li>Your AFK status is removed the next time you send a message.</li>
       <li>To ask for any other data about you to be deleted<span data-support-wrap>, contact us in our <a data-support href="#" target="_blank" rel="noopener">support server</a></span>. We'll handle it within 30 days.</li>
     </ul>
