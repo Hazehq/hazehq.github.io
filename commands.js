@@ -952,6 +952,16 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "vc ban",
+  "category": "VoiceMaster",
+  "description": "Kick someone out and stop them rejoining",
+  "syntax": ",vc ban <member>",
+  "permissions": "None",
+  "aliases": [
+   "reject"
+  ]
+ },
+ {
   "name": "vc claim",
   "category": "VoiceMaster",
   "description": "Take over a channel whose owner left",
@@ -960,12 +970,14 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "vc hide",
+  "name": "vc disconnect",
   "category": "VoiceMaster",
-  "description": "Hide your channel from the channel list",
-  "syntax": ",vc hide",
+  "description": "Disconnect someone from your channel",
+  "syntax": ",vc disconnect <member>",
   "permissions": "None",
-  "aliases": []
+  "aliases": [
+   "kick"
+  ]
  },
  {
   "name": "vc limit",
@@ -984,14 +996,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "vc name",
-  "category": "VoiceMaster",
-  "description": "Rename your channel",
-  "syntax": ",vc name <name>",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "vc permit",
   "category": "VoiceMaster",
   "description": "Let someone join even when locked",
@@ -1000,26 +1004,20 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "vc reject",
+  "name": "vc rename",
   "category": "VoiceMaster",
-  "description": "Kick someone out and stop them rejoining",
-  "syntax": ",vc reject <member>",
+  "description": "Rename your channel",
+  "syntax": ",vc rename <name>",
   "permissions": "None",
-  "aliases": []
+  "aliases": [
+   "name"
+  ]
  },
  {
   "name": "vc transfer",
   "category": "VoiceMaster",
-  "description": "Give your channel to someone else in it",
+  "description": "Give your channel to someone in it",
   "syntax": ",vc transfer <member>",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "vc unhide",
-  "category": "VoiceMaster",
-  "description": "Show your channel in the channel list again",
-  "syntax": ",vc unhide",
   "permissions": "None",
   "aliases": []
  },
@@ -1046,6 +1044,14 @@ window.FLED_COMMANDS = [
   "category": "VoiceMaster",
   "description": "Turn VoiceMaster off",
   "syntax": ",voicemaster off",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "voicemaster panel",
+  "category": "VoiceMaster",
+  "description": "Post the VoiceMaster button panel here",
+  "syntax": ",voicemaster panel",
   "permissions": "manage_guild",
   "aliases": []
  },
