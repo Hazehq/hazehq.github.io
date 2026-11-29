@@ -335,34 +335,36 @@ window.FLED_COMMANDS = [
  {
   "name": "antinuke limit",
   "category": "Security",
-  "description": "How many actions in a minute count as nuking (owner only)",
+  "description": "How many actions in a minute count as nuking (antinuke admins)",
   "syntax": ",antinuke limit <actions>",
-  "permissions": "Server owner",
+  "permissions": "Antinuke admin",
   "aliases": []
  },
  {
   "name": "antinuke punishment",
   "category": "Security",
-  "description": "Choose what happens to someone caught nuking (owner only)",
+  "description": "Choose what happens to someone caught nuking (antinuke admins)",
   "syntax": ",antinuke punishment <punishment>",
-  "permissions": "Server owner",
+  "permissions": "Antinuke admin",
   "aliases": []
  },
  {
   "name": "antinuke toggle",
   "category": "Security",
-  "description": "Turn antinuke on or off (owner only)",
+  "description": "Turn antinuke on or off (antinuke admins)",
   "syntax": ",antinuke toggle <state>",
-  "permissions": "Server owner",
+  "permissions": "Antinuke admin",
   "aliases": []
  },
  {
   "name": "antinuke trust",
   "category": "Security",
-  "description": "Trust or untrust a member so antinuke ignores them (owner only)",
+  "description": "Make someone an antinuke admin, or remove them (owner only)",
   "syntax": ",antinuke trust <member>",
   "permissions": "Server owner",
-  "aliases": []
+  "aliases": [
+   "admin"
+  ]
  },
  {
   "name": "antiraid",
