@@ -1056,6 +1056,191 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "balance",
+  "category": "Economy",
+  "description": "See your wallet and bank",
+  "syntax": ",balance [member]",
+  "permissions": "None",
+  "aliases": [
+   "bal",
+   "wallet"
+  ]
+ },
+ {
+  "name": "bet",
+  "category": "Economy",
+  "description": "Bet on a coin flip: double or nothing",
+  "syntax": ",bet <amount> [side]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "blackjack",
+  "category": "Economy",
+  "description": "Play blackjack against Flew",
+  "syntax": ",blackjack <amount>",
+  "permissions": "None",
+  "aliases": [
+   "bj"
+  ]
+ },
+ {
+  "name": "buy",
+  "category": "Economy",
+  "description": "Buy a role from the shop",
+  "syntax": ",buy <item>",
+  "permissions": "None",
+  "aliases": [
+   "purchase"
+  ]
+ },
+ {
+  "name": "daily",
+  "category": "Economy",
+  "description": "Claim your daily reward (streaks pay more)",
+  "syntax": ",daily",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "deposit",
+  "category": "Economy",
+  "description": "Move money from your wallet to your bank (safe from robbers)",
+  "syntax": ",deposit <amount>",
+  "permissions": "None",
+  "aliases": [
+   "dep"
+  ]
+ },
+ {
+  "name": "economy",
+  "category": "Economy",
+  "description": "Economy settings and admin tools",
+  "syntax": ",economy",
+  "permissions": "manage_guild",
+  "aliases": [
+   "eco"
+  ]
+ },
+ {
+  "name": "economy currency",
+  "category": "Economy",
+  "description": "Change the currency symbol or name (e.g. 💎 or coins)",
+  "syntax": ",economy currency <symbol>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "economy give",
+  "category": "Economy",
+  "description": "Add money to someone's wallet",
+  "syntax": ",economy give <member> <amount>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "economy reset",
+  "category": "Economy",
+  "description": "Reset someone's wallet, bank and streak to zero",
+  "syntax": ",economy reset <member>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "economy take",
+  "category": "Economy",
+  "description": "Remove money from someone's wallet",
+  "syntax": ",economy take <member> <amount>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "pay",
+  "category": "Economy",
+  "description": "Give someone money from your wallet",
+  "syntax": ",pay <member> <amount>",
+  "permissions": "None",
+  "aliases": [
+   "give",
+   "send"
+  ]
+ },
+ {
+  "name": "richest",
+  "category": "Economy",
+  "description": "See the richest members",
+  "syntax": ",richest",
+  "permissions": "None",
+  "aliases": [
+   "rich",
+   "baltop"
+  ]
+ },
+ {
+  "name": "rob",
+  "category": "Economy",
+  "description": "Try to rob someone's wallet (risky, every 2 hours)",
+  "syntax": ",rob <member>",
+  "permissions": "None",
+  "aliases": [
+   "steal"
+  ]
+ },
+ {
+  "name": "shop",
+  "category": "Economy",
+  "description": "See the roles you can buy",
+  "syntax": ",shop",
+  "permissions": "None",
+  "aliases": [
+   "store"
+  ]
+ },
+ {
+  "name": "shop add",
+  "category": "Economy",
+  "description": "Sell a role in the shop",
+  "syntax": ",shop add <price> <role> [description]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "shop remove",
+  "category": "Economy",
+  "description": "Take an item out of the shop",
+  "syntax": ",shop remove <item>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "slots",
+  "category": "Economy",
+  "description": "Spin the slot machine",
+  "syntax": ",slots <amount>",
+  "permissions": "None",
+  "aliases": [
+   "slot"
+  ]
+ },
+ {
+  "name": "withdraw",
+  "category": "Economy",
+  "description": "Move money from your bank to your wallet",
+  "syntax": ",withdraw <amount>",
+  "permissions": "None",
+  "aliases": [
+   "with"
+  ]
+ },
+ {
+  "name": "work",
+  "category": "Economy",
+  "description": "Work a shift for some cash (once an hour)",
+  "syntax": ",work",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "leaderboard",
   "category": "Levels",
   "description": "Show the most active members",
