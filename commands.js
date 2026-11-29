@@ -1370,6 +1370,32 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "verification",
+  "category": "Verification",
+  "description": "Set up member verification",
+  "syntax": ",verification",
+  "permissions": "manage_guild",
+  "aliases": [
+   "verify"
+  ]
+ },
+ {
+  "name": "embed",
+  "category": "Embeds",
+  "description": "Design an embed and post it",
+  "syntax": ",embed",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "embed edit",
+  "category": "Embeds",
+  "description": "Load one of my embeds back into the builder to change it",
+  "syntax": ",embed edit <link>",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
   "name": "afk",
   "category": "Utility",
   "description": "Set an AFK status that's shown when people ping you",
