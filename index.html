@@ -13,14 +13,14 @@
 <meta property="og:image" content="https://hihiimheres.github.io/Fled/img/banner.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=7fdbea92">
+<link rel="stylesheet" href="style.css?v=ffe88a3b">
 <script src="config.js?v=bdb26615"></script>
 <script src="site.js?v=2afe13a2" defer></script>
 </head>
 <body>
 <div class="bar"><div class="wrap">
-  <div class="dot">✦</div><b>New:</b><span>antiraid, jail, lockdown, cases and server logs.</span>
-  <a href="commands.html#security">See what's new ›</a>
+  <div class="dot">✦</div><b>New:</b><span>tickets, giveaways, VoiceMaster, starboard and auto-responders.</span>
+  <a href="commands.html#tickets">See what's new ›</a>
 </div></div>
 <header class="wrap top">
   <a class="logo" href="index.html"><img src="img/logo.png" alt="">Fled</a>
@@ -50,7 +50,7 @@
     <div class="chip"><i>📜</i>server logs</div>
   </div>
 </section>
-<div class="wrap stats reveal"><span><b id="stat-cmds">90+</b> commands</span><span><b>9</b> categories</span><span><b>Free</b> forever</span></div>
+<div class="wrap stats reveal"><span><b id="stat-cmds">90+</b> commands</span><span><b id="stat-cats">13</b> categories</span><span><b>Free</b> forever</span></div>
 
 <svg class="arc" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
   <path d="M0 110 Q600 -40 1200 110" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="1 7"/>
@@ -116,12 +116,15 @@
   <div class="head reveal"><div class="badge">✦</div><h2><span class="tint">Plenty</span> more <span class="tint">built in</span></h2>
     <p>The everyday stuff, handled, so you don't need five other bots.</p></div>
   <div class="features">
+    <div class="feature reveal"><i>🎫</i><h4>Tickets</h4><p>A button opens a private channel with staff. Transcripts are saved when it closes.</p></div>
+    <div class="feature reveal"><i>🎉</i><h4>Giveaways</h4><p>Members enter with a button, winners are picked automatically, and you can reroll.</p></div>
+    <div class="feature reveal"><i>🔊</i><h4>VoiceMaster</h4><p>Join one channel to get your own voice channel you can lock, rename and limit.</p></div>
+    <div class="feature reveal"><i>⭐</i><h4>Starboard</h4><p>Messages that get enough stars are reposted to a highlights channel.</p></div>
+    <div class="feature reveal"><i>💬</i><h4>Auto-responders</h4><p>Reply automatically to words or phrases, and keep sticky messages at the bottom.</p></div>
+    <div class="feature reveal"><i>💖</i><h4>Booster perks</h4><p>Thank boosters automatically and let them make their own colored role.</p></div>
     <div class="feature reveal"><i>📜</i><h4>Server logs</h4><p>Deleted and edited messages, joins, role changes, bans and voice activity.</p></div>
     <div class="feature reveal"><i>👋</i><h4>Welcome &amp; goodbye</h4><p>Custom messages with placeholders for the member, server and member count.</p></div>
-    <div class="feature reveal"><i>🚨</i><h4>Lockdown</h4><p>Lock every channel at once during a raid, then unlock exactly what was locked.</p></div>
-    <div class="feature reveal"><i>💤</i><h4>AFK</h4><p>Tell people you're away; Fled lets anyone who pings you know.</p></div>
-    <div class="feature reveal"><i>🔍</i><h4>Snipe</h4><p>See the last deleted or edited message in a channel.</p></div>
-    <div class="feature reveal"><i>⚙️</i><h4>Custom prefix</h4><p>Pick your own prefix, or just use slash commands.</p></div>
+    <div class="feature reveal"><i>⚙️</i><h4>Command control</h4><p>Turn commands off, ignore channels, or pick your own prefix.</p></div>
   </div>
   <div class="divider reveal"><span><span class="tint" id="stat-cmds-2">90+</span> commands</span></div>
   <div class="more reveal" style="margin-top:0"><a class="btn" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> All commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
@@ -135,9 +138,12 @@
   </div>
 </section>
 </main>
-<script src="commands.js?v=06634103"></script>
+<script src="commands.js?v=86193294"></script>
 <script>
-  if (window.FLED_COMMANDS) for (const id of ["stat-cmds", "stat-cmds-2"]) document.getElementById(id).textContent = window.FLED_COMMANDS.length;
+  if (window.FLED_COMMANDS) {
+    for (const id of ["stat-cmds", "stat-cmds-2"]) document.getElementById(id).textContent = window.FLED_COMMANDS.length;
+    document.getElementById("stat-cats").textContent = new Set(window.FLED_COMMANDS.map((c) => c.category)).size;
+  }
 </script>
 <footer>
   <div class="wrap foot">

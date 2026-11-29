@@ -13,14 +13,14 @@
 <meta property="og:image" content="https://hihiimheres.github.io/Fled/img/banner.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=7fdbea92">
+<link rel="stylesheet" href="style.css?v=ffe88a3b">
 <script src="config.js?v=bdb26615"></script>
 <script src="site.js?v=2afe13a2" defer></script>
 </head>
 <body>
 <div class="bar"><div class="wrap">
-  <div class="dot">✦</div><b>New:</b><span>antiraid, jail, lockdown, cases and server logs.</span>
-  <a href="commands.html#security">See what's new ›</a>
+  <div class="dot">✦</div><b>New:</b><span>tickets, giveaways, VoiceMaster, starboard and auto-responders.</span>
+  <a href="commands.html#tickets">See what's new ›</a>
 </div></div>
 <header class="wrap top">
   <a class="logo" href="index.html"><img src="img/logo.png" alt="">Fled</a>
@@ -38,7 +38,7 @@
     <p>This policy explains what the Fled Discord bot ("Fled", "we") stores about you and your server, why, and how to have it removed. By adding Fled to a server or using its commands, you agree to this policy.</p>
 
     <h2>What we store</h2>
-    <p><b>About servers</b> (only what server staff set up): the server's ID and its Fled settings, such as the prefix, log, jail, welcome and level-up channels, welcome, goodbye and level-up messages, autorole, jail and level roles, automod settings and blocked words, and antinuke and antiraid settings. During a lockdown we also remember which channels were locked, so they can be unlocked again.</p>
+    <p><b>About servers</b> (only what server staff set up): the server's ID and its Fled settings, such as auto-responder and sticky message text, starboard and VoiceMaster channels, disabled commands, the prefix, log, jail, welcome and level-up channels, welcome, goodbye and level-up messages, autorole, jail and level roles, automod settings and blocked words, and antinuke and antiraid settings. During a lockdown we also remember which channels were locked, so they can be unlocked again.</p>
     <p><b>About members</b>, linked to their Discord user ID:</p>
     <ul>
       <li><b>Warnings and moderation cases</b> (bans, kicks, timeouts, jails and so on), including the action, reason, length, the moderator's ID and when it happened.</li>
@@ -46,6 +46,9 @@
       <li><b>XP</b> earned by chatting, used for levels, rank cards and the leaderboard.</li>
       <li><b>AFK status</b> and the reason you gave, while you're AFK.</li>
       <li><b>Antinuke trusted list and antiraid whitelist</b>: members staff have marked as trusted or allowed to join.</li>
+      <li><b>Tickets</b>: who opened an open ticket and when. When a ticket closes, a transcript of it is posted to that server's own mod log channel and the record is deleted from our database.</li>
+      <li><b>Giveaways</b>: the giveaway details and the IDs of members who entered.</li>
+      <li><b>Booster roles and temporary voice channels</b>: which custom role or voice channel belongs to which member.</li>
     </ul>
 
     <h2>Messages</h2>
@@ -65,7 +68,7 @@
 
     <h2>How long we keep it, and deleting it</h2>
     <ul>
-      <li>When Fled is <b>removed from a server</b>, that server's settings, warnings, cases, XP, level roles, jail records, temporary bans and trusted lists are <b>deleted automatically</b>.</li>
+      <li>When Fled is <b>removed from a server</b>, that server's settings, warnings, cases, XP, level roles, jail records, temporary bans, trusted lists, tickets, giveaways, booster roles and every other record for it are <b>deleted automatically</b>.</li>
       <li>Moderators can delete warnings with <code>,delwarn</code> or <code>,clearwarns</code>, and reset XP with <code>,levels reset</code>. Jail records are removed when someone is unjailed.</li>
       <li>Your AFK status is removed the next time you send a message.</li>
       <li>To ask for any other data about you to be deleted<span data-support-wrap>, contact us in our <a data-support href="#" target="_blank" rel="noopener">support server</a></span>. We'll handle it within 30 days.</li>

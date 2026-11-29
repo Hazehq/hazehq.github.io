@@ -150,6 +150,7 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 
 /* commands page */
 .cmd-layout { display: grid; grid-template-columns: 220px 1fr; gap: 28px; padding: 40px 0 20px; }
+.cmd-layout > * { min-width: 0; }
 .side { position: sticky; top: 20px; align-self: start; display: flex; flex-direction: column; gap: 4px; }
 .side button { text-align: left; background: none; border: 1px solid transparent; color: var(--muted); padding: 9px 12px; border-radius: 12px; font: 700 14.5px "Jakarta", sans-serif; cursor: pointer; display: flex; justify-content: space-between; }
 .side button:hover { color: var(--text); background: rgba(255,255,255,.03); }

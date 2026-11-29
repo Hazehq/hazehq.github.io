@@ -33,7 +33,7 @@ window.FLED_COMMANDS = [
  {
   "name": "help",
   "category": "Information",
-  "description": "Show all commands, or details for one",
+  "description": "Get the command list, or details for one command",
   "syntax": ",help [command]",
   "permissions": "None",
   "aliases": []
@@ -485,6 +485,38 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "command",
+  "category": "Settings",
+  "description": "Turn commands off or on in this server",
+  "syntax": ",command",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "command disable",
+  "category": "Settings",
+  "description": "Turn a command off for everyone but admins",
+  "syntax": ",command disable <name>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "command enable",
+  "category": "Settings",
+  "description": "Turn a command back on",
+  "syntax": ",command enable <name>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "command ignore",
+  "category": "Settings",
+  "description": "Make Fled ignore commands in a channel (run again to undo)",
+  "syntax": ",command ignore <channel>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "dmnotices",
   "category": "Settings",
   "description": "Turn on or off the DMs members get when they're punished",
@@ -654,6 +686,364 @@ window.FLED_COMMANDS = [
    "buttonroles",
    "rp"
   ]
+ },
+ {
+  "name": "ticket",
+  "category": "Tickets",
+  "description": "Tickets: private channels between members and staff",
+  "syntax": ",ticket",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "ticket add",
+  "category": "Tickets",
+  "description": "Add someone to this ticket",
+  "syntax": ",ticket add <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "ticket close",
+  "category": "Tickets",
+  "description": "Close the ticket you're in",
+  "syntax": ",ticket close [reason]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "ticket panel",
+  "category": "Tickets",
+  "description": "Post a ticket panel members can use to contact staff",
+  "syntax": ",ticket panel [channel]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "ticket remove",
+  "category": "Tickets",
+  "description": "Remove someone from this ticket",
+  "syntax": ",ticket remove <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "ticket staff",
+  "category": "Tickets",
+  "description": "Choose the staff role that can see every ticket",
+  "syntax": ",ticket staff <role>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "giveaway",
+  "category": "Giveaways",
+  "description": "Run giveaways",
+  "syntax": ",giveaway",
+  "permissions": "manage_guild",
+  "aliases": [
+   "gw"
+  ]
+ },
+ {
+  "name": "giveaway end",
+  "category": "Giveaways",
+  "description": "End a giveaway early and pick winners now",
+  "syntax": ",giveaway end <message>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "giveaway list",
+  "category": "Giveaways",
+  "description": "See the giveaways running in this server",
+  "syntax": ",giveaway list",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "giveaway reroll",
+  "category": "Giveaways",
+  "description": "Pick new winners for a giveaway that ended",
+  "syntax": ",giveaway reroll <message> [winners]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "giveaway start",
+  "category": "Giveaways",
+  "description": "Start a giveaway, e.g. 1d 1 Nitro",
+  "syntax": ",giveaway start <duration> [winners] <prize>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "autoresponder",
+  "category": "Community",
+  "description": "Auto-reply when someone says a word or phrase",
+  "syntax": ",autoresponder",
+  "permissions": "manage_guild",
+  "aliases": [
+   "ar"
+  ]
+ },
+ {
+  "name": "autoresponder add",
+  "category": "Community",
+  "description": "Add an auto-reply. Put multi-word triggers in quotes",
+  "syntax": ",autoresponder add <trigger> <response>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "autoresponder remove",
+  "category": "Community",
+  "description": "Remove an auto-reply",
+  "syntax": ",autoresponder remove <trigger>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost",
+  "category": "Community",
+  "description": "Thank members when they boost the server",
+  "syntax": ",boost",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost channel",
+  "category": "Community",
+  "description": "Choose where boost messages go (turns them on)",
+  "syntax": ",boost channel <channel>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost message",
+  "category": "Community",
+  "description": "Change the boost message",
+  "syntax": ",boost message <text>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost off",
+  "category": "Community",
+  "description": "Turn boost messages off",
+  "syntax": ",boost off",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost roles",
+  "category": "Community",
+  "description": "Let boosters make their own custom role",
+  "syntax": ",boost roles <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boost test",
+  "category": "Community",
+  "description": "Preview the boost message",
+  "syntax": ",boost test",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "boosterrole",
+  "category": "Community",
+  "description": "Boosters: make your own custom role",
+  "syntax": ",boosterrole",
+  "permissions": "None",
+  "aliases": [
+   "br"
+  ]
+ },
+ {
+  "name": "boosterrole create",
+  "category": "Community",
+  "description": "Create or update your booster role: a color and a name",
+  "syntax": ",boosterrole create <color> <name>",
+  "permissions": "Server booster",
+  "aliases": []
+ },
+ {
+  "name": "boosterrole delete",
+  "category": "Community",
+  "description": "Delete your booster role",
+  "syntax": ",boosterrole delete",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "starboard",
+  "category": "Community",
+  "description": "Repost popular messages to a highlights channel",
+  "syntax": ",starboard",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "starboard emoji",
+  "category": "Community",
+  "description": "Change the emoji that counts (default ⭐)",
+  "syntax": ",starboard emoji <emoji>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "starboard off",
+  "category": "Community",
+  "description": "Turn the starboard off",
+  "syntax": ",starboard off",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "starboard set",
+  "category": "Community",
+  "description": "Choose the starboard channel",
+  "syntax": ",starboard set <channel>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "starboard threshold",
+  "category": "Community",
+  "description": "How many reactions a message needs",
+  "syntax": ",starboard threshold <amount>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "sticky",
+  "category": "Community",
+  "description": "Keep a message at the bottom of a channel",
+  "syntax": ",sticky",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "sticky remove",
+  "category": "Community",
+  "description": "Remove this channel's sticky message",
+  "syntax": ",sticky remove",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "sticky set",
+  "category": "Community",
+  "description": "Set this channel's sticky message",
+  "syntax": ",sticky set <text>",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "vc",
+  "category": "VoiceMaster",
+  "description": "Control your VoiceMaster voice channel",
+  "syntax": ",vc",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc claim",
+  "category": "VoiceMaster",
+  "description": "Take over a channel whose owner left",
+  "syntax": ",vc claim",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc hide",
+  "category": "VoiceMaster",
+  "description": "Hide your channel from the channel list",
+  "syntax": ",vc hide",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc limit",
+  "category": "VoiceMaster",
+  "description": "Set how many people can join (0 = no limit)",
+  "syntax": ",vc limit <amount>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc lock",
+  "category": "VoiceMaster",
+  "description": "Stop anyone else joining your channel",
+  "syntax": ",vc lock",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc name",
+  "category": "VoiceMaster",
+  "description": "Rename your channel",
+  "syntax": ",vc name <name>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc permit",
+  "category": "VoiceMaster",
+  "description": "Let someone join even when locked",
+  "syntax": ",vc permit <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc reject",
+  "category": "VoiceMaster",
+  "description": "Kick someone out and stop them rejoining",
+  "syntax": ",vc reject <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc transfer",
+  "category": "VoiceMaster",
+  "description": "Give your channel to someone else in it",
+  "syntax": ",vc transfer <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc unhide",
+  "category": "VoiceMaster",
+  "description": "Show your channel in the channel list again",
+  "syntax": ",vc unhide",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "vc unlock",
+  "category": "VoiceMaster",
+  "description": "Let anyone join your channel again",
+  "syntax": ",vc unlock",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voicemaster",
+  "category": "VoiceMaster",
+  "description": "Set up join-to-create voice channels",
+  "syntax": ",voicemaster",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "voicemaster off",
+  "category": "VoiceMaster",
+  "description": "Turn VoiceMaster off",
+  "syntax": ",voicemaster off",
+  "permissions": "manage_guild",
+  "aliases": []
  },
  {
   "name": "leaderboard",
