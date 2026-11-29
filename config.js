@@ -3,7 +3,7 @@
 // SUPPORT_URL: an invite link to your support server (leave empty if you don't have one yet).
 window.FLED = {
   CLIENT_ID: "1576481652903907328",
-  SUPPORT_URL: "",
+  SUPPORT_URL: "https://discord.gg/RNNcrDqrH",
 };
 
 (function () {
