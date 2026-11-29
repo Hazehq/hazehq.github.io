@@ -497,6 +497,16 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "honeypot",
+  "category": "Security",
+  "description": "See, set or turn off the honeypot channel",
+  "syntax": ",honeypot [target]",
+  "permissions": "None",
+  "aliases": [
+   "trap"
+  ]
+ },
+ {
   "name": "command",
   "category": "Settings",
   "description": "Turn commands off or on in this server",
