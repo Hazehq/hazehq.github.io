@@ -1417,6 +1417,17 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "vanity",
+  "category": "Vanity",
+  "description": "Set up vanity roles for repping the server",
+  "syntax": ",vanity",
+  "permissions": "manage_guild",
+  "aliases": [
+   "rep",
+   "vanityroles"
+  ]
+ },
+ {
   "name": "administrators",
   "category": "Lookup",
   "description": "List members with Administrator",
