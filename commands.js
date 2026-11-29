@@ -523,7 +523,7 @@ window.FLED_COMMANDS = [
  {
   "name": "command ignore",
   "category": "Settings",
-  "description": "Make Flew ignore commands in a channel (run again to undo)",
+  "description": "Make haze ignore commands in a channel (run again to undo)",
   "syntax": ",command ignore <channel>",
   "permissions": "manage_guild",
   "aliases": []
@@ -1087,7 +1087,7 @@ window.FLED_COMMANDS = [
  {
   "name": "blackjack",
   "category": "Economy",
-  "description": "Play blackjack against Flew",
+  "description": "Play blackjack against haze",
   "syntax": ",blackjack <amount>",
   "permissions": "None",
   "aliases": [
