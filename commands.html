@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commands · Fled</title>
+<meta name="description" content="Every Fled command, with what it does, its syntax and an example.">
+<meta name="theme-color" content="#0c0808">
+<meta property="og:title" content="Commands · Fled">
+<meta property="og:description" content="Every Fled command, with what it does, its syntax and an example.">
+<meta property="og:image" content="img/banner.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Fled</a>
+  <nav class="links">
+    <a href="index.html#features">Features</a>
+    <a href="commands.html" class="on">Commands</a>
+    <a data-support href="#" target="_blank" rel="noopener">Support</a>
+    <a class="btn primary" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section>
+    <h2>Commands</h2>
+    <p class="sub">Use the <code>,</code> prefix or <code>/</code>. In syntax, <code>&lt;this&gt;</code> is required and <code>[this]</code> is optional.</p>
+    <div class="toolbar">
+      <input class="search" id="q" type="search" placeholder="Search commands…" aria-label="Search commands">
+    </div>
+    <div class="chips" id="chips"></div>
+    <div style="height:18px"></div>
+    <div class="cmds" id="list"></div>
+    <p class="empty" id="empty" hidden>No commands match that.</p>
+  </section>
+</main>
+<script src="commands.js"></script>
+<script>
+(function () {
+  const all = window.FLED_COMMANDS || [];
+  const cats = [...new Set(all.map((c) => c.category))];
+  let cat = (location.hash.slice(1) || "").toLowerCase();
+  if (!cats.some((c) => c.toLowerCase() === cat)) cat = "";
+  const chips = document.getElementById("chips"), list = document.getElementById("list");
+  const q = document.getElementById("q"), empty = document.getElementById("empty");
+  const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+  function drawChips() {
+    chips.innerHTML = ["All", ...cats].map((c) => {
+      const on = (c === "All" && !cat) || c.toLowerCase() === cat;
+      return `<button class="chip${on ? " on" : ""}" data-cat="${c === "All" ? "" : esc(c.toLowerCase())}">${esc(c)}</button>`;
+    }).join("");
+  }
+  function draw() {
+    const term = q.value.trim().toLowerCase();
+    const shown = all.filter((c) => (!cat || c.category.toLowerCase() === cat) &&
+      (!term || (c.name + " " + c.description + " " + c.aliases.join(" ")).toLowerCase().includes(term)));
+    list.innerHTML = shown.map((c) => `
+      <article class="cmd">
+        <div class="top"><span class="name">${esc(c.name)}</span><span class="cat">${esc(c.category)}</span></div>
+        <p>${esc(c.description)}</p>
+        <div class="syntax">${esc(c.syntax)}</div>
+        <div class="meta">Permissions: ${esc(c.permissions)}${c.aliases.length ? " · Aliases: " + esc(c.aliases.join(", ")) : ""}</div>
+      </article>`).join("");
+    empty.hidden = shown.length > 0;
+  }
+  chips.addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    cat = b.dataset.cat; history.replaceState(null, "", cat ? "#" + cat : location.pathname);
+    drawChips(); draw();
+  });
+  q.addEventListener("input", draw);
+  drawChips(); draw();
+})();
+</script>
+<footer>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#7f1d1d" d="M0,40 C240,10 480,70 720,45 C960,20 1200,60 1440,35 L1440,90 L0,90 Z"/>
+    <path fill="#dc2626" d="M0,58 C260,35 520,85 780,60 C1040,38 1240,75 1440,55 L1440,90 L0,90 Z"/>
+    <path fill="#f59e0b" d="M0,75 C300,60 560,95 840,76 C1100,60 1280,88 1440,72 L1440,90 L0,90 Z"/>
+  </svg>
+  <div class="foot"><div class="wrap">
+    <span>© <span data-year></span> Fled. Not affiliated with Discord.</span>
+    <span><a href="commands.html">Commands</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
+  </div></div>
+</footer>
+</body>
+</html>

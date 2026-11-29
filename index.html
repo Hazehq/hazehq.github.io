@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fled · Moderation, security & levels for Discord</title>
+<meta name="description" content="Fled keeps your Discord server in order: moderation, antinuke, automod, levels, button roles and more. Free.">
+<meta name="theme-color" content="#0c0808">
+<meta property="og:title" content="Fled · Moderation, security & levels for Discord">
+<meta property="og:description" content="Fled keeps your Discord server in order: moderation, antinuke, automod, levels, button roles and more. Free.">
+<meta property="og:image" content="img/banner.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Fled</a>
+  <nav class="links">
+    <a href="index.html#features" class="on">Features</a>
+    <a href="commands.html">Commands</a>
+    <a data-support href="#" target="_blank" rel="noopener">Support</a>
+    <a class="btn primary" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Moderate · Protect · Play</div>
+      <h1>Keep your server <em>in order.</em></h1>
+      <p class="lede">Moderation, antinuke, automod and levels in one bot. Quick to set up, easy to use, and a little cheeky.</p>
+      <div class="cta">
+        <a class="btn primary" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+        <a class="btn ghost" href="commands.html">See commands</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="stat-cmds">70+</b><span>commands</span></div>
+        <div class="stat"><b>8</b><span>categories</span></div>
+        <div class="stat"><b>Free</b><span>every feature</span></div>
+      </div>
+    </div>
+    <div class="badge-art"><img src="img/logo.png" alt="Fled logo"></div>
+  </section>
+
+  <section id="features">
+    <h2>Everything a server <em>needs</em></h2>
+    <p class="sub">Prefix commands with <code>,</code> or slash commands with <code>/</code>. Every command works both ways.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🔨</div><h3>Moderation</h3><p>Ban, kick, timeout, warn, purge, lock and more, with a mod log that records who did what and why.</p></div>
+      <div class="card"><div class="icon">🛡️</div><h3>Antinuke</h3><p>If an admin account goes rogue and starts mass banning or deleting channels, Fled stops them and alerts the owner.</p></div>
+      <div class="card"><div class="icon">🚫</div><h3>Automod</h3><p>Blocks invite links, spam, mass pings and words you choose. Staff are never caught by it.</p></div>
+      <div class="card"><div class="icon">📈</div><h3>Levels</h3><p>Members earn XP for chatting, show off a rank card, climb the leaderboard and unlock roles.</p></div>
+      <div class="card"><div class="icon">🎭</div><h3>Button roles</h3><p>Post a panel of buttons so members can pick their own roles, plus an autorole for newcomers.</p></div>
+      <div class="card"><div class="icon">👋</div><h3>Welcome &amp; more</h3><p>Custom welcome and goodbye messages, AFK, snipe, polls, custom prefixes and fun commands.</p></div>
+    </div>
+  </section>
+
+  <section class="showcase">
+    <div>
+      <h2>Rank cards that <em>pop</em></h2>
+      <p class="sub">Run <code>,rank</code> to see your level, your spot on the leaderboard and how close you are to the next level.</p>
+      <a class="btn ghost" href="commands.html#levels">Leveling commands</a>
+    </div>
+    <img src="img/rank.png" alt="A Fled rank card showing level 12, rank 3 and an XP bar">
+  </section>
+</main>
+<script src="commands.js"></script>
+<script>
+  if (window.FLED_COMMANDS) document.getElementById("stat-cmds").textContent = window.FLED_COMMANDS.length;
+</script>
+<footer>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#7f1d1d" d="M0,40 C240,10 480,70 720,45 C960,20 1200,60 1440,35 L1440,90 L0,90 Z"/>
+    <path fill="#dc2626" d="M0,58 C260,35 520,85 780,60 C1040,38 1240,75 1440,55 L1440,90 L0,90 Z"/>
+    <path fill="#f59e0b" d="M0,75 C300,60 560,95 840,76 C1100,60 1280,88 1440,72 L1440,90 L0,90 Z"/>
+  </svg>
+  <div class="foot"><div class="wrap">
+    <span>© <span data-year></span> Fled. Not affiliated with Discord.</span>
+    <span><a href="commands.html">Commands</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
+  </div></div>
+</footer>
+</body>
+</html>

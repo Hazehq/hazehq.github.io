@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Fled</title>
+<meta name="description" content="What Fled stores, why, and how to get it deleted.">
+<meta name="theme-color" content="#0c0808">
+<meta property="og:title" content="Privacy Policy · Fled">
+<meta property="og:description" content="What Fled stores, why, and how to get it deleted.">
+<meta property="og:image" content="img/banner.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Fled</a>
+  <nav class="links">
+    <a href="index.html#features">Features</a>
+    <a href="commands.html">Commands</a>
+    <a data-support href="#" target="_blank" rel="noopener">Support</a>
+    <a class="btn primary" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+  </nav>
+</header>
+<main class="wrap prose">
+  <section>
+    <h1>Privacy <em>Policy</em></h1>
+    <p class="updated">Last updated: November 29, 2026</p>
+    <p>This policy explains what the Fled Discord bot ("Fled", "we") stores about you and your server, why, and how to have it removed. By adding Fled to a server or using its commands, you agree to this policy.</p>
+
+    <h2>What we store</h2>
+    <p><b>About servers</b> (only what server staff set up): the server's ID and its Fled settings, such as the prefix, log, welcome and level-up channels, welcome, goodbye and level-up messages, autorole and level roles, automod settings and blocked words, and antinuke settings.</p>
+    <p><b>About members</b>, linked to their Discord user ID:</p>
+    <ul>
+      <li><b>Warnings</b> given by moderators, including the reason, the moderator's ID and when it happened.</li>
+      <li><b>XP</b> earned by chatting, used for levels, rank cards and the leaderboard.</li>
+      <li><b>AFK status</b> and the reason you gave, while you're AFK.</li>
+      <li><b>Antinuke trusted list</b>: members the server owner has marked as trusted.</li>
+    </ul>
+
+    <h2>Messages</h2>
+    <p>Fled reads messages in channels it can see so it can respond to commands, run automod, award XP and handle AFK. Message content is processed as it arrives and is <b>not saved</b> to our database. For the <code>snipe</code> and <code>editsnipe</code> commands, Fled keeps only the most recently deleted or edited message in each channel in temporary memory. It's never written to disk and is gone whenever the bot restarts.</p>
+    <p>When automod removes a message or a moderation action happens, a record may be posted in the server's own mod log channel, if staff set one up. That post lives in the server, not with us.</p>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't sell, rent or share your data with anyone.</li>
+      <li>We don't use your data for advertising or to train AI.</li>
+      <li>We never collect emails, IP addresses or anything outside Discord.</li>
+    </ul>
+
+    <h2>Where it's kept</h2>
+    <p>Data is stored in a database on our hosting provider. A backup copy is made daily and kept privately by the developer so data can be recovered if something goes wrong.</p>
+
+    <h2>How long we keep it, and deleting it</h2>
+    <ul>
+      <li>When Fled is <b>removed from a server</b>, that server's settings, warnings, XP, level roles and trusted list are <b>deleted automatically</b>.</li>
+      <li>Moderators can delete warnings with <code>,delwarn</code> or <code>,clearwarns</code>, and reset XP with <code>,levels reset</code>.</li>
+      <li>Your AFK status is removed the next time you send a message.</li>
+      <li>To ask for any other data about you to be deleted<span data-support-wrap>, contact us in our <a data-support href="#" target="_blank" rel="noopener">support server</a></span>. We'll handle it within 30 days.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Fled is for Discord users only, and Discord requires users to be at least 13 (or older where local law says so).</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we'll update this page and the date at the top. Continuing to use Fled after a change means you accept it.</p>
+  </section>
+</main>
+<footer>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#7f1d1d" d="M0,40 C240,10 480,70 720,45 C960,20 1200,60 1440,35 L1440,90 L0,90 Z"/>
+    <path fill="#dc2626" d="M0,58 C260,35 520,85 780,60 C1040,38 1240,75 1440,55 L1440,90 L0,90 Z"/>
+    <path fill="#f59e0b" d="M0,75 C300,60 560,95 840,76 C1100,60 1280,88 1440,72 L1440,90 L0,90 Z"/>
+  </svg>
+  <div class="foot"><div class="wrap">
+    <span>© <span data-year></span> Fled. Not affiliated with Discord.</span>
+    <span><a href="commands.html">Commands</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
+  </div></div>
+</footer>
+</body>
+</html>
