@@ -1,6 +1,6 @@
-# Fled website
+# Flew website
 
-The website for Fled, a Discord bot for moderation, security and levels.
+The website for Flew, a Discord bot for moderation, security and levels.
 
 - `index.html`: home page
 - `commands.html`: every command (the list lives in `commands.js`)

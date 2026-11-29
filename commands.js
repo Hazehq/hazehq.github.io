@@ -511,7 +511,7 @@ window.FLED_COMMANDS = [
  {
   "name": "command ignore",
   "category": "Settings",
-  "description": "Make Fled ignore commands in a channel (run again to undo)",
+  "description": "Make Flew ignore commands in a channel (run again to undo)",
   "syntax": ",command ignore <channel>",
   "permissions": "manage_guild",
   "aliases": []
