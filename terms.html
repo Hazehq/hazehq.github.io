@@ -5,26 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of Service · Fled</title>
 <meta name="description" content="The rules for using the Fled Discord bot.">
-<meta name="theme-color" content="#0c0808">
+<meta name="theme-color" content="#0d0b0b">
 <meta property="og:title" content="Terms of Service · Fled">
 <meta property="og:description" content="The rules for using the Fled Discord bot.">
 <meta property="og:image" content="img/banner.png">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="style.css">
 <script src="config.js"></script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<header class="wrap nav">
-  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Fled</a>
-  <nav class="links">
-    <a href="index.html#features">Features</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+  <div class="dot">✦</div><b>New:</b><span>antiraid, jail, lockdown, cases and server logs.</span>
+  <a href="commands.html#security">See what's new ›</a>
+</div></div>
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="">Fled</a>
+  <nav class="pill-nav" aria-label="Main">
     <a href="commands.html">Commands</a>
+    <a href="index.html#features">Features</a>
     <a data-support href="#" target="_blank" rel="noopener">Support</a>
-    <a class="btn primary" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+    <a href="privacy.html" class="on">Privacy</a>
   </nav>
+  <a class="btn gold cta" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
 </header>
-<main class="wrap prose">
-  <section>
+<main class="wrap legal"><section>
     <h1>Terms of <em>Service</em></h1>
     <p class="updated">Last updated: November 29, 2026</p>
     <p>These terms cover your use of the Fled Discord bot ("Fled", "we"). By adding Fled to a server or using its commands, you agree to them. If you don't agree, please don't use Fled.</p>
@@ -54,18 +60,16 @@
     <p>We may update these terms. When we do, we'll change the date at the top of this page. Continuing to use Fled after a change means you accept the new terms.</p>
 
     <p data-support-wrap>Questions? Ask in our <a data-support href="#" target="_blank" rel="noopener">support server</a>.</p>
-  </section>
-</main>
+  </section></main>
 <footer>
-  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="#7f1d1d" d="M0,40 C240,10 480,70 720,45 C960,20 1200,60 1440,35 L1440,90 L0,90 Z"/>
-    <path fill="#dc2626" d="M0,58 C260,35 520,85 780,60 C1040,38 1240,75 1440,55 L1440,90 L0,90 Z"/>
-    <path fill="#f59e0b" d="M0,75 C300,60 560,95 840,76 C1100,60 1280,88 1440,72 L1440,90 L0,90 Z"/>
-  </svg>
-  <div class="foot"><div class="wrap">
-    <span>© <span data-year></span> Fled. Not affiliated with Discord.</span>
-    <span><a href="commands.html">Commands</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
-  </div></div>
+  <div class="wrap foot">
+    <div><a class="logo" href="index.html"><img src="img/logo.png" alt="">Fled</a>
+      <small>© <span data-year></span> Fled. Free, and not affiliated with Discord.</small></div>
+    <div><h5>Bot</h5><a data-invite href="#" target="_blank" rel="noopener">Invite</a><a href="commands.html">Commands</a><a href="index.html#features">Features</a></div>
+    <div><h5>Help</h5><a href="commands.html">Command list</a><a data-support href="#" target="_blank" rel="noopener">Support server</a></div>
+    <div><h5>Legal</h5><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div>
+  </div>
 </footer>
+<a class="totop" href="#" aria-label="Back to top">↑</a>
 </body>
 </html>
