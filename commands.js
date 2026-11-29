@@ -89,6 +89,16 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "status",
+  "category": "Information",
+  "description": "Check the bot's speed, uptime and health",
+  "syntax": ",status",
+  "permissions": "None",
+  "aliases": [
+   "health"
+  ]
+ },
+ {
   "name": "uptime",
   "category": "Information",
   "description": "How long the bot has been online",
