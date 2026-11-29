@@ -1407,6 +1407,234 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "administrators",
+  "category": "Lookup",
+  "description": "List members with Administrator",
+  "syntax": ",administrators",
+  "permissions": "None",
+  "aliases": [
+   "admins"
+  ]
+ },
+ {
+  "name": "bans",
+  "category": "Lookup",
+  "description": "List banned users",
+  "syntax": ",bans",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "boosters",
+  "category": "Lookup",
+  "description": "List everyone boosting the server",
+  "syntax": ",boosters",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "bots",
+  "category": "Lookup",
+  "description": "List the bots in this server",
+  "syntax": ",bots",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "channelinfo",
+  "category": "Lookup",
+  "description": "Info about a channel",
+  "syntax": ",channelinfo [channel]",
+  "permissions": "None",
+  "aliases": [
+   "ci"
+  ]
+ },
+ {
+  "name": "emoji",
+  "category": "Lookup",
+  "description": "Show an emoji full size",
+  "syntax": ",emoji <emoji>",
+  "permissions": "None",
+  "aliases": [
+   "enlarge",
+   "jumbo",
+   "e"
+  ]
+ },
+ {
+  "name": "emojis",
+  "category": "Lookup",
+  "description": "List the server's emojis",
+  "syntax": ",emojis",
+  "permissions": "None",
+  "aliases": [
+   "emotes"
+  ]
+ },
+ {
+  "name": "firstmessage",
+  "category": "Lookup",
+  "description": "Jump to the first message in a channel",
+  "syntax": ",firstmessage [channel]",
+  "permissions": "None",
+  "aliases": [
+   "fm",
+   "firstmsg"
+  ]
+ },
+ {
+  "name": "inrole",
+  "category": "Lookup",
+  "description": "List everyone who has a role",
+  "syntax": ",inrole <role>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "inviteinfo",
+  "category": "Lookup",
+  "description": "Info about a server invite",
+  "syntax": ",inviteinfo <invite>",
+  "permissions": "None",
+  "aliases": [
+   "ii"
+  ]
+ },
+ {
+  "name": "invites",
+  "category": "Lookup",
+  "description": "List the server's invites and how often they've been used",
+  "syntax": ",invites",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "joinposition",
+  "category": "Lookup",
+  "description": "See what number someone joined the server",
+  "syntax": ",joinposition [member]",
+  "permissions": "None",
+  "aliases": [
+   "jp",
+   "joinpos"
+  ]
+ },
+ {
+  "name": "members",
+  "category": "Lookup",
+  "description": "List the server's members, oldest first",
+  "syntax": ",members",
+  "permissions": "None",
+  "aliases": [
+   "users"
+  ]
+ },
+ {
+  "name": "newusers",
+  "category": "Lookup",
+  "description": "The newest members to join",
+  "syntax": ",newusers",
+  "permissions": "None",
+  "aliases": [
+   "newmembers",
+   "recent"
+  ]
+ },
+ {
+  "name": "roles",
+  "category": "Lookup",
+  "description": "List every role and how many members have it",
+  "syntax": ",roles",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "serverbanner",
+  "category": "Lookup",
+  "description": "Show the server's banner",
+  "syntax": ",serverbanner",
+  "permissions": "None",
+  "aliases": [
+   "sbanner",
+   "guildbanner"
+  ]
+ },
+ {
+  "name": "stickers",
+  "category": "Lookup",
+  "description": "List the server's stickers",
+  "syntax": ",stickers",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "addemoji",
+  "category": "Tools",
+  "description": "Add an emoji to this server",
+  "syntax": ",addemoji <emoji> [name]",
+  "permissions": "manage_expressions",
+  "aliases": [
+   "stealemoji",
+   "emojiadd",
+   "ae"
+  ]
+ },
+ {
+  "name": "calculate",
+  "category": "Tools",
+  "description": "Do some maths",
+  "syntax": ",calculate <expression>",
+  "permissions": "None",
+  "aliases": [
+   "calc",
+   "math"
+  ]
+ },
+ {
+  "name": "cleanup",
+  "category": "Tools",
+  "description": "Delete bot messages and commands from this channel",
+  "syntax": ",cleanup [amount]",
+  "permissions": "manage_messages",
+  "aliases": [
+   "bc",
+   "botclear"
+  ]
+ },
+ {
+  "name": "hide",
+  "category": "Tools",
+  "description": "Hide a channel from everyone",
+  "syntax": ",hide [channel]",
+  "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
+  "name": "nuke",
+  "category": "Tools",
+  "description": "Recreate this channel from scratch, wiping every message",
+  "syntax": ",nuke",
+  "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
+  "name": "topic",
+  "category": "Tools",
+  "description": "Change this channel's topic",
+  "syntax": ",topic [text]",
+  "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
+  "name": "unhide",
+  "category": "Tools",
+  "description": "Show a hidden channel to everyone again",
+  "syntax": ",unhide [channel]",
+  "permissions": "manage_channels",
+  "aliases": []
+ },
+ {
   "name": "afk",
   "category": "Utility",
   "description": "Set an AFK status that's shown when people ping you",
