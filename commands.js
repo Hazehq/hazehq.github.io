@@ -1346,16 +1346,16 @@ window.FLED_COMMANDS = [
  {
   "name": "logs off",
   "category": "Logging",
-  "description": "Stop logging server events",
-  "syntax": ",logs off",
+  "description": "Stop logging an event type (or everything)",
+  "syntax": ",logs off [event]",
   "permissions": "manage_guild",
   "aliases": []
  },
  {
   "name": "logs set",
   "category": "Logging",
-  "description": "Choose the channel server events are logged to",
-  "syntax": ",logs set <channel>",
+  "description": "Choose where an event type (or every event) is logged",
+  "syntax": ",logs set <channel> [event]",
   "permissions": "manage_guild",
   "aliases": []
  },
