@@ -547,6 +547,22 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "command restrict",
+  "category": "Settings",
+  "description": "Only let certain roles use a command (run again to remove a role)",
+  "syntax": ",command restrict <name> <role>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "command unrestrict",
+  "category": "Settings",
+  "description": "Let everyone use a role-locked command again",
+  "syntax": ",command unrestrict <name>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "dmnotices",
   "category": "Settings",
   "description": "Turn on or off the DMs members get when they're punished",
