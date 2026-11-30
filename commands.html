@@ -13,13 +13,14 @@
 <meta property="og:image" content="https://hazehq.github.io/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=8b217057">
+<link rel="stylesheet" href="style.css?v=ff2deeb2">
 <script src="config.js?v=9613314c"></script>
 <script src="site.js?v=2afe13a2" defer></script>
+<script src="assistant.js?v=89d900c9" defer></script>
 </head>
 <body>
 <div class="bar"><div class="wrap">
-  <div class="dot">✦</div><b>v3.2</b><span>Rep is out</span>
+  <div class="dot">✦</div><b>v3.3</b><span>Ask haze is out</span>
   <a href="changelog.html">Patch notes ›</a>
 </div></div>
 <header class="wrap top">
@@ -76,6 +77,7 @@
     drawSide(); draw();
   });
   q.addEventListener("input", draw);
+  q.value = new URLSearchParams(location.search).get("q") || "";   // links like commands.html?q=logs
   drawSide(); draw();
 })();
 </script>
