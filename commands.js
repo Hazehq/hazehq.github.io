@@ -1180,6 +1180,105 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "birthday",
+  "category": "Social",
+  "description": "See someone's birthday, or set yours with ,birthday set March 14",
+  "syntax": ",birthday [member]",
+  "permissions": "None",
+  "aliases": [
+   "bday",
+   "bd"
+  ]
+ },
+ {
+  "name": "birthday remove",
+  "category": "Social",
+  "description": "Remove your birthday",
+  "syntax": ",birthday remove",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "birthday set",
+  "category": "Social",
+  "description": "Set your birthday (no year needed)",
+  "syntax": ",birthday set <date>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "birthday upcoming",
+  "category": "Social",
+  "description": "The next birthdays in this server",
+  "syntax": ",birthday upcoming",
+  "permissions": "None",
+  "aliases": [
+   "list",
+   "next"
+  ]
+ },
+ {
+  "name": "confess",
+  "category": "Social",
+  "description": "Post an anonymous confession",
+  "syntax": ",confess <text>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "confess block",
+  "category": "Social",
+  "description": "Stop whoever sent a confession from sending more (stays anonymous)",
+  "syntax": ",confess block <number>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "confess unblock",
+  "category": "Social",
+  "description": "Let a blocked confessor send confessions again",
+  "syntax": ",confess unblock <number>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "forcenick",
+  "category": "Social",
+  "description": "Lock someone's nickname (no nickname = unlock)",
+  "syntax": ",forcenick <member> [nickname]",
+  "permissions": "None",
+  "aliases": [
+   "fn",
+   "forcenickname"
+  ]
+ },
+ {
+  "name": "highlight",
+  "category": "Social",
+  "description": "Get a DM when someone says a word, like your name",
+  "syntax": ",highlight",
+  "permissions": "None",
+  "aliases": [
+   "hl"
+  ]
+ },
+ {
+  "name": "highlight add",
+  "category": "Social",
+  "description": "DM me when someone says this word",
+  "syntax": ",highlight add <word>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "highlight remove",
+  "category": "Social",
+  "description": "Stop a highlight",
+  "syntax": ",highlight remove <word>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "quicksetup",
   "category": "Onboarding",
   "description": "Turn on the recommended settings in one go",
