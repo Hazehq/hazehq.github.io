@@ -36,7 +36,8 @@
     if (vocab) return vocab;
     vocab = new Set(EXTRA_WORDS);
     (window.FLED_COMMANDS || []).forEach((c) => {
-      c.name.split(" ").forEach((w) => vocab.add(w));
+      if (c.name.includes(" ")) return;             // top-level commands only
+      vocab.add(c.name);
       (c.aliases || []).forEach((w) => vocab.add(w));
     });
     return vocab;
@@ -50,12 +51,18 @@
         d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
     return d[a.length][b.length];
   }
+  // everyday words that look like command names but aren't typos ("stop" is not "shop")
+  const COMMON = new Set(("stop start help make need want show work works change server servers member members channel "
+    + "channels role roles message messages user users people thing things setting settings again still about after before "
+    + "other every never there their where which while would could should spam spammer spammers raider raiders raids "
+    + "someone something everyone admin admins owner staff mods moderator moderators person team guild guilds").split(" "));
   function fixTypos(text) {
     const v = vocabulary(), stop = new Set(window.HAZE_STOP || []);
-    return text.replace(/[a-z]{4,}/gi, (word) => {
+    return text.replace(/[a-z]{5,}/gi, (word) => {
       const w = word.toLowerCase();
-      if (v.has(w) || stop.has(w)) return word;
-      const limit = w.length >= 7 ? 2 : 1;
+      if (v.has(w) || stop.has(w) || COMMON.has(w)) return word;
+      if (w.endsWith("s") && (v.has(w.slice(0, -1)) || COMMON.has(w.slice(0, -1)))) return word;  // plurals are fine
+      const limit = w.length >= 8 ? 2 : 1;
       let best = null, bestD = limit + 1;
       v.forEach((cand) => { if (cand.length >= 4) { const dd = distance(w, cand); if (dd < bestD) { best = cand; bestD = dd; } } });
       return best || word;
@@ -121,16 +128,16 @@
       <div class="hz-head"><img src="img/haze-happy.png" alt=""><div><b>ask haze</b><small>answers from haze's docs</small></div>
         <button class="hz-clear" type="button" title="Start over">↺</button><button class="hz-x" type="button" aria-label="Close">✕</button></div>
       <div class="hz-log" aria-live="polite"></div>
-      <div class="hz-chips"></div>
       <form class="hz-in"><input type="text" placeholder="How do I set up logs?" maxlength="200" aria-label="Your question">
         <button type="submit" aria-label="Send">↑</button></form>`;
     document.body.append(btn, box);
-    const log = box.querySelector(".hz-log"), input = box.querySelector("input"), chips = box.querySelector(".hz-chips");
+    const log = box.querySelector(".hz-log"), input = box.querySelector("input");
+    const chips = document.createElement("div"); chips.className = "hz-chips";   // lives at the end of the conversation
 
     const save = () => store.set(saved);
     function render(who, html) {
       const m = document.createElement("div"); m.className = "hz-msg " + who; m.innerHTML = html;
-      log.appendChild(m); log.scrollTop = log.scrollHeight;
+      log.insertBefore(m, chips.parentNode === log ? chips : null); log.scrollTop = log.scrollHeight;
     }
     function say(who, html) { render(who, html); saved.msgs.push([who, html]); saved.msgs = saved.msgs.slice(-40); save(); }
     function showChips() {  // a few topics not asked yet
@@ -140,6 +147,7 @@
         c.onclick = () => ask(q); chips.appendChild(c);
       });
       chips.hidden = !chips.children.length;
+      log.appendChild(chips); log.scrollTop = log.scrollHeight;
     }
     function greet() { say("bot", "<p>hi, I'm haze. Ask me how to set something up, or what a command does.</p>"); }
 
@@ -157,11 +165,21 @@
     function setOpen(open) {
       box.hidden = !open; btn.classList.toggle("open", open);
       saved.open = open; save();
-      if (open) { ready(); setTimeout(() => input.focus(), 50); log.scrollTop = log.scrollHeight; }
+      if (open) { ready(); fit(); if (innerWidth > 520) setTimeout(() => input.focus(), 50); log.scrollTop = log.scrollHeight; }
     }
     btn.onclick = (e) => { e.stopPropagation(); setOpen(box.hidden); };
     box.querySelector(".hz-x").onclick = () => setOpen(false);
     box.querySelector(".hz-clear").onclick = () => { saved.msgs = []; saved.asked = []; log.innerHTML = ""; save(); greet(); showChips(); };
+    // keep the panel above the on-screen keyboard on phones (the visual viewport shrinks when it opens)
+    const vv = window.visualViewport;
+    function fit() {
+      if (!vv || innerWidth > 520) { box.style.bottom = ""; box.style.height = ""; return; }
+      const covered = Math.max(0, innerHeight - vv.height - vv.offsetTop);
+      box.style.bottom = (covered + 8) + "px";
+      box.style.height = Math.min(560, vv.height - 16) + "px";
+      log.scrollTop = log.scrollHeight;
+    }
+    if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
     box.querySelector("form").onsubmit = (e) => { e.preventDefault(); ask(input.value); };
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !box.hidden) setOpen(false); });
     document.addEventListener("click", (e) => {  // composedPath: chips get replaced mid-click, so check where the tap began
