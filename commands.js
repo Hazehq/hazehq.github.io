@@ -1053,6 +1053,17 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "levels multiplier",
+  "category": "Levels",
+  "description": "Make a role or channel earn more (or no) XP",
+  "syntax": ",levels multiplier <target> <amount>",
+  "permissions": "manage_guild",
+  "aliases": [
+   "boost",
+   "mult"
+  ]
+ },
+ {
   "name": "levels removerole",
   "category": "Levels",
   "description": "Stop giving a role at a level",
