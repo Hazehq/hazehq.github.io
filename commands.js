@@ -906,9 +906,7 @@ window.FLED_COMMANDS = [
   "description": "Try to rob someone's wallet (risky, every 2 hours)",
   "syntax": ",rob <member>",
   "permissions": "None",
-  "aliases": [
-   "steal"
-  ]
+  "aliases": []
  },
  {
   "name": "shop",
@@ -1327,18 +1325,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "addemoji",
-  "category": "Tools",
-  "description": "Add an emoji to this server",
-  "syntax": ",addemoji <emoji> [name]",
-  "permissions": "manage_expressions",
-  "aliases": [
-   "stealemoji",
-   "emojiadd",
-   "ae"
-  ]
- },
- {
   "name": "calculate",
   "category": "Tools",
   "description": "Do some maths",
@@ -1395,6 +1381,20 @@ window.FLED_COMMANDS = [
   "aliases": [
    "slow",
    "sm"
+  ]
+ },
+ {
+  "name": "steal",
+  "category": "Tools",
+  "description": "Steal emojis and stickers: reply to a message, or give emojis or a link",
+  "syntax": ",steal [emojis] [name]",
+  "permissions": "manage_expressions",
+  "aliases": [
+   "addemoji",
+   "stealemoji",
+   "emojiadd",
+   "ae",
+   "yoink"
   ]
  },
  {
