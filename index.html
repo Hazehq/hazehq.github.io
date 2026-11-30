@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hazehq.github.io/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=31a9e0d3">
+<link rel="stylesheet" href="style.css?v=69ce71ca">
 <script src="config.js?v=5575735a"></script>
 <script src="site.js?v=2afe13a2" defer></script>
 <script src="assistant.js?v=ab25e701" defer></script>
@@ -37,117 +37,131 @@
     <a class="btn gold invite-btn" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
   </div>
 </header>
-<main>
-<div class="glow" style="width:min(700px,100vw);height:700px;left:50%;transform:translateX(-50%);top:-120px;--glow:#2a2a2a"></div>
-<section class="wrap hero">
-  <div class="intro">
-    <div class="wordmark" aria-label="haze"><span style="--n:0">h</span><span style="--n:1">a</span><span style="--n:2">z</span><span style="--n:3">e</span></div>
-    <h1 class="enter" style="--n:5">Keep your server safe, organized and active</h1>
-    <p class="enter" style="--n:6">Antinuke, antiraid, automod, logs, tickets and levels. Set it all up from the dashboard, no commands to remember.</p>
-    <div class="actions enter" style="--n:7">
-      <a class="btn gold" data-invite href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg> Add to Discord</a>
-      <a class="btn" data-dashboard href="https://hazebot.up.railway.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg> Open dashboard</a>
-      <a class="btn ghost" href="commands.html">Commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<main class="x">
+<!-- hero: left-aligned, floating chips on the right (layout like other big bots, haze's own words and art) -->
+<section class="wrap x-hero">
+  <div class="x-hero-text">
+    <h1 class="enter" style="--n:1"><span class="x-word">haze</span> keeps your server <span class="tint">safe, organized</span> and active</h1>
+    <p class="enter" style="--n:2">Antinuke, antiraid, automod, logs, tickets, levels and more in one bot. Set everything up from the dashboard, no commands to remember.</p>
+    <div class="x-actions enter" style="--n:3">
+      <a class="pbtn" data-invite href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg> Add to Discord</a>
+      <a class="pbtn" href="https://hazebot.up.railway.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg> Dashboard <i data-lucide="chevron-right"></i></a>
     </div>
   </div>
+  <div class="x-chips" aria-hidden="true">
+    <span class="x-chip" style="--x:8%;--y:6%;--d:0s"><i data-lucide="shield"></i> antinuke</span>
+    <span class="x-chip" style="--x:46%;--y:22%;--d:.8s"><i data-lucide="layout-dashboard"></i> dashboard</span>
+    <span class="x-chip" style="--x:2%;--y:42%;--d:1.6s"><i data-lucide="ticket"></i> smart tickets</span>
+    <span class="x-chip" style="--x:40%;--y:62%;--d:2.4s"><i data-lucide="trending-up"></i> levels</span>
+    <span class="x-chip" style="--x:10%;--y:80%;--d:3.2s"><i data-lucide="archive"></i> backups</span>
+    <img class="x-cloud" src="img/haze-happy.png" alt="">
+  </div>
 </section>
-<div class="wrap stats enter" style="--n:8"><span><b id="stat-cmds">90+</b> commands</span><span><b id="stat-cats">13</b> categories</span><span><b>Free</b> to use</span></div>
+<p class="x-powering reveal" id="powering" hidden>Protecting <b data-n="members">0</b> members across <b data-n="servers">0</b> servers</p>
 
-<svg class="arc" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M0 110 Q600 -40 1200 110" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="1 7"/>
-  <path d="M0 118 Q600 -20 1200 118" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1.5" stroke-dasharray="1 9"/></svg>
-<section class="wrap" id="features">
-  <div class="head reveal"><div class="badge">🔒</div><h2><span class="tint">Security</span> that runs itself</h2>
-    <p>Raids, nukes and spam are stopped before staff have to step in.</p></div>
-  <div class="bento">
-    <div class="card reveal">
-      <h3>Automod</h3><p>Removes invite links, spam, mass pings and blocked words. Staff are skipped.</p>
-      <div class="art"><div class="nodes">
-        <svg viewBox="0 0 360 190" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.18)" stroke-dasharray="3 4">
-          <path d="M180 20V170"/><path d="M70 55H180"/><path d="M290 55H180"/><path d="M70 135H120V95H180"/><path d="M290 135H240V95H180"/></g></svg>
-        <span class="node" style="left:6%;top:22%">🔗 Invites</span><span class="node" style="right:2%;top:22%">@ Mass pings</span>
-        <span class="node" style="left:2%;top:63%">⚡ Spam</span><span class="node" style="right:4%;top:63%">🤐 Bad words</span>
-      </div></div>
-    </div>
-    <div class="card text-bottom reveal">
-      <div class="art"><div class="scan"><b></b><b></b><b></b><b></b><div class="id">👤</div></div></div>
-      <h3>Antiraid</h3><p>Catches mass joins, new accounts and default avatars. A honeypot channel removes hacked accounts the moment they post.</p>
-    </div>
-    <div class="card text-bottom reveal">
-      <div class="art"><div class="radar">
-        <span class="blip" style="left:30%;top:22%"></span><span class="blip" style="left:62%;top:58%"></span>
-        <span class="blip red" style="left:26%;top:66%"></span></div></div>
-      <h3>Antinuke</h3><p>If an admin starts mass banning or deleting channels, haze removes their roles and alerts the owner.</p>
-    </div>
-    <div class="card reveal">
-      <h3>Jail &amp; cases</h3><p>Jail members with their roles saved. Every action is logged as a numbered case, and the member is told why.</p>
-      <div class="art"><div class="cases">
-        <div class="case"><em>#14</em> raider_0921 <span class="tag ban">ban</span></div>
-        <div class="case"><em>#15</em> loudguy <span class="tag jail">jail · 1h</span></div>
-        <div class="case"><em>#16</em> spammer <span class="tag warn">warn</span></div>
-      </div></div>
+<!-- security -->
+<section class="wrap x-sec">
+  <div class="x-head reveal"><span class="x-badge"><i data-lucide="lock"></i></span>
+    <h2><span class="tint">Security</span> that runs itself</h2><p>Raids, nukes and spam are stopped before your staff have to step in.</p></div>
+  <div class="x-bento">
+    <div class="x-card reveal"><div class="x-art x-filters"><span>invites</span><span>spam</span><span>mass pings</span><span>bad words</span></div>
+      <h3>Automod</h3><p>Deletes invite links, spam, mass pings and blocked words. Staff are never touched.</p></div>
+    <div class="x-card reveal"><div class="x-art"><span class="x-glyph"><i data-lucide="shield-check"></i></span></div>
+      <h3>Antinuke</h3><p>Catches anyone mass banning, kicking or deleting channels and strips them before the damage spreads.</p></div>
+    <div class="x-card reveal"><div class="x-art x-radar"><i></i><i></i><i></i></div>
+      <h3>Antiraid</h3><p>Spots join floods, brand-new accounts and default avatars, then kicks, bans or jails them automatically.</p></div>
+    <div class="x-card reveal"><div class="x-art"><span class="x-glyph"><i data-lucide="archive-restore"></i></span></div>
+      <h3>Backups</h3><p>Daily snapshots of your roles and channels. If your server gets nuked, haze rebuilds it.</p></div>
+  </div>
+  <div class="x-more reveal"><a class="pbtn sm" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> Security commands <i data-lucide="chevron-right"></i></a></div>
+</section>
+
+<!-- dashboard -->
+<section class="wrap x-sec">
+  <div class="x-head reveal"><span class="x-badge"><i data-lucide="layout-dashboard"></i></span>
+    <h2>Set it all up <span class="tint">from your browser</span></h2><p>Sign in with Discord, pick a server, flip switches. Every change is saved and logged.</p></div>
+  <div class="x-wide x-card reveal">
+    <div class="x-wide-text"><h3>The dashboard</h3><p>Every feature has its own page with plain-English settings, a live preview for embeds, and a security score that tells you what to turn on next.</p>
+      <a class="pbtn sm" href="https://hazebot.up.railway.app">Open dashboard <i data-lucide="chevron-right"></i></a></div>
+    <div class="x-mock" aria-hidden="true">
+      <div class="x-mock-row"><i data-lucide="shield"></i><b>Antinuke</b><span class="x-sw on"></span></div>
+      <div class="x-mock-row"><i data-lucide="users"></i><b>Antiraid</b><span class="x-sw on"></span></div>
+      <div class="x-mock-row"><i data-lucide="filter"></i><b>Automod</b><span class="x-sw on"></span></div>
+      <div class="x-mock-row"><i data-lucide="hand"></i><b>Welcome</b><span class="x-sw"></span></div>
     </div>
   </div>
-  <div class="more reveal"><a class="btn" href="commands.html#moderation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> <b>40+</b> moderation &amp; security commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="x-two">
+    <div class="x-card reveal"><h3>Quick setup</h3><p>One button turns on the recommended protection, makes a private log channel and saves a first backup.</p>
+      <div class="x-steps"><span><i data-lucide="check"></i> Antiraid on</span><span><i data-lucide="check"></i> Automod on</span><span><i data-lucide="check"></i> Logs channel made</span><span><i data-lucide="check"></i> Backup saved</span></div></div>
+    <div class="x-card reveal"><h3>History</h3><p>See every settings change, who made it and when, whether it was made on the dashboard or in Discord.</p>
+      <div class="x-steps"><span><i data-lucide="monitor"></i> Antiraid: on · 2m ago</span><span><i data-lucide="message-square"></i> Leveling: 2x for boosters · 1h ago</span></div></div>
+  </div>
 </section>
 
-<svg class="arc" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M0 110 Q600 -40 1200 110" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="1 7"/>
-  <path d="M0 118 Q600 -20 1200 118" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1.5" stroke-dasharray="1 9"/></svg>
+<!-- support + voice -->
+<section class="wrap x-sec">
+  <div class="x-head reveal"><span class="x-badge"><i data-lucide="ticket"></i></span>
+    <h2>Support and voice, <span class="tint">handled</span></h2><p>Smart tickets for your members and personal voice channels they control themselves.</p></div>
+  <div class="x-wide x-card reveal">
+    <div class="x-wide-text"><h3>Smart tickets</h3><p>The ticket button opens a short form. haze answers common questions instantly, and anything else opens a private ticket with the question already in it.</p></div>
+    <div class="x-form" aria-hidden="true"><small>What's it about?</small><div>❓ Question</div><small>What do you need help with?</small><div class="x-q">how do I set up logs?</div><div class="x-answer"><i data-lucide="sparkles"></i> This might answer it…</div></div>
+  </div>
+  <div class="x-two">
+    <div class="x-card reveal"><h3>VoiceMaster</h3><p>Join one channel to get your own. Lock it, rename it, set a limit or hand it over, all with buttons.</p>
+      <div class="x-vc"><i data-lucide="lock"></i><i data-lucide="lock-open"></i><i data-lucide="eye-off"></i><i data-lucide="user-plus"></i><i data-lucide="pencil"></i><i data-lucide="crown"></i></div></div>
+    <div class="x-card reveal"><h3>Invite tracking</h3><p>See who invited each new member, with a leaderboard and a join log. Raids are skipped so the counts stay honest.</p>
+      <div class="x-steps"><span><i data-lucide="mail-plus"></i> sam joined, invited by alex (12 invites)</span></div></div>
+  </div>
+</section>
+
+<!-- everything else -->
+<section class="wrap x-sec">
+  <div class="x-head reveal"><span class="x-badge"><i data-lucide="sparkles"></i></span>
+    <h2>Countless <span class="tint">more features</span></h2><p>Never add another bot for the basics. haze covers them.</p></div>
+  <div class="x-grid">
+    <div class="x-feat reveal"><i data-lucide="trending-up"></i><h3>Levels</h3><p>XP for chatting, level roles and multipliers for boosters or channels.</p></div>
+    <div class="x-feat reveal"><i data-lucide="gift"></i><h3>Giveaways</h3><p>Run giveaways with a button to enter and automatic winners.</p></div>
+    <div class="x-feat reveal"><i data-lucide="star"></i><h3>Starboard</h3><p>Repost the messages your members love to a highlights channel.</p></div>
+    <div class="x-feat reveal"><i data-lucide="alarm-clock"></i><h3>Reminders</h3><p>,remind 2h and haze DMs you when it's time.</p></div>
+    <div class="x-feat reveal"><i data-lucide="tag"></i><h3>Tags</h3><p>Saved replies anyone can send, perfect for rules and FAQs.</p></div>
+    <div class="x-feat reveal"><i data-lucide="bar-chart-3"></i><h3>Counters</h3><p>Live stat channels like Members: 1,024.</p></div>
+    <div class="x-feat reveal"><i data-lucide="megaphone"></i><h3>Bump reminder</h3><p>A ping when it's time to /bump on Disboard again.</p></div>
+    <div class="x-feat reveal"><i data-lucide="smile-plus"></i><h3>Reaction triggers</h3><p>haze reacts with emojis when someone says a word.</p></div>
+    <div class="x-feat reveal"><i data-lucide="palette"></i><h3>Embed builder</h3><p>Design embeds with a live preview, then use them as welcome messages.</p></div>
+    <div class="x-feat reveal"><i data-lucide="hand-coins"></i><h3>Steal</h3><p>Grab emojis and stickers from any message into your server.</p></div>
+    <div class="x-feat reveal"><i data-lucide="message-square-dashed"></i><h3>Snipe</h3><p>See the last deleted or edited message in a channel.</p></div>
+    <div class="x-feat reveal"><i data-lucide="coins"></i><h3>Economy</h3><p>Daily rewards, work, a shop and games like blackjack.</p></div>
+  </div>
+  <div class="x-count reveal">Over <span class="tint" id="stat-cmds">150</span> commands</div>
+  <div class="x-more reveal"><a class="pbtn sm" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> All commands <i data-lucide="chevron-right"></i></a></div>
+</section>
+
+<!-- call to action -->
 <section class="wrap">
-  <div class="head reveal"><div class="badge">📈</div><h2><span class="tint">Levels</span> and <span class="tint">roles</span></h2>
-    <p>Reward activity and let members set themselves up.</p></div>
-  <div class="bento">
-    <div class="card text-bottom reveal">
-      <div class="art"><img class="shot" src="img/rank.png" alt="A haze rank card: level 12, rank 3, with an XP bar"></div>
-      <h3>Rank cards</h3><p>Members earn XP for chatting, climb the leaderboard and unlock roles at set levels.</p>
-    </div>
-    <div class="card text-bottom reveal">
-      <div class="art"><div class="rolebtns"><span>Red</span><span class="picked">Orange</span><span>Gold</span><span class="picked">Events ping</span><span>He/him</span><span>They/them</span></div></div>
-      <h3>Button roles</h3><p>Members pick roles from a button panel. New members can get one automatically.</p>
-    </div>
-  </div>
-  <div class="more reveal"><a class="btn" href="commands.html#levels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> Leveling &amp; role commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</section>
-
-<svg class="arc" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M0 110 Q600 -40 1200 110" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="1 7"/>
-  <path d="M0 118 Q600 -20 1200 118" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1.5" stroke-dasharray="1 9"/></svg>
-<section class="wrap">
-  <div class="head reveal"><div class="badge">✦</div><h2>Everything <span class="tint">else</span></h2>
-    <p>The rest of what a server needs, in the same bot.</p></div>
-  <div class="features">
-    <div class="feature reveal"><i>🎫</i><h4>Tickets</h4><p>Private channels with staff, opened from a button. Transcripts are saved on close.</p></div>
-    <div class="feature reveal"><i>🎉</i><h4>Giveaways</h4><p>Members enter by reacting. Winners are picked automatically and can be rerolled.</p></div>
-    <div class="feature reveal"><i>🔊</i><h4>VoiceMaster</h4><p>Join one channel to get your own voice channel, then lock, rename or limit it.</p></div>
-    <div class="feature reveal"><i>⭐</i><h4>Starboard</h4><p>Messages with enough stars are reposted to a highlights channel.</p></div>
-    <div class="feature reveal"><i>💬</i><h4>Auto-responders</h4><p>Automatic replies to words or phrases, plus sticky messages.</p></div>
-    <div class="feature reveal"><i>💖</i><h4>Booster perks</h4><p>Thank boosters automatically and let them create their own colored role.</p></div>
-    <div class="feature reveal"><i>📜</i><h4>Server logs</h4><p>Deleted and edited messages, joins, role changes, bans and voice, each to its own channel.</p></div>
-    <div class="feature reveal"><i>👋</i><h4>Welcome &amp; goodbye</h4><p>Custom join and leave messages with member, server and count placeholders.</p></div>
-    <div class="feature reveal"><i>⚙️</i><h4>Command control</h4><p>Disable commands, ignore channels and set your own prefix.</p></div>
-    <div class="feature reveal"><i>✅</i><h4>Verification</h4><p>New members press a button or solve a captcha before they can see the server.</p></div>
-    <div class="feature reveal"><i>🛟</i><h4>Help desk</h4><p>Answers support questions automatically and only pings staff when someone still needs help.</p></div>
-    <div class="feature reveal"><i>🎨</i><h4>Embed builder</h4><p>Design embeds with a live preview and post them to any channel.</p></div>
-  </div>
-  <div class="divider reveal"><span><span class="tint" id="stat-cmds-2">90+</span> commands</span></div>
-  <div class="more reveal" style="margin-top:0"><a class="btn" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> All commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</section>
-
-<section class="wrap">
-  <div class="final reveal">
-    <p class="pre">Free, with every feature included.</p>
-    <h2>Add haze to your server.</h2>
-    <a class="btn gold" data-invite href="#" target="_blank" rel="noopener">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="x-cta reveal">
+    <img src="img/haze-happy.png" alt="" class="x-cta-cloud">
+    <p>Make your server safer today.</p>
+    <h2>Get haze in your server.</h2>
+    <div class="x-actions center"><a class="pbtn white" data-invite href="#" target="_blank" rel="noopener">Get started <i data-lucide="chevron-right"></i></a>
+      <a class="pbtn" href="https://hazehq.github.io/support">Support server</a></div>
   </div>
 </section>
 </main>
 <script src="commands.js?v=206d5ec0"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
-  if (window.FLED_COMMANDS) {
-    for (const id of ["stat-cmds", "stat-cmds-2"]) document.getElementById(id).textContent = window.FLED_COMMANDS.length;
-    document.getElementById("stat-cats").textContent = new Set(window.FLED_COMMANDS.map((c) => c.category)).size;
-  }
+  if (window.lucide) lucide.createIcons();
+  if (window.FLED_COMMANDS) document.getElementById("stat-cmds").textContent = window.FLED_COMMANDS.length;
+  // live member and server counts from the dashboard (hidden if it can't be reached)
+  fetch("https://hazebot.up.railway.app/api/stats").then((r) => r.ok ? r.json() : null).then((s) => {
+    if (!s || !s.servers) return;
+    const box = document.getElementById("powering"); box.hidden = false;
+    box.querySelectorAll("[data-n]").forEach((b) => {
+      const to = s[b.dataset.n] || 0, t0 = performance.now();
+      (function step(t) { const k = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString();
+        if (k < 1) requestAnimationFrame(step); })(t0);
+    });
+  }).catch(() => {});
 </script>
 <footer>
   <div class="wrap foot">
