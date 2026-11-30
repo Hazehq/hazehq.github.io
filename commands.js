@@ -587,6 +587,14 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "goodbye embed",
+  "category": "Settings",
+  "description": "See or turn off the custom goodbye embed made with ,embed",
+  "syntax": ",goodbye embed [state]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "goodbye message",
   "category": "Settings",
   "description": "Change the goodbye message text",
@@ -671,6 +679,14 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Choose where welcome messages go (turns them on)",
   "syntax": ",welcome channel <channel>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "welcome embed",
+  "category": "Settings",
+  "description": "See or turn off the custom welcome embed made with ,embed",
+  "syntax": ",welcome embed [state]",
   "permissions": "manage_guild",
   "aliases": []
  },
