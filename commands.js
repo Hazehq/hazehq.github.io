@@ -128,35 +128,18 @@ window.FLED_COMMANDS = [
   "description": "Ban someone, optionally for a while (e.g. 7d), even if they left",
   "syntax": ",ban <user> [reason]",
   "permissions": "ban_members",
-  "aliases": []
+  "aliases": [
+   "b"
+  ]
  },
  {
   "name": "case",
   "category": "Moderation",
-  "description": "Look up a moderation case by its number",
-  "syntax": ",case <number>",
-  "permissions": "moderate_members",
-  "aliases": []
- },
- {
-  "name": "clearwarns",
-  "category": "Moderation",
-  "description": "Delete all of a member's warnings",
-  "syntax": ",clearwarns <member>",
+  "description": "Look up a case, or change its reason: ,case 12 new reason",
+  "syntax": ",case <number> [reason]",
   "permissions": "moderate_members",
   "aliases": [
-   "cw"
-  ]
- },
- {
-  "name": "delwarn",
-  "category": "Moderation",
-  "description": "Delete one warning by its ID",
-  "syntax": ",delwarn <warning_id>",
-  "permissions": "moderate_members",
-  "aliases": [
-   "unwarn",
-   "dw"
+   "reason"
   ]
  },
  {
@@ -167,16 +150,21 @@ window.FLED_COMMANDS = [
   "permissions": "moderate_members",
   "aliases": [
    "modlogs",
-   "cases"
+   "cases",
+   "h"
   ]
  },
  {
   "name": "jail",
   "category": "Moderation",
-  "description": "Lock a member in the jail channel, optionally for a while (e.g. 1h)",
+  "description": "Jail a member (optionally for a while, e.g. 1h), or let them out with ,unjail",
   "syntax": ",jail <member> [reason]",
   "permissions": "moderate_members",
-  "aliases": []
+  "aliases": [
+   "j",
+   "unjail",
+   "uj"
+  ]
  },
  {
   "name": "kick",
@@ -184,32 +172,32 @@ window.FLED_COMMANDS = [
   "description": "Kick a member",
   "syntax": ",kick <member> [reason]",
   "permissions": "kick_members",
-  "aliases": []
+  "aliases": [
+   "k"
+  ]
  },
  {
   "name": "lock",
   "category": "Moderation",
-  "description": "Stop everyone from talking in a channel",
+  "description": "Lock or unlock a channel (,lock / ,unlock)",
   "syntax": ",lock [channel]",
   "permissions": "manage_channels",
-  "aliases": []
+  "aliases": [
+   "l",
+   "unlock",
+   "ul"
+  ]
  },
  {
   "name": "lockdown",
   "category": "Moderation",
-  "description": "Stop everyone from talking in every channel",
+  "description": "Lock every channel, or end it with ,unlockdown",
   "syntax": ",lockdown [reason]",
   "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "nickname",
-  "category": "Moderation",
-  "description": "Change or reset a member's nickname",
-  "syntax": ",nickname <member> [nickname]",
-  "permissions": "manage_nicknames",
   "aliases": [
-   "nick"
+   "ld",
+   "unlockdown",
+   "uld"
   ]
  },
  {
@@ -224,24 +212,6 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "reason",
-  "category": "Moderation",
-  "description": "Change the reason on a moderation case",
-  "syntax": ",reason <number> <text>",
-  "permissions": "moderate_members",
-  "aliases": []
- },
- {
-  "name": "role",
-  "category": "Moderation",
-  "description": "Give or take away a role from a member",
-  "syntax": ",role <member> <role>",
-  "permissions": "manage_roles",
-  "aliases": [
-   "r"
-  ]
- },
- {
   "name": "setup",
   "category": "Moderation",
   "description": "Create the jail role, jail channel and log channels",
@@ -250,32 +220,28 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "slowmode",
-  "category": "Moderation",
-  "description": "Set the channel's slowmode in seconds (0 to turn off)",
-  "syntax": ",slowmode <seconds>",
-  "permissions": "manage_channels",
-  "aliases": [
-   "slow"
-  ]
- },
- {
   "name": "softban",
   "category": "Moderation",
   "description": "Ban and instantly unban someone to wipe their recent messages",
   "syntax": ",softban <member> [reason]",
   "permissions": "ban_members",
-  "aliases": []
+  "aliases": [
+   "sb"
+  ]
  },
  {
   "name": "timeout",
   "category": "Moderation",
-  "description": "Time out a member, e.g. 10m, 1h, 2d",
+  "description": "Time out a member (10m, 1h, 2d), or remove it with ,untimeout",
   "syntax": ",timeout <member> [duration] [reason]",
   "permissions": "moderate_members",
   "aliases": [
    "mute",
-   "to"
+   "to",
+   "untimeout",
+   "unmute",
+   "uto",
+   "um"
   ]
  },
  {
@@ -284,41 +250,21 @@ window.FLED_COMMANDS = [
   "description": "Unban a user by their ID",
   "syntax": ",unban <user> [reason]",
   "permissions": "ban_members",
-  "aliases": []
+  "aliases": [
+   "ub"
+  ]
  },
  {
-  "name": "unjail",
+  "name": "unwarn",
   "category": "Moderation",
-  "description": "Let a member out of jail and give their roles back",
-  "syntax": ",unjail <member> [reason]",
-  "permissions": "moderate_members",
-  "aliases": []
- },
- {
-  "name": "unlock",
-  "category": "Moderation",
-  "description": "Let everyone talk in a channel again",
-  "syntax": ",unlock [channel]",
-  "permissions": "manage_channels",
-  "aliases": []
- },
- {
-  "name": "unlockdown",
-  "category": "Moderation",
-  "description": "End a lockdown and unlock the channels it locked",
-  "syntax": ",unlockdown",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "untimeout",
-  "category": "Moderation",
-  "description": "Remove a member's timeout",
-  "syntax": ",untimeout <member> [reason]",
+  "description": "Delete a warning by its ID, or all of someone's warnings",
+  "syntax": ",unwarn <target>",
   "permissions": "moderate_members",
   "aliases": [
-   "unmute",
-   "uto"
+   "delwarn",
+   "dw",
+   "clearwarns",
+   "cw"
   ]
  },
  {
@@ -327,7 +273,9 @@ window.FLED_COMMANDS = [
   "description": "Warn a member and save it to their record",
   "syntax": ",warn <member> [reason]",
   "permissions": "moderate_members",
-  "aliases": []
+  "aliases": [
+   "w"
+  ]
  },
  {
   "name": "warnings",
@@ -336,7 +284,8 @@ window.FLED_COMMANDS = [
   "syntax": ",warnings <member>",
   "permissions": "moderate_members",
   "aliases": [
-   "warns"
+   "warns",
+   "ws"
   ]
  },
  {
@@ -526,6 +475,16 @@ window.FLED_COMMANDS = [
   "syntax": ",autorole set <role>",
   "permissions": "manage_roles",
   "aliases": []
+ },
+ {
+  "name": "role",
+  "category": "Roles",
+  "description": "Give or take away a role from a member",
+  "syntax": ",role <member> <role>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "r"
+  ]
  },
  {
   "name": "rolepanel",
@@ -852,6 +811,20 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "bank",
+  "category": "Economy",
+  "description": "Move money between wallet and bank: ,dep 500 or ,with all",
+  "syntax": ",bank <action> [amount]",
+  "permissions": "None",
+  "aliases": [
+   "deposit",
+   "dep",
+   "withdraw",
+   "with",
+   "wd"
+  ]
+ },
+ {
   "name": "bet",
   "category": "Economy",
   "description": "Bet on a coin flip: double or nothing",
@@ -870,32 +843,12 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "buy",
-  "category": "Economy",
-  "description": "Buy a role from the shop",
-  "syntax": ",buy <item>",
-  "permissions": "None",
-  "aliases": [
-   "purchase"
-  ]
- },
- {
   "name": "daily",
   "category": "Economy",
   "description": "Claim your daily reward (streaks pay more)",
   "syntax": ",daily",
   "permissions": "None",
   "aliases": []
- },
- {
-  "name": "deposit",
-  "category": "Economy",
-  "description": "Move money from your wallet to your bank (safe from robbers)",
-  "syntax": ",deposit <amount>",
-  "permissions": "None",
-  "aliases": [
-   "dep"
-  ]
  },
  {
   "name": "economy",
@@ -918,24 +871,18 @@ window.FLED_COMMANDS = [
  {
   "name": "economy give",
   "category": "Economy",
-  "description": "Add money to someone's wallet",
+  "description": "Add money to someone's wallet (,eco take to remove)",
   "syntax": ",economy give <member> <amount>",
   "permissions": "manage_guild",
-  "aliases": []
+  "aliases": [
+   "take"
+  ]
  },
  {
   "name": "economy reset",
   "category": "Economy",
   "description": "Reset someone's wallet, bank and streak to zero",
   "syntax": ",economy reset <member>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "economy take",
-  "category": "Economy",
-  "description": "Remove money from someone's wallet",
-  "syntax": ",economy take <member> <amount>",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -974,11 +921,13 @@ window.FLED_COMMANDS = [
  {
   "name": "shop",
   "category": "Economy",
-  "description": "See the roles you can buy",
-  "syntax": ",shop",
+  "description": "See the roles you can buy, or buy one: ,buy 2",
+  "syntax": ",shop [item]",
   "permissions": "None",
   "aliases": [
-   "store"
+   "store",
+   "buy",
+   "purchase"
   ]
  },
  {
@@ -1005,16 +954,6 @@ window.FLED_COMMANDS = [
   "permissions": "None",
   "aliases": [
    "slot"
-  ]
- },
- {
-  "name": "withdraw",
-  "category": "Economy",
-  "description": "Move money from your bank to your wallet",
-  "syntax": ",withdraw <amount>",
-  "permissions": "None",
-  "aliases": [
-   "with"
   ]
  },
  {
@@ -1198,6 +1137,17 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "invites",
+  "category": "Invites",
+  "description": "Top inviters, or how many people someone invited",
+  "syntax": ",invites [member]",
+  "permissions": "None",
+  "aliases": [
+   "inv",
+   "invited"
+  ]
+ },
+ {
   "name": "quicksetup",
   "category": "Onboarding",
   "description": "Turn on the recommended settings in one go",
@@ -1209,36 +1159,10 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "administrators",
-  "category": "Lookup",
-  "description": "List members with Administrator",
-  "syntax": ",administrators",
-  "permissions": "None",
-  "aliases": [
-   "admins"
-  ]
- },
- {
   "name": "bans",
   "category": "Lookup",
   "description": "List banned users",
   "syntax": ",bans",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "boosters",
-  "category": "Lookup",
-  "description": "List everyone boosting the server",
-  "syntax": ",boosters",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "bots",
-  "category": "Lookup",
-  "description": "List the bots in this server",
-  "syntax": ",bots",
   "permissions": "None",
   "aliases": []
  },
@@ -1294,6 +1218,16 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "invitecodes",
+  "category": "Lookup",
+  "description": "List the server's invite links and how often they've been used",
+  "syntax": ",invitecodes",
+  "permissions": "None",
+  "aliases": [
+   "invitelinks"
+  ]
+ },
+ {
   "name": "inviteinfo",
   "category": "Lookup",
   "description": "Info about a server invite",
@@ -1302,14 +1236,6 @@ window.FLED_COMMANDS = [
   "aliases": [
    "ii"
   ]
- },
- {
-  "name": "invites",
-  "category": "Lookup",
-  "description": "List the server's invites and how often they've been used",
-  "syntax": ",invites",
-  "permissions": "None",
-  "aliases": []
  },
  {
   "name": "joinposition",
@@ -1325,22 +1251,18 @@ window.FLED_COMMANDS = [
  {
   "name": "members",
   "category": "Lookup",
-  "description": "List the server's members, oldest first",
-  "syntax": ",members",
+  "description": "List members: all, new, bots, boosters or admins (e.g. ,members bots or just ,bots)",
+  "syntax": ",members [kind]",
   "permissions": "None",
   "aliases": [
-   "users"
-  ]
- },
- {
-  "name": "newusers",
-  "category": "Lookup",
-  "description": "The newest members to join",
-  "syntax": ",newusers",
-  "permissions": "None",
-  "aliases": [
+   "users",
+   "newusers",
    "newmembers",
-   "recent"
+   "recent",
+   "bots",
+   "boosters",
+   "admins",
+   "administrators"
   ]
  },
  {
@@ -1413,12 +1335,33 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "nickname",
+  "category": "Tools",
+  "description": "Change or reset a member's nickname",
+  "syntax": ",nickname <member> [nickname]",
+  "permissions": "manage_nicknames",
+  "aliases": [
+   "nick"
+  ]
+ },
+ {
   "name": "nuke",
   "category": "Tools",
   "description": "Recreate this channel from scratch, wiping every message",
   "syntax": ",nuke",
   "permissions": "manage_channels",
   "aliases": []
+ },
+ {
+  "name": "slowmode",
+  "category": "Tools",
+  "description": "Set the channel's slowmode in seconds (0 to turn off)",
+  "syntax": ",slowmode <seconds>",
+  "permissions": "manage_channels",
+  "aliases": [
+   "slow",
+   "sm"
+  ]
  },
  {
   "name": "topic",
