@@ -4,7 +4,7 @@
 // DASHBOARD_URL: the web dashboard's address (Railway domain). The Dashboard link stays hidden while it's empty.
 window.FLED = {
   CLIENT_ID: "1576481652903907328",
-  SUPPORT_URL: "https://discord.gg/EVAf7aFeNb",
+  SUPPORT_URL: "https://discord.gg/gethaze",
   DASHBOARD_URL: "https://hazebot.up.railway.app",
 };
 
