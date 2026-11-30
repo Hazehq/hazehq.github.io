@@ -293,7 +293,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Stop rogue admins and bots from wrecking the server",
   "syntax": ",antinuke",
-  "permissions": "administrator",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -311,7 +311,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Stop raids: mass joins, new accounts and bait channels",
   "syntax": ",antiraid",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -327,7 +327,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Let someone join once without antiraid catching them",
   "syntax": ",antiraid whitelist <user>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -335,7 +335,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Automatically block invites, spam, mass pings and bad words",
   "syntax": ",automod",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -343,7 +343,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Block a word or phrase",
   "syntax": ",automod addword <word>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -351,7 +351,7 @@ window.FLED_COMMANDS = [
   "category": "Security",
   "description": "Unblock a word or phrase",
   "syntax": ",automod removeword <word>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -369,7 +369,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Turn commands off or on in this server",
   "syntax": ",command",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -377,7 +377,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Turn a command off for everyone but admins",
   "syntax": ",command disable <name>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -385,7 +385,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Turn a command back on",
   "syntax": ",command enable <name>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -393,7 +393,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Make haze ignore commands in a channel (run again to undo)",
   "syntax": ",command ignore <channel>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -401,7 +401,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Only let certain roles use a command (run again to remove a role)",
   "syntax": ",command restrict <name> <role>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -409,7 +409,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Set up goodbye messages for members who leave",
   "syntax": ",goodbye",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -417,7 +417,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Preview the goodbye message",
   "syntax": ",goodbye test",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -425,7 +425,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Log moderation actions to a channel",
   "syntax": ",modlog",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -433,7 +433,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "See or change the prefix (,prefix ! to change it, ,prefix reset to go back)",
   "syntax": ",prefix [new]",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -441,7 +441,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Set up welcome messages for new members",
   "syntax": ",welcome",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -449,7 +449,7 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Preview the welcome message",
   "syntax": ",welcome test",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -457,7 +457,7 @@ window.FLED_COMMANDS = [
   "category": "Roles",
   "description": "Give every new member a role automatically",
   "syntax": ",autorole",
-  "permissions": "manage_roles",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -465,7 +465,7 @@ window.FLED_COMMANDS = [
   "category": "Roles",
   "description": "Stop giving new members a role",
   "syntax": ",autorole off",
-  "permissions": "manage_roles",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -473,7 +473,7 @@ window.FLED_COMMANDS = [
   "category": "Roles",
   "description": "Choose the role new members get",
   "syntax": ",autorole set <role>",
-  "permissions": "manage_roles",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -610,7 +610,7 @@ window.FLED_COMMANDS = [
   "category": "Community",
   "description": "Thank members when they boost the server",
   "syntax": ",boost",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -618,7 +618,7 @@ window.FLED_COMMANDS = [
   "category": "Community",
   "description": "Preview the boost message",
   "syntax": ",boost test",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -652,7 +652,7 @@ window.FLED_COMMANDS = [
   "category": "Community",
   "description": "Repost popular messages to a highlights channel",
   "syntax": ",starboard",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -770,7 +770,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMaster",
   "description": "Set up join-to-create voice channels",
   "syntax": ",voicemaster",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "vm"
   ]
@@ -780,7 +780,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMaster",
   "description": "Turn VoiceMaster off",
   "syntax": ",voicemaster off",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -788,7 +788,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMaster",
   "description": "Post the VoiceMaster button panel here",
   "syntax": ",voicemaster panel",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -972,7 +972,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Set up the leveling system",
   "syntax": ",levels",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -980,7 +980,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Give a role when members reach a level",
   "syntax": ",levels addrole <level> <role>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -988,7 +988,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Make a role or channel earn more (or no) XP",
   "syntax": ",levels multiplier <target> <amount>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "boost",
    "mult"
@@ -999,7 +999,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Stop giving a role at a level",
   "syntax": ",levels removerole <level>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -1007,7 +1007,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Reset a member's XP to zero",
   "syntax": ",levels reset <member>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -1015,7 +1015,7 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Set a member's level",
   "syntax": ",levels setlevel <member> <level>",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -1035,7 +1035,7 @@ window.FLED_COMMANDS = [
   "category": "Logging",
   "description": "Log messages, members, roles, channels and voice",
   "syntax": ",logs",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -1043,7 +1043,7 @@ window.FLED_COMMANDS = [
   "category": "Logging",
   "description": "Stop or start logging a channel, category or member",
   "syntax": ",logs ignore [channel] [member]",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": []
  },
  {
@@ -1051,7 +1051,7 @@ window.FLED_COMMANDS = [
   "category": "Verification",
   "description": "Set up member verification",
   "syntax": ",verification",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "verify"
   ]
@@ -1077,7 +1077,7 @@ window.FLED_COMMANDS = [
   "category": "Automation",
   "description": "Set up the help desk, suggestions and update posts",
   "syntax": ",automation",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "automations",
    "auto"
@@ -1088,7 +1088,7 @@ window.FLED_COMMANDS = [
   "category": "Vanity",
   "description": "Set up vanity roles for repping the server",
   "syntax": ",vanity",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "rep",
    "vanityroles"
@@ -1140,11 +1140,53 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "remind",
+  "category": "Reminders",
+  "description": "Remind yourself later: ,remind 2h check the oven",
+  "syntax": ",remind <when> [text]",
+  "permissions": "None",
+  "aliases": [
+   "remindme",
+   "reminder",
+   "rm"
+  ]
+ },
+ {
+  "name": "remind cancel",
+  "category": "Reminders",
+  "description": "Cancel one of your reminders",
+  "syntax": ",remind cancel <reminder_id>",
+  "permissions": "None",
+  "aliases": [
+   "delete",
+   "del"
+  ]
+ },
+ {
+  "name": "remind list",
+  "category": "Reminders",
+  "description": "See your reminders",
+  "syntax": ",remind list",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tag",
+  "category": "Tags",
+  "description": "Send a saved reply, like ,tag rules (no name lists them all)",
+  "syntax": ",tag [name]",
+  "permissions": "None",
+  "aliases": [
+   "t",
+   "tags"
+  ]
+ },
+ {
   "name": "quicksetup",
   "category": "Onboarding",
   "description": "Turn on the recommended settings in one go",
   "syntax": ",quicksetup",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "qs",
    "quickstart"
