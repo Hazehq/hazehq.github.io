@@ -538,14 +538,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "ticket staff",
-  "category": "Tickets",
-  "description": "Choose the staff role that can see every ticket",
-  "syntax": ",ticket staff <role>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "giveaway",
   "category": "Giveaways",
   "description": "Run giveaways",
