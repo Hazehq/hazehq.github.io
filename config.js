@@ -5,7 +5,7 @@
 window.FLED = {
   CLIENT_ID: "1576481652903907328",
   SUPPORT_URL: "https://discord.gg/EVAf7aFeNb",
-  DASHBOARD_URL: "",
+  DASHBOARD_URL: "https://worker-production-3f09730f.up.railway.app",
 };
 
 (function () {
