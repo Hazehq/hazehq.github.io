@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hazehq.github.io/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=69ce71ca">
+<link rel="stylesheet" href="style.css?v=cdec2062">
 <script src="config.js?v=5575735a"></script>
 <script src="site.js?v=2afe13a2" defer></script>
 <script src="assistant.js?v=ab25e701" defer></script>
@@ -59,8 +59,10 @@
 </section>
 <p class="x-powering reveal" id="powering" hidden>Protecting <b data-n="members">0</b> members across <b data-n="servers">0</b> servers</p>
 
+<a class="x-scroll" href="#features" aria-label="See what haze can do">See what haze can do <i data-lucide="chevron-down"></i></a>
+
 <!-- security -->
-<section class="wrap x-sec">
+<section class="wrap x-sec" id="features">
   <div class="x-head reveal"><span class="x-badge"><i data-lucide="lock"></i></span>
     <h2><span class="tint">Security</span> that runs itself</h2><p>Raids, nukes and spam are stopped before your staff have to step in.</p></div>
   <div class="x-bento">
@@ -151,6 +153,9 @@
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
   if (window.lucide) lucide.createIcons();
+  // the "see what haze can do" hint fades once someone starts scrolling
+  const hint = document.querySelector(".x-scroll");
+  if (hint) addEventListener("scroll", () => hint.classList.toggle("gone", scrollY > 120), { passive: true });
   if (window.FLED_COMMANDS) document.getElementById("stat-cmds").textContent = window.FLED_COMMANDS.length;
   // live member and server counts from the dashboard (hidden if it can't be reached)
   fetch("https://hazebot.up.railway.app/api/stats").then((r) => r.ok ? r.json() : null).then((s) => {

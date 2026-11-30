@@ -400,3 +400,12 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
   .x-cloud { right: 2%; top: auto; bottom: 0; width: 84px; }
   .x-chips { height: 250px; }
 }
+/* scroll hint at the bottom of the first screen */
+.x-scroll { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 30; display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px; border-radius: 999px; text-decoration: none; color: #fff; font-weight: 700; font-size: 14.5px; white-space: nowrap;
+  background-color: rgba(14, 14, 14, .85); background-image: linear-gradient(rgba(229, 226, 218, .16), rgba(120, 118, 112, .14));
+  border: 1px solid rgba(255, 255, 255, .1); backdrop-filter: blur(8px); box-shadow: 0 12px 40px -12px #000; transition: opacity .35s, transform .35s; }
+.x-scroll svg { width: 17px !important; height: 17px !important; animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(4px); } }
+.x-scroll.gone { opacity: 0; pointer-events: none; transform: translate(-50%, 12px); }
+@media (prefers-reduced-motion: reduce) { .x-scroll svg { animation: none; } }
