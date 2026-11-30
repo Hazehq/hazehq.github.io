@@ -531,6 +531,14 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "command hints",
+  "category": "Settings",
+  "description": "Turn 'did you mean' suggestions for mistyped commands on or off",
+  "syntax": ",command hints <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "command ignore",
   "category": "Settings",
   "description": "Make haze ignore commands in a channel (run again to undo)",
@@ -1425,6 +1433,59 @@ window.FLED_COMMANDS = [
   "aliases": [
    "rep",
    "vanityroles"
+  ]
+ },
+ {
+  "name": "backup",
+  "category": "Backups",
+  "description": "Back up your server and rebuild it after a nuke",
+  "syntax": ",backup",
+  "permissions": "manage_guild",
+  "aliases": [
+   "backups"
+  ]
+ },
+ {
+  "name": "backup auto",
+  "category": "Backups",
+  "description": "Turn daily automatic backups on or off",
+  "syntax": ",backup auto <state>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "backup create",
+  "category": "Backups",
+  "description": "Save a backup of this server's roles and channels now",
+  "syntax": ",backup create",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "backup delete",
+  "category": "Backups",
+  "description": "Delete a backup (owner only)",
+  "syntax": ",backup delete <backup_id>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "backup load",
+  "category": "Backups",
+  "description": "Rebuild deleted roles and channels from a backup (owner only)",
+  "syntax": ",backup load <backup_id>",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "quicksetup",
+  "category": "Onboarding",
+  "description": "Turn on the recommended settings in one go",
+  "syntax": ",quicksetup",
+  "permissions": "manage_guild",
+  "aliases": [
+   "qs",
+   "quickstart"
   ]
  },
  {
