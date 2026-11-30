@@ -31,6 +31,18 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "dashboard",
+  "category": "Information",
+  "description": "Open haze's dashboard to set everything up in your browser",
+  "syntax": ",dashboard",
+  "permissions": "None",
+  "aliases": [
+   "dash",
+   "panel",
+   "config"
+  ]
+ },
+ {
   "name": "help",
   "category": "Information",
   "description": "Get the command list, or details for one command",
@@ -95,16 +107,9 @@ window.FLED_COMMANDS = [
   "syntax": ",status",
   "permissions": "None",
   "aliases": [
-   "health"
+   "health",
+   "uptime"
   ]
- },
- {
-  "name": "uptime",
-  "category": "Information",
-  "description": "How long the bot has been online",
-  "syntax": ",uptime",
-  "permissions": "None",
-  "aliases": []
  },
  {
   "name": "userinfo",
@@ -343,30 +348,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "antinuke limit",
-  "category": "Security",
-  "description": "How many actions in a minute count as nuking (antinuke admins)",
-  "syntax": ",antinuke limit <actions>",
-  "permissions": "Antinuke admin",
-  "aliases": []
- },
- {
-  "name": "antinuke punishment",
-  "category": "Security",
-  "description": "Choose what happens to someone caught nuking (antinuke admins)",
-  "syntax": ",antinuke punishment <punishment>",
-  "permissions": "Antinuke admin",
-  "aliases": []
- },
- {
-  "name": "antinuke toggle",
-  "category": "Security",
-  "description": "Turn antinuke on or off (antinuke admins)",
-  "syntax": ",antinuke toggle <state>",
-  "permissions": "Antinuke admin",
-  "aliases": []
- },
- {
   "name": "antinuke trust",
   "category": "Security",
   "description": "Make someone an antinuke admin, or remove them (owner only)",
@@ -385,59 +366,11 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "antiraid action",
-  "category": "Security",
-  "description": "What happens to accounts antiraid catches",
-  "syntax": ",antiraid action <action>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "antiraid age",
-  "category": "Security",
-  "description": "Catch accounts younger than this many days (0 turns it off)",
-  "syntax": ",antiraid age <days>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "antiraid avatar",
-  "category": "Security",
-  "description": "Catch accounts with no profile picture",
-  "syntax": ",antiraid avatar <state>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "antiraid clean",
   "category": "Security",
   "description": "Kick or ban everyone who joined recently (e.g. 10m)",
   "syntax": ",antiraid clean <within> [action]",
   "permissions": "administrator",
-  "aliases": []
- },
- {
-  "name": "antiraid honeypot",
-  "category": "Security",
-  "description": "Set a bait channel: anyone who posts there is softbanned",
-  "syntax": ",antiraid honeypot [channel]",
-  "permissions": "administrator",
-  "aliases": []
- },
- {
-  "name": "antiraid joins",
-  "category": "Security",
-  "description": "How many joins in 10 seconds count as a raid",
-  "syntax": ",antiraid joins <amount>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "antiraid toggle",
-  "category": "Security",
-  "description": "Turn antiraid on or off",
-  "syntax": ",antiraid toggle <state>",
-  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -465,34 +398,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "automod invites",
-  "category": "Security",
-  "description": "Delete Discord invite links",
-  "syntax": ",automod invites <state>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "automod mentions",
-  "category": "Security",
-  "description": "Max pings in one message (0 turns it off)",
-  "syntax": ",automod mentions <limit>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "automod removeword",
   "category": "Security",
   "description": "Unblock a word or phrase",
   "syntax": ",automod removeword <word>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "automod spam",
-  "category": "Security",
-  "description": "Time out members who send messages too fast",
-  "syntax": ",automod spam <state>",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -531,14 +440,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "command hints",
-  "category": "Settings",
-  "description": "Turn 'did you mean' suggestions for mistyped commands on or off",
-  "syntax": ",command hints <state>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "command ignore",
   "category": "Settings",
   "description": "Make haze ignore commands in a channel (run again to undo)",
@@ -555,58 +456,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "command unrestrict",
-  "category": "Settings",
-  "description": "Let everyone use a role-locked command again",
-  "syntax": ",command unrestrict <name>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "dmnotices",
-  "category": "Settings",
-  "description": "Turn on or off the DMs members get when they're punished",
-  "syntax": ",dmnotices <state>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "goodbye",
   "category": "Settings",
   "description": "Set up goodbye messages for members who leave",
   "syntax": ",goodbye",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye channel",
-  "category": "Settings",
-  "description": "Choose where goodbye messages go (turns them on)",
-  "syntax": ",goodbye channel <channel>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye embed",
-  "category": "Settings",
-  "description": "See or turn off the custom goodbye embed made with ,embed",
-  "syntax": ",goodbye embed [state]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye message",
-  "category": "Settings",
-  "description": "Change the goodbye message text",
-  "syntax": ",goodbye message <text>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye off",
-  "category": "Settings",
-  "description": "Turn goodbye messages off",
-  "syntax": ",goodbye off",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -627,42 +480,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "modlog off",
-  "category": "Settings",
-  "description": "Turn the mod log off",
-  "syntax": ",modlog off",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "modlog set",
-  "category": "Settings",
-  "description": "Choose the mod log channel",
-  "syntax": ",modlog set <channel>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "prefix",
   "category": "Settings",
-  "description": "See or change the bot's prefix in this server",
-  "syntax": ",prefix",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "prefix reset",
-  "category": "Settings",
-  "description": "Reset the prefix to the default",
-  "syntax": ",prefix reset",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "prefix set",
-  "category": "Settings",
-  "description": "Change the prefix",
-  "syntax": ",prefix set <prefix>",
+  "description": "See or change the prefix (,prefix ! to change it, ,prefix reset to go back)",
+  "syntax": ",prefix [new]",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -671,38 +492,6 @@ window.FLED_COMMANDS = [
   "category": "Settings",
   "description": "Set up welcome messages for new members",
   "syntax": ",welcome",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome channel",
-  "category": "Settings",
-  "description": "Choose where welcome messages go (turns them on)",
-  "syntax": ",welcome channel <channel>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome embed",
-  "category": "Settings",
-  "description": "See or turn off the custom welcome embed made with ,embed",
-  "syntax": ",welcome embed [state]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome message",
-  "category": "Settings",
-  "description": "Change the welcome message text",
-  "syntax": ",welcome message <text>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome off",
-  "category": "Settings",
-  "description": "Turn welcome messages off",
-  "syntax": ",welcome off",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -874,38 +663,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "boost channel",
-  "category": "Community",
-  "description": "Choose where boost messages go (turns them on)",
-  "syntax": ",boost channel <channel>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "boost message",
-  "category": "Community",
-  "description": "Change the boost message",
-  "syntax": ",boost message <text>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "boost off",
-  "category": "Community",
-  "description": "Turn boost messages off",
-  "syntax": ",boost off",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "boost roles",
-  "category": "Community",
-  "description": "Let boosters make their own custom role",
-  "syntax": ",boost roles <state>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "boost test",
   "category": "Community",
   "description": "Preview the boost message",
@@ -944,38 +701,6 @@ window.FLED_COMMANDS = [
   "category": "Community",
   "description": "Repost popular messages to a highlights channel",
   "syntax": ",starboard",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "starboard emoji",
-  "category": "Community",
-  "description": "Change the emoji that counts (default ⭐)",
-  "syntax": ",starboard emoji <emoji>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "starboard off",
-  "category": "Community",
-  "description": "Turn the starboard off",
-  "syntax": ",starboard off",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "starboard set",
-  "category": "Community",
-  "description": "Choose the starboard channel",
-  "syntax": ",starboard set <channel>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "starboard threshold",
-  "category": "Community",
-  "description": "How many reactions a message needs",
-  "syntax": ",starboard threshold <amount>",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -1328,22 +1053,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "levels channel",
-  "category": "Levels",
-  "description": "Send level-up messages to one channel",
-  "syntax": ",levels channel [channel]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "levels message",
-  "category": "Levels",
-  "description": "Change the level-up message",
-  "syntax": ",levels message [text]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "levels removerole",
   "category": "Levels",
   "description": "Stop giving a role at a level",
@@ -1364,14 +1073,6 @@ window.FLED_COMMANDS = [
   "category": "Levels",
   "description": "Set a member's level",
   "syntax": ",levels setlevel <member> <level>",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "levels toggle",
-  "category": "Levels",
-  "description": "Turn leveling on or off",
-  "syntax": ",levels toggle <state>",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -1400,22 +1101,6 @@ window.FLED_COMMANDS = [
   "category": "Logging",
   "description": "Stop or start logging a channel, category or member",
   "syntax": ",logs ignore [channel] [member]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs off",
-  "category": "Logging",
-  "description": "Stop logging an event type (or everything)",
-  "syntax": ",logs off [event]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs set",
-  "category": "Logging",
-  "description": "Choose where an event type (or every event) is logged",
-  "syntax": ",logs set <channel> [event]",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -1476,14 +1161,6 @@ window.FLED_COMMANDS = [
   "aliases": [
    "backups"
   ]
- },
- {
-  "name": "backup auto",
-  "category": "Backups",
-  "description": "Turn daily automatic backups on or off",
-  "syntax": ",backup auto <state>",
-  "permissions": "manage_guild",
-  "aliases": []
  },
  {
   "name": "backup create",
