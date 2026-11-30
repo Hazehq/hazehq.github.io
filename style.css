@@ -37,7 +37,11 @@ a { color: inherit; }
 .pill-nav { display: flex; gap: 4px; padding: 5px; border: 1px solid var(--line); border-radius: 999px; background: rgba(20, 17, 17, .92); }
 .pill-nav a { padding: 7px 14px; border-radius: 999px; text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 700; }
 .pill-nav a:hover, .pill-nav a.on { color: var(--text); background: rgba(255, 255, 255, .06); }
-.top .cta { justify-self: end; }
+.top .cta { justify-self: end; display: flex; gap: 8px; align-items: center; }
+.btn svg { width: 17px; height: 17px; flex: none; }
+.dash-btn { gap: 8px; }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--muted); }
+.btn.ghost:hover { color: var(--text); }
 
 /* buttons */
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; font-weight: 700; font-size: 15px;
@@ -152,8 +156,19 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 .totop.show { opacity: 1; pointer-events: auto; }
 
 /* reveal on scroll (only when JS runs) */
-.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-.js .reveal.in { opacity: 1; transform: none; }
+/* entrance: the wordmark's letters rise in one by one, everything else un-blurs after (springy ease) */
+@keyframes letter-in { from { opacity: 0; transform: translateY(75px); filter: blur(10px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes unblur { from { opacity: 0; filter: blur(10px); transform: translateY(12px); } to { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes glow-in { from { text-shadow: none; } }
+.js .wordmark span { display: inline-block; opacity: 0; animation: letter-in .9s cubic-bezier(.2,1.25,.35,1) forwards;
+  animation-delay: calc(.1s + var(--n) * 90ms); will-change: transform, filter; }
+.js .wordmark { animation: glow-in 1.4s ease .5s backwards; }
+.js .enter { opacity: 0; animation: unblur .8s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: calc(var(--n) * 90ms); }
+.js .top { animation: unblur .7s ease .05s backwards; }
+@media (prefers-reduced-motion: reduce) { .js .wordmark span, .js .enter, .js .top { animation: none; opacity: 1; } }
+.js .reveal { opacity: 0; transform: translateY(50px); filter: blur(10px);
+  transition: opacity .8s ease, transform .9s cubic-bezier(.2,1.1,.35,1), filter .8s ease; }
+.js .reveal.in { opacity: 1; transform: none; filter: none; }
 
 /* commands page */
 .cmd-layout { display: grid; grid-template-columns: 220px 1fr; gap: 28px; padding: 40px 0 20px; }
@@ -219,6 +234,7 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
   .update { padding: 18px; } .update header { grid-template-columns: auto 1fr; } .meta { grid-column: 1 / -1; text-align: left; display: flex; gap: 10px; align-items: baseline; }
   .group li span { min-width: 64px; }
   .top { grid-template-columns: 1fr auto; } .pill-nav { display: none; }
+  .top .invite-btn { display: none; }
   .hero { grid-template-columns: 1fr; padding: 60px 0 50px; } .chips { height: 210px; }
   .bento, .features { grid-template-columns: 1fr; }
   .foot { grid-template-columns: 1fr 1fr; }
@@ -227,7 +243,8 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
   section { padding: 56px 0; } .arc { height: 60px; } .head { margin-bottom: 30px; }
   .card { min-height: 0; } .hero { padding-top: 40px; }
 }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .wordmark span, .js .enter, .js .reveal { opacity: 1 !important; filter: none !important; transform: none !important; } }
 
 /* "ask haze" help chat */
 .hz-btn { position: fixed; right: 18px; bottom: 18px; z-index: 9999; width: 58px; height: 58px; border-radius: 50%; border: 1px solid var(--line-2);

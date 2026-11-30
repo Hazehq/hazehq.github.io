@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hazehq.github.io/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=ef2e3e93">
+<link rel="stylesheet" href="style.css?v=9d43d195">
 <script src="config.js?v=943c4b76"></script>
 <script src="site.js?v=2afe13a2" defer></script>
 <script src="assistant.js?v=ab25e701" defer></script>
@@ -29,26 +29,29 @@
     <a href="commands.html">Commands</a>
     <a href="index.html#features">Features</a>
     <a href="changelog.html">Updates</a>
-    <a data-dashboard href="#" hidden>Dashboard</a>
     <a data-support href="#" target="_blank" rel="noopener">Support</a>
     <a href="privacy.html">Privacy</a>
   </nav>
-  <a class="btn gold cta" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+  <div class="cta">
+    <a class="btn dash-btn" data-dashboard href="https://worker-production-3f09730f.up.railway.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
+    <a class="btn gold invite-btn" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+  </div>
 </header>
 <main>
 <div class="glow" style="width:min(700px,100vw);height:700px;left:50%;transform:translateX(-50%);top:-120px;--glow:#2a2a2a"></div>
 <section class="wrap hero">
-  <div class="reveal">
-    <div class="wordmark" aria-hidden="true">haze</div>
-    <h1>Keep your server safe, organized and active</h1>
-    <p>Antinuke, antiraid, automod, logs, tickets and levels, each with its own setup panel. Free, with no premium tier.</p>
-    <div class="actions">
+  <div class="intro">
+    <div class="wordmark" aria-label="haze"><span style="--n:0">h</span><span style="--n:1">a</span><span style="--n:2">z</span><span style="--n:3">e</span></div>
+    <h1 class="enter" style="--n:5">Keep your server safe, organized and active</h1>
+    <p class="enter" style="--n:6">Antinuke, antiraid, automod, logs, tickets and levels. Set it all up from the dashboard, no commands to remember.</p>
+    <div class="actions enter" style="--n:7">
       <a class="btn gold" data-invite href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg> Add to Discord</a>
-      <a class="btn" href="commands.html">Commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" data-dashboard href="https://worker-production-3f09730f.up.railway.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg> Open dashboard</a>
+      <a class="btn ghost" href="commands.html">Commands <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
-<div class="wrap stats reveal"><span><b id="stat-cmds">90+</b> commands</span><span><b id="stat-cats">13</b> categories</span><span><b>Free</b> forever</span></div>
+<div class="wrap stats enter" style="--n:8"><span><b id="stat-cmds">90+</b> commands</span><span><b id="stat-cats">13</b> categories</span><span><b>Free</b> to use</span></div>
 
 <svg class="arc" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
   <path d="M0 110 Q600 -40 1200 110" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="1 7"/>
