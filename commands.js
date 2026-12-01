@@ -203,13 +203,67 @@ window.FLED_COMMANDS = [
  {
   "name": "purge",
   "category": "Moderation",
-  "description": "Delete recent messages, optionally from one member",
+  "description": "Delete recent messages: all, one member's, bots, links, images...",
   "syntax": ",purge <amount> [member]",
   "permissions": "manage_messages",
   "aliases": [
    "clear",
    "c"
   ]
+ },
+ {
+  "name": "purge bots",
+  "category": "Moderation",
+  "description": "Delete messages from bots",
+  "syntax": ",purge bots [amount]",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "purge contains",
+  "category": "Moderation",
+  "description": "Delete messages containing a word",
+  "syntax": ",purge contains <word> [amount]",
+  "permissions": "manage_messages",
+  "aliases": [
+   "has",
+   "word"
+  ]
+ },
+ {
+  "name": "purge embeds",
+  "category": "Moderation",
+  "description": "Delete messages with embeds",
+  "syntax": ",purge embeds [amount]",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "purge humans",
+  "category": "Moderation",
+  "description": "Delete messages from people (not bots)",
+  "syntax": ",purge humans [amount]",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "purge images",
+  "category": "Moderation",
+  "description": "Delete messages with images or files",
+  "syntax": ",purge images [amount]",
+  "permissions": "manage_messages",
+  "aliases": [
+   "files",
+   "attachments"
+  ]
+ },
+ {
+  "name": "purge links",
+  "category": "Moderation",
+  "description": "Delete messages with links",
+  "syntax": ",purge links [amount]",
+  "permissions": "manage_messages",
+  "aliases": []
  },
  {
   "name": "setup",
@@ -479,11 +533,80 @@ window.FLED_COMMANDS = [
  {
   "name": "role",
   "category": "Roles",
-  "description": "Give or take away a role from a member",
+  "description": "Give or take a role, or manage roles (create, delete, color...)",
   "syntax": ",role <member> <role>",
   "permissions": "manage_roles",
   "aliases": [
    "r"
+  ]
+ },
+ {
+  "name": "role all",
+  "category": "Roles",
+  "description": "Give a role to everyone, or take it from everyone",
+  "syntax": ",role all <action> <role>",
+  "permissions": "Manage Server",
+  "aliases": [
+   "everyone"
+  ]
+ },
+ {
+  "name": "role color",
+  "category": "Roles",
+  "description": "Change a role's color",
+  "syntax": ",role color <role> <color>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "colour"
+  ]
+ },
+ {
+  "name": "role create",
+  "category": "Roles",
+  "description": "Make a new role",
+  "syntax": ",role create <name>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "make",
+   "new"
+  ]
+ },
+ {
+  "name": "role delete",
+  "category": "Roles",
+  "description": "Delete a role",
+  "syntax": ",role delete <role>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "del"
+  ]
+ },
+ {
+  "name": "role hoist",
+  "category": "Roles",
+  "description": "Show a role separately in the member list (or stop)",
+  "syntax": ",role hoist <role>",
+  "permissions": "manage_roles",
+  "aliases": []
+ },
+ {
+  "name": "role rename",
+  "category": "Roles",
+  "description": "Rename a role",
+  "syntax": ",role rename <role> <name>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "name"
+  ]
+ },
+ {
+  "name": "role temp",
+  "category": "Roles",
+  "description": "Give someone a role for a while (e.g. 1d)",
+  "syntax": ",role temp <member> <duration> <role>",
+  "permissions": "manage_roles",
+  "aliases": [
+   "temporary"
   ]
  },
  {
@@ -1275,6 +1398,639 @@ window.FLED_COMMANDS = [
   "category": "Social",
   "description": "Stop a highlight",
   "syntax": ",highlight remove <word>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "bite",
+  "category": "Roleplay",
+  "description": "Bite someone",
+  "syntax": ",bite [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "blush",
+  "category": "Roleplay",
+  "description": "Blush",
+  "syntax": ",blush [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "cry",
+  "category": "Roleplay",
+  "description": "Cry",
+  "syntax": ",cry [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "cuddle",
+  "category": "Roleplay",
+  "description": "Cuddle someone",
+  "syntax": ",cuddle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "dance",
+  "category": "Roleplay",
+  "description": "Dance",
+  "syntax": ",dance [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "facepalm",
+  "category": "Roleplay",
+  "description": "Facepalm",
+  "syntax": ",facepalm [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "handhold",
+  "category": "Roleplay",
+  "description": "Handhold someone",
+  "syntax": ",handhold [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "hug",
+  "category": "Roleplay",
+  "description": "Hug someone",
+  "syntax": ",hug [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "kiss",
+  "category": "Roleplay",
+  "description": "Kiss someone",
+  "syntax": ",kiss [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "laugh",
+  "category": "Roleplay",
+  "description": "Laugh",
+  "syntax": ",laugh [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "nuzzle",
+  "category": "Roleplay",
+  "description": "Nuzzle someone",
+  "syntax": ",nuzzle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "pat",
+  "category": "Roleplay",
+  "description": "Pat someone",
+  "syntax": ",pat [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "pinch",
+  "category": "Roleplay",
+  "description": "Pinch someone",
+  "syntax": ",pinch [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "poke",
+  "category": "Roleplay",
+  "description": "Poke someone",
+  "syntax": ",poke [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "punch",
+  "category": "Roleplay",
+  "description": "Punch someone",
+  "syntax": ",punch [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay",
+  "category": "Roleplay",
+  "description": "Hug, pat, kiss and more (or use ,hug @someone)",
+  "syntax": ",roleplay",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay bite",
+  "category": "Roleplay",
+  "description": "Bite someone",
+  "syntax": ",roleplay bite [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay blush",
+  "category": "Roleplay",
+  "description": "Blush",
+  "syntax": ",roleplay blush [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay cry",
+  "category": "Roleplay",
+  "description": "Cry",
+  "syntax": ",roleplay cry [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay cuddle",
+  "category": "Roleplay",
+  "description": "Cuddle someone",
+  "syntax": ",roleplay cuddle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay dance",
+  "category": "Roleplay",
+  "description": "Dance",
+  "syntax": ",roleplay dance [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay facepalm",
+  "category": "Roleplay",
+  "description": "Facepalm",
+  "syntax": ",roleplay facepalm [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay handhold",
+  "category": "Roleplay",
+  "description": "Handhold someone",
+  "syntax": ",roleplay handhold [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay hug",
+  "category": "Roleplay",
+  "description": "Hug someone",
+  "syntax": ",roleplay hug [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay kiss",
+  "category": "Roleplay",
+  "description": "Kiss someone",
+  "syntax": ",roleplay kiss [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay laugh",
+  "category": "Roleplay",
+  "description": "Laugh",
+  "syntax": ",roleplay laugh [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay nuzzle",
+  "category": "Roleplay",
+  "description": "Nuzzle someone",
+  "syntax": ",roleplay nuzzle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay pat",
+  "category": "Roleplay",
+  "description": "Pat someone",
+  "syntax": ",roleplay pat [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay pinch",
+  "category": "Roleplay",
+  "description": "Pinch someone",
+  "syntax": ",roleplay pinch [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay poke",
+  "category": "Roleplay",
+  "description": "Poke someone",
+  "syntax": ",roleplay poke [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay punch",
+  "category": "Roleplay",
+  "description": "Punch someone",
+  "syntax": ",roleplay punch [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay shrug",
+  "category": "Roleplay",
+  "description": "Shrug",
+  "syntax": ",roleplay shrug [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay slap",
+  "category": "Roleplay",
+  "description": "Slap someone",
+  "syntax": ",roleplay slap [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay tickle",
+  "category": "Roleplay",
+  "description": "Tickle someone",
+  "syntax": ",roleplay tickle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay wave",
+  "category": "Roleplay",
+  "description": "Wave",
+  "syntax": ",roleplay wave [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "roleplay wink",
+  "category": "Roleplay",
+  "description": "Wink",
+  "syntax": ",roleplay wink [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "shrug",
+  "category": "Roleplay",
+  "description": "Shrug",
+  "syntax": ",shrug [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "slap",
+  "category": "Roleplay",
+  "description": "Slap someone",
+  "syntax": ",slap [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickle",
+  "category": "Roleplay",
+  "description": "Tickle someone",
+  "syntax": ",tickle [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "wave",
+  "category": "Roleplay",
+  "description": "Wave",
+  "syntax": ",wave [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "wink",
+  "category": "Roleplay",
+  "description": "Wink",
+  "syntax": ",wink [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "dare",
+  "category": "Games",
+  "description": "A dare",
+  "syntax": ",dare",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game",
+  "category": "Games",
+  "description": "Quick games (or use ,rps, ,ttt, ,trivia directly)",
+  "syntax": ",game",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game dare",
+  "category": "Games",
+  "description": "A dare",
+  "syntax": ",game dare",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game rate",
+  "category": "Games",
+  "description": "haze rates anything out of 10",
+  "syntax": ",game rate <thing>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game rps",
+  "category": "Games",
+  "description": "Rock paper scissors against haze",
+  "syntax": ",game rps",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game ship",
+  "category": "Games",
+  "description": "How well two people match",
+  "syntax": ",game ship <member> [other]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game tictactoe",
+  "category": "Games",
+  "description": "Tic-tac-toe against a friend",
+  "syntax": ",game tictactoe <opponent>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game trivia",
+  "category": "Games",
+  "description": "A random trivia question",
+  "syntax": ",game trivia",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game truth",
+  "category": "Games",
+  "description": "A truth question",
+  "syntax": ",game truth",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "game wyr",
+  "category": "Games",
+  "description": "Would you rather",
+  "syntax": ",game wyr",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "rate",
+  "category": "Games",
+  "description": "haze rates anything out of 10",
+  "syntax": ",rate <thing>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "rps",
+  "category": "Games",
+  "description": "Rock paper scissors against haze",
+  "syntax": ",rps",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "ship",
+  "category": "Games",
+  "description": "How well two people match",
+  "syntax": ",ship <member> [other]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tictactoe",
+  "category": "Games",
+  "description": "Tic-tac-toe against a friend",
+  "syntax": ",tictactoe <opponent>",
+  "permissions": "None",
+  "aliases": [
+   "ttt"
+  ]
+ },
+ {
+  "name": "trivia",
+  "category": "Games",
+  "description": "A random trivia question",
+  "syntax": ",trivia",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "truth",
+  "category": "Games",
+  "description": "A truth question",
+  "syntax": ",truth",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "wyr",
+  "category": "Games",
+  "description": "Would you rather",
+  "syntax": ",wyr",
+  "permissions": "None",
+  "aliases": [
+   "wouldyourather"
+  ]
+ },
+ {
+  "name": "color",
+  "category": "Handy",
+  "description": "Preview a color",
+  "syntax": ",color <color>",
+  "permissions": "None",
+  "aliases": [
+   "colour",
+   "hex"
+  ]
+ },
+ {
+  "name": "define",
+  "category": "Handy",
+  "description": "What a word means",
+  "syntax": ",define <word>",
+  "permissions": "None",
+  "aliases": [
+   "dictionary",
+   "meaning"
+  ]
+ },
+ {
+  "name": "qr",
+  "category": "Handy",
+  "description": "Turn text or a link into a QR code",
+  "syntax": ",qr <text>",
+  "permissions": "None",
+  "aliases": [
+   "qrcode"
+  ]
+ },
+ {
+  "name": "time",
+  "category": "Handy",
+  "description": "Someone's local time",
+  "syntax": ",time [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "timestamp",
+  "category": "Handy",
+  "description": "Make a Discord timestamp that shows in everyone's own time",
+  "syntax": ",timestamp <when>",
+  "permissions": "None",
+  "aliases": [
+   "ts"
+  ]
+ },
+ {
+  "name": "timezone",
+  "category": "Handy",
+  "description": "Set your timezone so others can see your local time",
+  "syntax": ",timezone [member]",
+  "permissions": "None",
+  "aliases": [
+   "tz"
+  ]
+ },
+ {
+  "name": "timezone remove",
+  "category": "Handy",
+  "description": "Forget your timezone",
+  "syntax": ",timezone remove",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "timezone set",
+  "category": "Handy",
+  "description": "Set your timezone (e.g. EST, London, Asia/Tokyo)",
+  "syntax": ",timezone set <zone>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "weather",
+  "category": "Handy",
+  "description": "The weather anywhere",
+  "syntax": ",weather <place>",
+  "permissions": "None",
+  "aliases": [
+   "forecast"
+  ]
+ },
+ {
+  "name": "emojiinfo",
+  "category": "VoiceMod",
+  "description": "Info about a custom emoji",
+  "syntax": ",emojiinfo <emoji>",
+  "permissions": "None",
+  "aliases": [
+   "ei"
+  ]
+ },
+ {
+  "name": "sticker",
+  "category": "VoiceMod",
+  "description": "Info about the sticker in your message or the one you reply to",
+  "syntax": ",sticker",
+  "permissions": "None",
+  "aliases": [
+   "si2",
+   "stickerinfo"
+  ]
+ },
+ {
+  "name": "voice",
+  "category": "VoiceMod",
+  "description": "Voice moderation: move, mute, deafen, kick",
+  "syntax": ",voice",
+  "permissions": "None",
+  "aliases": [
+   "vcmod"
+  ]
+ },
+ {
+  "name": "voice deafen",
+  "category": "VoiceMod",
+  "description": "Server-deafen someone in voice",
+  "syntax": ",voice deafen <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voice kick",
+  "category": "VoiceMod",
+  "description": "Disconnect someone from voice",
+  "syntax": ",voice kick <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voice moveall",
+  "category": "VoiceMod",
+  "description": "Move everyone from your voice channel to another",
+  "syntax": ",voice moveall <channel>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voice mute",
+  "category": "VoiceMod",
+  "description": "Server-mute someone in voice",
+  "syntax": ",voice mute <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voice undeafen",
+  "category": "VoiceMod",
+  "description": "Undo a server deafen",
+  "syntax": ",voice undeafen <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "voice unmute",
+  "category": "VoiceMod",
+  "description": "Undo a server mute",
+  "syntax": ",voice unmute <member>",
   "permissions": "None",
   "aliases": []
  },
