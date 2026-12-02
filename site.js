@@ -22,13 +22,18 @@ document.addEventListener("DOMContentLoaded", () => {
   let pos = 0, R = 500, anim = null;
 
   function radius() { const w = stage.clientWidth; R = w < 700 ? 460 : 520; }
+  let fit = 1;                                         // shrink the cards if the screen is short
+  function measure() {
+    const tallest = Math.max(...cards.map((c) => c.offsetHeight));
+    fit = Math.min(1, (stage.clientHeight * 0.78) / tallest);
+  }
   function render() {
     const cx = stage.clientWidth / 2, cy = stage.clientHeight / 2;
     cards.forEach((c, i) => {
       const d = i - pos, a = d * STEP, ad = Math.abs(d);
       c.style.setProperty("--x", (-(1 - Math.cos(a)) * R) + "px");
       c.style.setProperty("--y", (Math.sin(a) * R) + "px");
-      c.style.setProperty("--s", Math.max(0.6, 1 - ad * 0.14));
+      c.style.setProperty("--s", Math.max(0.6, 1 - ad * 0.14) * fit);
       c.style.setProperty("--o", Math.max(0, 1 - ad * 0.35));
       c.style.setProperty("--z", Math.round(100 - ad * 10));
       c.style.visibility = ad > 2.6 ? "hidden" : "visible";
@@ -96,6 +101,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); settle(Math.round(pos) + 1); }
     if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); settle(Math.round(pos) - 1); }
   });
-  addEventListener("resize", () => { radius(); render(); });
-  radius(); render();
+  addEventListener("resize", () => { radius(); measure(); render(); });
+  radius(); measure(); render();
 })();

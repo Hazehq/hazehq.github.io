@@ -425,3 +425,23 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 .earlier { text-align: center; margin-top: 36px; color: var(--muted); }
 .earlier h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); margin: 0 0 8px; }
 @media (max-width: 880px) { .wheel-stage { height: 640px; } .wheel-on .update { padding: 18px; } }
+
+/* the patch notes page fits on one screen, so swiping anywhere spins the wheel and there's nothing else to scroll to */
+body:has(#wheel) { height: 100vh; height: 100dvh; overflow: hidden; display: flex; flex-direction: column; }
+body:has(#wheel) > footer, body:has(#wheel) .totop { display: none; }
+body:has(#wheel) > main { flex: 1; min-height: 0; display: flex; flex-direction: column; width: 100%; }
+body:has(#wheel) .notes-hero { padding: 18px 0 4px; }
+body:has(#wheel) .notes-hero .badge { display: none; }
+body:has(#wheel) .notes-hero h1 { font-size: clamp(28px, 5vw, 42px); margin: 0 0 4px; }
+body:has(#wheel) .notes-hero p { margin: 0; font-size: 14px; }
+body:has(#wheel) .wheel { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; padding-bottom: 12px; }
+body:has(#wheel) .wheel-stage { flex: 1; height: auto; min-height: 0; }
+.earlier-card .titles p { line-height: 1.7; }
+@media (max-width: 700px) {
+  body:has(#wheel) > .bar, body:has(#wheel) .notes-hero p { display: none; }
+  body:has(#wheel) .notes-hero { padding: 6px 0 0; }
+  .wheel-on .update { padding: 16px; }
+  .wheel-on .titles h2 { font-size: 18px; } .wheel-on .titles p { font-size: 13.5px; }
+  .wheel-on .group li { font-size: 14px; padding: 5px 0; }
+  .wheel-on .group li:nth-child(n+4) { display: none; }
+}
