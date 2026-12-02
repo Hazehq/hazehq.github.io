@@ -410,22 +410,18 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 .x-scroll.gone { opacity: 0; pointer-events: none; transform: translate(-50%, 12px); }
 @media (prefers-reduced-motion: reduce) { .x-scroll svg { animation: none; } }
 
-/* patch notes: a Ferris wheel that faces you. Cards stay upright and ride around a circle */
+/* patch notes: a Ferris wheel that faces you. Drag it up or down and the cards ride around, staying upright */
 .wheel { position: relative; max-width: 980px; margin: 0 auto; padding-bottom: 8px; }
-.wheel-stage { position: relative; height: 350px; margin-top: 90px; }
-.wheel-ring { position: absolute; left: 50%; bottom: -120px; width: 1100px; height: 1100px; margin-left: -550px; border-radius: 50%; border: 1px dashed rgba(229,226,218,.18); pointer-events: none; transition: transform .55s cubic-bezier(.2,.8,.2,1); }
+.wheel-stage { position: relative; height: 620px; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab;
+  mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent); }
+.wheel-stage.dragging { cursor: grabbing; }
+.wheel-ring { position: absolute; border-radius: 50%; border: 1px dashed rgba(229,226,218,.2); pointer-events: none; }
 .wheel-ring .hub { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px; border-radius: 50%; background: var(--panel); border: 2px solid var(--dim); }
-.wheel-on .update { position: absolute; left: 50%; top: 0; width: min(560px, 88%); height: 310px; margin: 0; overflow: hidden; cursor: pointer;
-  transform: translateX(-50%) translate(var(--x, 0px), var(--y, 0px)) scale(var(--s, 1)); opacity: var(--o, 1); z-index: var(--z, 1);
-  transition: transform .55s cubic-bezier(.2,.8,.2,1), opacity .4s; will-change: transform; }
+.wheel-on .update { position: absolute; left: 50%; top: 50%; width: min(560px, 86%); height: auto; margin: 0;
+  transform: translate(-50%, -50%) translate(var(--x, 0px), var(--y, 0px)) scale(var(--s, 1)); opacity: var(--o, 1); z-index: var(--z, 1); will-change: transform; }
 .wheel-on .update:not(.active) { filter: saturate(.7) brightness(.8); }
-.wheel-on .update.active { cursor: default; }
-.wheel-ui { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 18px; }
-.wheel-btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: var(--panel); color: var(--text); font-size: 22px; line-height: 1; cursor: pointer; }
-.wheel-btn:hover { border-color: var(--accent); }
-.wheel-btn:disabled { opacity: .3; cursor: default; }
+.wheel-ui { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 6px; color: var(--dim); font-size: 12.5px; }
 .wheel-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px rgba(229,226,218,.15); }
 .earlier { text-align: center; margin-top: 36px; color: var(--muted); }
 .earlier h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); margin: 0 0 8px; }
-@media (max-width: 880px) { .wheel-stage { height: 430px; } .wheel-on .update { height: 410px; padding: 18px; } .wheel-ring { width: 760px; height: 760px; margin-left: -380px; } }
-.wheel-stage{touch-action:pan-y}
+@media (max-width: 880px) { .wheel-stage { height: 640px; } .wheel-on .update { padding: 18px; } }

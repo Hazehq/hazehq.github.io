@@ -8,45 +8,94 @@ document.addEventListener("DOMContentLoaded", () => {
   if (top) addEventListener("scroll", () => top.classList.toggle("show", scrollY > 700), { passive: true });
 });
 
-/* Patch notes Ferris wheel */
+/* Patch notes Ferris wheel: drag up or down (finger or mouse); it follows freely, then glides and settles on a card */
 (function () {
   const wheel = document.getElementById("wheel");
   if (!wheel) return;
+  const stage = wheel.querySelector(".wheel-stage"), ring = wheel.querySelector(".wheel-ring");
   const cards = [...wheel.querySelectorAll(".update")];
   if (cards.length < 2) return;
   wheel.classList.add("wheel-on");
-  const ring = wheel.querySelector(".wheel-ring");
-  const prev = wheel.querySelector('[data-dir="-1"]'), next = wheel.querySelector('[data-dir="1"]');
-  let active = 0;
-  function layout() {
-    const w = wheel.clientWidth, R = Math.max(w * 0.62, 340), step = 0.5;   // radians between cards
+  stage.prepend(ring);
+  const STEP = 0.62;                                   // radians between cards
+  const last = cards.length - 1;
+  let pos = 0, R = 500, anim = null;
+
+  function radius() { const w = stage.clientWidth; R = w < 700 ? 460 : 520; }
+  function render() {
+    const cx = stage.clientWidth / 2, cy = stage.clientHeight / 2;
     cards.forEach((c, i) => {
-      const d = i - active, a = d * step;
-      const x = Math.sin(a) * R * (w < 700 ? 0.62 : 1.0), y = -(1 - Math.cos(a)) * R * 0.9;
-      c.style.setProperty("--x", x + "px"); c.style.setProperty("--y", y + "px");
-      c.style.setProperty("--s", Math.max(0.62, 1 - Math.abs(d) * 0.13));
-      c.style.setProperty("--o", Math.abs(d) > 2 ? 0 : 1 - Math.abs(d) * 0.28);
-      c.style.setProperty("--z", 10 - Math.abs(d));
-      c.style.pointerEvents = Math.abs(d) > 2 ? "none" : "auto";
-      c.classList.toggle("active", d === 0);
+      const d = i - pos, a = d * STEP, ad = Math.abs(d);
+      c.style.setProperty("--x", (-(1 - Math.cos(a)) * R) + "px");
+      c.style.setProperty("--y", (Math.sin(a) * R) + "px");
+      c.style.setProperty("--s", Math.max(0.6, 1 - ad * 0.14));
+      c.style.setProperty("--o", Math.max(0, 1 - ad * 0.35));
+      c.style.setProperty("--z", Math.round(100 - ad * 10));
+      c.style.visibility = ad > 2.6 ? "hidden" : "visible";
+      c.classList.toggle("active", ad < 0.5);
     });
-    ring.style.transform = "rotate(" + (-active * step) + "rad)";
-    prev.disabled = active === 0; next.disabled = active === cards.length - 1;
+    Object.assign(ring.style, { width: 2 * R + "px", height: 2 * R + "px", left: (cx - 2 * R) + "px", top: (cy - R) + "px",
+                                transform: "rotate(" + (-pos * STEP) + "rad)" });
   }
-  function go(n) { active = Math.max(0, Math.min(cards.length - 1, n)); layout(); }
-  prev.onclick = () => go(active - 1); next.onclick = () => go(active + 1);
-  cards.forEach((c, i) => c.addEventListener("click", () => go(i)));
-  addEventListener("resize", layout);
-  wheel.tabIndex = 0;
-  wheel.addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowDown") go(active + 1); if (e.key === "ArrowLeft" || e.key === "ArrowUp") go(active - 1); });
-  let lock = 0;
-  wheel.addEventListener("wheel", (e) => {
-    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;           // vertical scrolling still scrolls the page
-    e.preventDefault();
-    if (Date.now() - lock < 450) return; lock = Date.now(); go(active + (e.deltaX > 0 ? 1 : -1));
+  function clamp(p) {                                  // a little rubber band past the ends
+    if (p < 0) return p * 0.35;
+    if (p > last) return last + (p - last) * 0.35;
+    return p;
+  }
+  function settle(target) {
+    cancelAnimationFrame(anim);
+    target = Math.max(0, Math.min(last, Math.round(target)));
+    const from = pos, t0 = performance.now(), dur = 520 + Math.min(500, Math.abs(target - from) * 220);
+    (function tick(now) {
+      const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 4);   // smooth ease-out
+      pos = from + (target - from) * e; render();
+      if (t < 1) anim = requestAnimationFrame(tick);
+    })(t0);
+  }
+
+  // dragging
+  let startY = 0, startPos = 0, moved = 0, samples = [];
+  stage.addEventListener("pointerdown", (e) => {
+    cancelAnimationFrame(anim);
+    stage.setPointerCapture(e.pointerId); stage.classList.add("dragging");
+    startY = e.clientY; startPos = pos; moved = 0; samples = [[e.timeStamp, pos]];
+  });
+  stage.addEventListener("pointermove", (e) => {
+    if (!stage.classList.contains("dragging")) return;
+    const dy = e.clientY - startY; moved = Math.max(moved, Math.abs(dy));
+    pos = clamp(startPos - dy / (R * STEP * 0.95));
+    samples.push([e.timeStamp, pos]); if (samples.length > 6) samples.shift();
+    render();
+  });
+  function release(e) {
+    if (!stage.classList.contains("dragging")) return;
+    stage.classList.remove("dragging");
+    if (moved < 6) {                                   // a tap: bring the tapped card to the front
+      const hit = e.target.closest && e.target.closest(".update");
+      return settle(hit ? cards.indexOf(hit) : pos);
+    }
+    const [t0, p0] = samples[0], [t1, p1] = samples[samples.length - 1];
+    const v = (p1 - p0) / Math.max(16, t1 - t0);     // cards per ms
+    settle(pos + v * 260);                             // glide in the direction of the flick
+  }
+  stage.addEventListener("pointerup", release);
+  stage.addEventListener("pointercancel", release);
+
+  // trackpad / mouse wheel spins it too, until you reach either end, then the page scrolls again
+  let wheelIdle = null;
+  stage.addEventListener("wheel", (e) => {
+    const d = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if ((d < 0 && pos <= 0) || (d > 0 && pos >= last)) return;
+    e.preventDefault(); cancelAnimationFrame(anim);
+    pos = clamp(pos + d / 400); render();
+    clearTimeout(wheelIdle); wheelIdle = setTimeout(() => settle(pos), 140);
   }, { passive: false });
-  let sx = null;
-  wheel.addEventListener("pointerdown", (e) => { sx = e.clientX; });
-  wheel.addEventListener("pointerup", (e) => { if (sx !== null && Math.abs(e.clientX - sx) > 40) go(active + (e.clientX < sx ? 1 : -1)); sx = null; });
-  layout();
+
+  wheel.tabIndex = 0;
+  wheel.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); settle(Math.round(pos) + 1); }
+    if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); settle(Math.round(pos) - 1); }
+  });
+  addEventListener("resize", () => { radius(); render(); });
+  radius(); render();
 })();
