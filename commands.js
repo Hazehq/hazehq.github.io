@@ -531,6 +531,40 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "reactionrole",
+  "category": "Roles",
+  "description": "Reaction roles on any message: react to get a role",
+  "syntax": ",reactionrole",
+  "permissions": "manage_roles",
+  "aliases": [
+   "rr"
+  ]
+ },
+ {
+  "name": "reactionrole add",
+  "category": "Roles",
+  "description": "Add a reaction role to a message",
+  "syntax": ",reactionrole add <link> <emoji> <role>",
+  "permissions": "manage_roles",
+  "aliases": []
+ },
+ {
+  "name": "reactionrole clear",
+  "category": "Roles",
+  "description": "Remove every reaction role from a message",
+  "syntax": ",reactionrole clear <link>",
+  "permissions": "manage_roles",
+  "aliases": []
+ },
+ {
+  "name": "reactionrole remove",
+  "category": "Roles",
+  "description": "Take a reaction role off a message",
+  "syntax": ",reactionrole remove <link> <emoji>",
+  "permissions": "manage_roles",
+  "aliases": []
+ },
+ {
   "name": "role",
   "category": "Roles",
   "description": "Give or take a role, or manage roles (create, delete, color...)",
@@ -1188,12 +1222,13 @@ window.FLED_COMMANDS = [
  {
   "name": "embed code",
   "category": "Embeds",
-  "description": "Get a saved embed as JSON to copy or share",
+  "description": "Get a saved embed as a script and JSON",
   "syntax": ",embed code <name>",
   "permissions": "manage_messages",
   "aliases": [
    "json",
-   "export"
+   "export",
+   "script"
   ]
  },
  {
@@ -1218,10 +1253,12 @@ window.FLED_COMMANDS = [
  {
   "name": "embed import",
   "category": "Embeds",
-  "description": "Save an embed from JSON, a .json file, or another message's link",
+  "description": "Save an embed from a script, JSON, a .json file or a message link",
   "syntax": ",embed import <name> [source]",
   "permissions": "manage_messages",
-  "aliases": []
+  "aliases": [
+   "save"
+  ]
  },
  {
   "name": "embed list",
@@ -1237,8 +1274,8 @@ window.FLED_COMMANDS = [
  {
   "name": "embed send",
   "category": "Embeds",
-  "description": "Send a saved embed",
-  "syntax": ",embed send <name> [channel]",
+  "description": "Send a saved embed, or write one in a line",
+  "syntax": ",embed send [channel] <embed>",
   "permissions": "manage_messages",
   "aliases": [
    "post"
