@@ -1186,12 +1186,74 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "embed code",
+  "category": "Embeds",
+  "description": "Get a saved embed as JSON to copy or share",
+  "syntax": ",embed code <name>",
+  "permissions": "manage_messages",
+  "aliases": [
+   "json",
+   "export"
+  ]
+ },
+ {
+  "name": "embed delete",
+  "category": "Embeds",
+  "description": "Delete a saved embed",
+  "syntax": ",embed delete <name>",
+  "permissions": "manage_messages",
+  "aliases": [
+   "del",
+   "remove"
+  ]
+ },
+ {
   "name": "embed edit",
   "category": "Embeds",
   "description": "Load one of my embeds back into the builder to change it",
   "syntax": ",embed edit <link>",
   "permissions": "manage_messages",
   "aliases": []
+ },
+ {
+  "name": "embed import",
+  "category": "Embeds",
+  "description": "Save an embed from JSON, a .json file, or another message's link",
+  "syntax": ",embed import <name> [source]",
+  "permissions": "manage_messages",
+  "aliases": []
+ },
+ {
+  "name": "embed list",
+  "category": "Embeds",
+  "description": "Your saved embeds",
+  "syntax": ",embed list",
+  "permissions": "manage_messages",
+  "aliases": [
+   "saved",
+   "library"
+  ]
+ },
+ {
+  "name": "embed send",
+  "category": "Embeds",
+  "description": "Send a saved embed",
+  "syntax": ",embed send <name> [channel]",
+  "permissions": "manage_messages",
+  "aliases": [
+   "post"
+  ]
+ },
+ {
+  "name": "embed variables",
+  "category": "Embeds",
+  "description": "Variables you can use in embeds",
+  "syntax": ",embed variables",
+  "permissions": "manage_messages",
+  "aliases": [
+   "vars",
+   "placeholders"
+  ]
  },
  {
   "name": "automation",
