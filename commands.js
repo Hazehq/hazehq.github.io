@@ -69,6 +69,17 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "premium",
+  "category": "Information",
+  "description": "See this server's premium status and what it unlocks",
+  "syntax": ",premium",
+  "permissions": "None",
+  "aliases": [
+   "prem",
+   "upgrade"
+  ]
+ },
+ {
   "name": "roleinfo",
   "category": "Information",
   "description": "Show info about a role",

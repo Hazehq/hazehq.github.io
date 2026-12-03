@@ -20,7 +20,7 @@
 </head>
 <body>
 <div class="bar"><div class="wrap">
-  <div class="dot">✦</div><span>Deeper Colors is out</span>
+  <div class="dot">✦</div><span>Premium is out</span>
   <a href="changelog.html">Patch notes ›</a>
 </div></div>
 <header class="wrap top">
@@ -39,7 +39,7 @@
 </header>
 <main class="wrap legal"><section>
     <h1>Privacy <em>Policy</em></h1>
-    <p class="updated">Last updated: November 29, 2026</p>
+    <p class="updated">Last updated: December 3, 2026</p>
     <p>This policy explains what the haze Discord bot ("haze", "we") stores about you and your server, why, and how to have it removed. By adding haze to a server or using its commands, you agree to this policy.</p>
 
     <h2>What we store</h2>
@@ -58,6 +58,9 @@
       <li><b>Server backups</b>: a copy of the server's roles, channels and their permissions, and which member IDs had which role, so deleted roles can be given back after a nuke. haze keeps the two newest daily backups and five manual ones per server; owners can delete them with <code>,backup delete</code> or turn daily backups off with <code>,backup auto off</code>.</li>
     </ul>
 
+    <h2>Premium payments</h2>
+    <p>If a server buys premium, the payment is handled by <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>. Your card details and the email you give at checkout go to Stripe, not to us. haze stores only the server's ID, the Discord user ID of whoever bought it, the subscription's status and end date, and Stripe's customer and subscription IDs, so premium can be turned on and billing can be managed. This record is kept after haze leaves a server, for accounting and in case it's added back.</p>
+
     <h2>Messages</h2>
     <p>haze reads messages in channels it can see so it can respond to commands, run automod, award XP and handle AFK. Message content is processed as it arrives and is <b>not saved</b> to our database. For the <code>snipe</code> and <code>editsnipe</code> commands, haze keeps only the most recently deleted or edited message in each channel in temporary memory. It's never written to disk and is gone whenever the bot restarts.</p>
     <p>If a server turns on logging, haze posts events such as deleted and edited messages (including their text), joins, leaves, role changes and voice activity to that server's own log channel. Moderation actions and automod removals can also be posted to its mod log channel. Those posts live in the server, not with us, and the server's staff control them.</p>
@@ -67,7 +70,7 @@
     <ul>
       <li>We don't sell, rent or share your data with anyone.</li>
       <li>We don't use your data for advertising or to train AI.</li>
-      <li>We never collect emails, IP addresses or anything outside Discord.</li>
+      <li>We never collect emails, IP addresses or anything outside Discord. (If you buy premium, Stripe collects what it needs to take the payment; see above.)</li>
     </ul>
 
     <h2>Where it's kept</h2>
