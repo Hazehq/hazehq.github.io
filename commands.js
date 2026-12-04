@@ -2460,5 +2460,84 @@ window.FLED_COMMANDS = [
   "syntax": ",roll [dice]",
   "permissions": "None",
   "aliases": []
+ },
+ {
+  "name": "customize",
+  "category": "Premium",
+  "description": "Give haze its own avatar, banner, bio and nickname in this server (premium)",
+  "syntax": ",customize",
+  "permissions": "Manage Server",
+  "aliases": [
+   "botprofile",
+   "brand"
+  ]
+ },
+ {
+  "name": "customize avatar",
+  "category": "Premium",
+  "description": "Set haze's avatar in this server (attach an image or give a link)",
+  "syntax": ",customize avatar [image] [link]",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "customize banner",
+  "category": "Premium",
+  "description": "Set haze's profile banner in this server (attach an image or give a link)",
+  "syntax": ",customize banner [image] [link]",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "customize bio",
+  "category": "Premium",
+  "description": "Set haze's About Me in this server",
+  "syntax": ",customize bio <text>",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "customize nick",
+  "category": "Premium",
+  "description": "Set haze's nickname in this server",
+  "syntax": ",customize nick <name>",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "customize reset",
+  "category": "Premium",
+  "description": "Put haze's normal avatar, banner, bio and nickname back",
+  "syntax": ",customize reset",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "scheduled",
+  "category": "Premium",
+  "description": "Post a message or embed in a channel every few hours",
+  "syntax": ",scheduled",
+  "permissions": "Manage Messages",
+  "aliases": [
+   "schedule",
+   "timer",
+   "autopost"
+  ]
+ },
+ {
+  "name": "scheduled add",
+  "category": "Premium",
+  "description": "Post something in a channel on repeat, e.g. every 6h",
+  "syntax": ",scheduled add <channel> <every> <message>",
+  "permissions": "Manage Messages",
+  "aliases": []
+ },
+ {
+  "name": "scheduled remove",
+  "category": "Premium",
+  "description": "Stop a scheduled message (see the numbers in the list)",
+  "syntax": ",scheduled remove <number>",
+  "permissions": "Manage Messages",
+  "aliases": []
  }
 ];
