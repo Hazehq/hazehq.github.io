@@ -690,6 +690,22 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "ticket edit",
+  "category": "Tickets",
+  "description": "Add buttons, a dropdown or a form to a ticket panel",
+  "syntax": ",ticket edit [message]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
+  "name": "ticket embed",
+  "category": "Tickets",
+  "description": "Post one of your saved embeds as a ticket panel",
+  "syntax": ",ticket embed <name> [channel]",
+  "permissions": "manage_guild",
+  "aliases": []
+ },
+ {
   "name": "ticket panel",
   "category": "Tickets",
   "description": "Post a ticket panel members can use to contact staff",
