@@ -693,7 +693,7 @@ window.FLED_COMMANDS = [
   "name": "ticket edit",
   "category": "Tickets",
   "description": "Add buttons, a dropdown or a form to a ticket panel",
-  "syntax": ",ticket edit [message]",
+  "syntax": ",ticket edit [panel]",
   "permissions": "manage_guild",
   "aliases": []
  },
