@@ -1241,7 +1241,7 @@ window.FLED_COMMANDS = [
  {
   "name": "embed",
   "category": "Embeds",
-  "description": "Design an embed and post it",
+  "description": "Your custom embeds: add, preview and remove them",
   "syntax": ",embed",
   "permissions": "manage_messages",
   "aliases": []
@@ -1256,6 +1256,17 @@ window.FLED_COMMANDS = [
    "json",
    "export",
    "script"
+  ]
+ },
+ {
+  "name": "embed create",
+  "category": "Embeds",
+  "description": "Design a new embed with the builder",
+  "syntax": ",embed create",
+  "permissions": "manage_messages",
+  "aliases": [
+   "new",
+   "add"
   ]
  },
  {
