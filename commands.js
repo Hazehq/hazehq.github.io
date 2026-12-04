@@ -666,58 +666,153 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "ticket",
+  "name": "tickets",
   "category": "Tickets",
-  "description": "Tickets: private channels between members and staff",
-  "syntax": ",ticket",
+  "description": "Tickets: panels members open private channels with staff from",
+  "syntax": ",tickets",
+  "permissions": "None",
+  "aliases": [
+   "ticket",
+   "tix"
+  ]
+ },
+ {
+  "name": "tickets allow",
+  "category": "Tickets",
+  "description": "Let a member or role into this ticket",
+  "syntax": ",tickets allow <target>",
+  "permissions": "None",
+  "aliases": [
+   "add"
+  ]
+ },
+ {
+  "name": "tickets blacklist",
+  "category": "Tickets",
+  "description": "Stop a member or role from opening tickets (run again to undo)",
+  "syntax": ",tickets blacklist [target]",
+  "permissions": "manage_guild",
+  "aliases": [
+   "block"
+  ]
+ },
+ {
+  "name": "tickets claim",
+  "category": "Tickets",
+  "description": "Claim the ticket you're in",
+  "syntax": ",tickets claim",
   "permissions": "None",
   "aliases": []
  },
  {
-  "name": "ticket add",
-  "category": "Tickets",
-  "description": "Add someone to this ticket",
-  "syntax": ",ticket add <member>",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "ticket close",
+  "name": "tickets close",
   "category": "Tickets",
   "description": "Close the ticket you're in",
-  "syntax": ",ticket close [reason]",
+  "syntax": ",tickets close [reason]",
   "permissions": "None",
   "aliases": []
  },
  {
-  "name": "ticket edit",
+  "name": "tickets closerequest",
   "category": "Tickets",
-  "description": "Add buttons, a dropdown or a form to a ticket panel",
-  "syntax": ",ticket edit [panel]",
+  "description": "Ask the opener if their ticket can be closed",
+  "syntax": ",tickets closerequest [timer] [reason]",
+  "permissions": "None",
+  "aliases": [
+   "cr",
+   "request"
+  ]
+ },
+ {
+  "name": "tickets delete",
+  "category": "Tickets",
+  "description": "Delete the ticket you're in, saving a transcript",
+  "syntax": ",tickets delete",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickets deny",
+  "category": "Tickets",
+  "description": "Take a member or role out of this ticket",
+  "syntax": ",tickets deny <target>",
+  "permissions": "None",
+  "aliases": [
+   "remove"
+  ]
+ },
+ {
+  "name": "tickets forms",
+  "category": "Tickets",
+  "description": "Make forms asked before a ticket opens",
+  "syntax": ",tickets forms",
   "permissions": "manage_guild",
   "aliases": []
  },
  {
-  "name": "ticket embed",
+  "name": "tickets notes",
   "category": "Tickets",
-  "description": "Post one of your saved embeds as a ticket panel",
-  "syntax": ",ticket embed [name] [channel]",
+  "description": "Staff-only notes on the ticket you're in",
+  "syntax": ",tickets notes",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickets options",
+  "category": "Tickets",
+  "description": "Edit the options on a ticket panel",
+  "syntax": ",tickets options [panel]",
   "permissions": "manage_guild",
   "aliases": []
  },
  {
-  "name": "ticket panel",
+  "name": "tickets panels",
   "category": "Tickets",
-  "description": "Post a ticket panel members can use to contact staff",
-  "syntax": ",ticket panel [channel]",
+  "description": "Make and edit ticket panels",
+  "syntax": ",tickets panels",
   "permissions": "manage_guild",
   "aliases": []
  },
  {
-  "name": "ticket remove",
+  "name": "tickets rename",
   "category": "Tickets",
-  "description": "Remove someone from this ticket",
-  "syntax": ",ticket remove <member>",
+  "description": "Rename the ticket you're in",
+  "syntax": ",tickets rename <name>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickets reopen",
+  "category": "Tickets",
+  "description": "Reopen a closed ticket",
+  "syntax": ",tickets reopen",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickets resend",
+  "category": "Tickets",
+  "description": "Post a ticket panel again",
+  "syntax": ",tickets resend [panel]",
+  "permissions": "manage_guild",
+  "aliases": [
+   "post",
+   "send"
+  ]
+ },
+ {
+  "name": "tickets transcript",
+  "category": "Tickets",
+  "description": "Get a ticket's transcript",
+  "syntax": ",tickets transcript [ticket]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "tickets unclaim",
+  "category": "Tickets",
+  "description": "Give up your claim on this ticket",
+  "syntax": ",tickets unclaim",
   "permissions": "None",
   "aliases": []
  },
