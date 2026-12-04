@@ -701,7 +701,7 @@ window.FLED_COMMANDS = [
   "name": "ticket embed",
   "category": "Tickets",
   "description": "Post one of your saved embeds as a ticket panel",
-  "syntax": ",ticket embed <name> [channel]",
+  "syntax": ",ticket embed [name] [channel]",
   "permissions": "manage_guild",
   "aliases": []
  },
