@@ -398,7 +398,7 @@ window.FLED_COMMANDS = [
  {
   "name": "automod",
   "category": "Security",
-  "description": "Automatically block invites, spam, mass pings and bad words",
+  "description": "Automatically catch spam, invites, bad words and more",
   "syntax": ",automod",
   "permissions": "None",
   "aliases": []
