@@ -2661,5 +2661,39 @@ window.FLED_COMMANDS = [
   "syntax": ",scheduled remove <number>",
   "permissions": "Manage Messages",
   "aliases": []
+ },
+ {
+  "name": "capsule",
+  "category": "PremiumFun",
+  "description": "Seal a message that opens here later, from 1 day to 2 years (premium)",
+  "syntax": ",capsule [when] [message]",
+  "permissions": "None",
+  "aliases": [
+   "timecapsule"
+  ]
+ },
+ {
+  "name": "capsule list",
+  "category": "PremiumFun",
+  "description": "See the time capsules waiting to open",
+  "syntax": ",capsule list",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "quote",
+  "category": "PremiumFun",
+  "description": "Turn a message into a quote card (premium). Reply to it, or give its link",
+  "syntax": ",quote [link]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "wrapped",
+  "category": "PremiumFun",
+  "description": "This year in your server: top chatters, channels, emojis and more (premium)",
+  "syntax": ",wrapped [member]",
+  "permissions": "None",
+  "aliases": []
  }
 ];
