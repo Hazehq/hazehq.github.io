@@ -475,3 +475,8 @@ html.lenis, html.lenis body { height: auto; }
 .tint .hw { background: linear-gradient(90deg, #fbf1d8, #c2ad7e); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .top .cta .btn { white-space: nowrap; }
 .motion .x-head h2 .tint { text-shadow: none; }
+/* phones: the hint sits under the hero instead of floating over the feature chips and the assistant button */
+@media (max-width: 860px) {
+  .x-scroll, .x-scroll.gone { position: relative; left: auto; bottom: auto; transform: none; display: flex; width: max-content;
+    margin: 18px auto 0; opacity: 1; pointer-events: auto; z-index: 1; }
+}
