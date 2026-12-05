@@ -1,6 +1,6 @@
-# Flew website
+# Haze website
 
-The website for Flew, a Discord bot for moderation, security and levels.
+The website for Haze, a Discord bot for moderation, security and levels.
 
 - `index.html`: home page
 - `commands.html`: every command (the list lives in `commands.js`)
