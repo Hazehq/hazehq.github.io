@@ -2699,6 +2699,40 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "rankcolor",
+  "category": "PremiumFun",
+  "description": "Pick the color of your ,rank card, like #ff7a59 (premium)",
+  "syntax": ",rankcolor <color>",
+  "permissions": "None",
+  "aliases": [
+   "rankcolour"
+  ]
+ },
+ {
+  "name": "recap",
+  "category": "PremiumFun",
+  "description": "Post a weekly recap in a channel every Monday (premium)",
+  "syntax": ",recap [channel]",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "recap off",
+  "category": "PremiumFun",
+  "description": "Stop the weekly recap",
+  "syntax": ",recap off",
+  "permissions": "Manage Server",
+  "aliases": []
+ },
+ {
+  "name": "recap preview",
+  "category": "PremiumFun",
+  "description": "See this week's recap now",
+  "syntax": ",recap preview",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "wrapped",
   "category": "PremiumFun",
   "description": "This year in your server: top chatters, channels, emojis and more (premium)",
