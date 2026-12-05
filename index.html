@@ -13,9 +13,14 @@
 <meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=33608382">
+<link rel="stylesheet" href="style.css?v=d834f7e0">
 <script src="config.js?v=303fd7dc"></script>
-<script src="site.js?v=05db70f2" defer></script>
+<script src="vendor/gsap.min.js?v=3.15.1" defer></script>
+<script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
+<script src="vendor/SplitText.min.js?v=3.15.1" defer></script>
+<script src="vendor/lenis.min.js?v=1.3.30" defer></script>
+<script src="motion.js?v=c6759521" defer></script>
+<script src="site.js?v=cecd54b0" defer></script>
 <script src="assistant.js?v=ab25e701" defer></script>
 </head>
 <body>
@@ -28,6 +33,7 @@
   <nav class="pill-nav" aria-label="Main">
     <a href="commands.html">Commands</a>
     <a href="index.html#features">Features</a>
+    <a href="index.html#pricing">Pricing</a>
     <a href="changelog.html">Updates</a>
     <a data-support href="#" target="_blank" rel="noopener">Support</a>
     <a href="privacy.html">Privacy</a>
@@ -141,6 +147,27 @@
   <div class="x-more reveal"><a class="pbtn sm" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> All commands <i data-lucide="chevron-right"></i></a></div>
 </section>
 
+<!-- pricing -->
+<section class="wrap x-sec" id="pricing">
+  <div class="x-head reveal"><span class="x-badge"><i data-lucide="tag"></i></span>
+    <h2>Simple <span class="tint">pricing</span></h2><p>One price per server. Everything above is included.</p></div>
+  <div class="x-price">
+    <div class="x-card x-plan reveal"><small>Monthly</small><div class="x-amt">$3.99<span>/ month</span></div>
+      <p>All of haze for one server. Cancel anytime.</p>
+      <div class="x-steps"><span><i data-lucide="check"></i> Every feature and command</span><span><i data-lucide="check"></i> The dashboard</span><span><i data-lucide="check"></i> Support server help</span></div>
+      <a class="pbtn sm" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a></div>
+    <div class="x-card x-plan best reveal"><span class="x-ribbon">Best value</span><small>Lifetime</small><div class="x-amt">$9.99<span>once</span></div>
+      <p>Pay once and haze stays in that server for good.</p>
+      <div class="x-steps"><span><i data-lucide="check"></i> Everything in monthly</span><span><i data-lucide="check"></i> No renewals, ever</span><span><i data-lucide="check"></i> Costs less than 3 months</span></div>
+      <a class="pbtn sm white" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a></div>
+    <div class="x-card x-plan reveal"><small>Premium add-on</small><div class="x-amt">+$4.99<span>/ month</span></div>
+      <p>For servers that want more, on top of either plan.</p>
+      <div class="x-steps"><span><i data-lucide="activity"></i> Insights on the dashboard</span><span><i data-lucide="image"></i> Welcome cards and rank colors</span><span><i data-lucide="calendar"></i> Weekly recaps</span><span><i data-lucide="palette"></i> A custom bot look and bigger limits</span></div>
+      <a class="pbtn sm" href="https://dash.hazebot.xyz">See on the dashboard <i data-lucide="chevron-right"></i></a></div>
+  </div>
+  <p class="x-note reveal">Add haze, then pick a plan on the dashboard. Servers that had haze before plans started keep it for free.</p>
+</section>
+
 <!-- call to action -->
 <section class="wrap">
   <div class="x-cta reveal">
@@ -152,7 +179,7 @@
   </div>
 </section>
 </main>
-<script src="commands.js?v=8d30b646"></script>
+<script src="commands.js?v=654e2d69"></script>
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
   if (window.lucide) lucide.createIcons();

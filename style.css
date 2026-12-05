@@ -447,3 +447,31 @@ body:has(#wheel) .wheel-stage { flex: 1; height: auto; min-height: 0; }
 }
 .notes-legal { text-align: center; margin: 8px 0 0; font-size: 12px; color: var(--dim); }
 .notes-legal a { color: var(--dim); text-decoration: none; } .notes-legal a:hover { color: var(--text); }
+
+/* ---------- motion (motion.js: Lenis + GSAP) ---------- */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+.motion .reveal { transition: none; }
+.x-sw::after { transition: left .35s cubic-bezier(.3, 1.4, .5, 1), background .35s; } .x-sw { transition: background .35s; }
+.spot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(239, 227, 196, .09), transparent 55%); }
+.spot:hover::after { opacity: 1; } .x-feat.spot { position: relative; overflow: hidden; }
+
+/* ---------- pricing ---------- */
+.x-price { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.x-plan { display: flex; flex-direction: column; gap: 12px; padding: 28px; }
+.x-plan > small { color: var(--muted); font: 600 13px var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+.x-amt { font-size: 44px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+.x-amt span { font-size: 15px; font-weight: 500; color: var(--dim); letter-spacing: 0; margin-left: 6px; }
+.x-plan .x-steps { margin: 4px 0 8px; flex: 1; align-content: start; }
+.x-plan .pbtn { align-self: flex-start; }
+.x-plan.best { border-color: rgba(239, 227, 196, .35); box-shadow: 0 30px 80px -40px rgba(239, 227, 196, .35); }
+.x-ribbon { position: absolute; top: 22px; right: 22px; padding: 4px 10px; border-radius: 999px; background: var(--accent); color: #111; font: 700 12px var(--mono); }
+.x-note { text-align: center; color: var(--dim); font-size: 14px; margin: 22px 0 0; }
+@media (max-width: 900px) { .x-price { grid-template-columns: 1fr; } }
+.tint .hw { background: linear-gradient(90deg, #fbf1d8, #c2ad7e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.top .cta .btn { white-space: nowrap; }
+.motion .x-head h2 .tint { text-shadow: none; }
