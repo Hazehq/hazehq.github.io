@@ -2664,7 +2664,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "capsule",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "Seal a message that opens here later, from 1 day to 2 years (premium)",
   "syntax": ",capsule [when] [message]",
   "permissions": "None",
@@ -2674,7 +2674,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "capsule list",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "See the time capsules waiting to open",
   "syntax": ",capsule list",
   "permissions": "None",
@@ -2682,7 +2682,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "leaderboardcard",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "A shareable image of your server's top 5 members (premium)",
   "syntax": ",leaderboardcard",
   "permissions": "None",
@@ -2692,7 +2692,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "quote",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "Turn a message into a quote card (premium). Reply to it, or give its link",
   "syntax": ",quote [link]",
   "permissions": "None",
@@ -2700,7 +2700,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "rankcolor",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "Pick the color of your ,rank card, like #ff7a59 (premium)",
   "syntax": ",rankcolor <color>",
   "permissions": "None",
@@ -2710,7 +2710,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "recap",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "Post a weekly recap in a channel every Monday (premium)",
   "syntax": ",recap [channel]",
   "permissions": "Manage Server",
@@ -2718,7 +2718,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "recap off",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "Stop the weekly recap",
   "syntax": ",recap off",
   "permissions": "Manage Server",
@@ -2726,7 +2726,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "recap preview",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "See this week's recap now",
   "syntax": ",recap preview",
   "permissions": "None",
@@ -2734,7 +2734,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "wrapped",
-  "category": "PremiumFun",
+  "category": "Premium Fun",
   "description": "This year in your server: top chatters, channels, emojis and more (premium)",
   "syntax": ",wrapped [member]",
   "permissions": "None",
@@ -2742,7 +2742,7 @@ window.FLED_COMMANDS = [
  },
  {
   "name": "trial",
-  "category": "Buy",
+  "category": "Plans",
   "description": "Start the free haze trial for this server",
   "syntax": ",trial",
   "permissions": "None",
