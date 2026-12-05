@@ -2739,5 +2739,13 @@ window.FLED_COMMANDS = [
   "syntax": ",wrapped [member]",
   "permissions": "None",
   "aliases": []
+ },
+ {
+  "name": "trial",
+  "category": "Buy",
+  "description": "Start the free haze trial for this server",
+  "syntax": ",trial",
+  "permissions": "None",
+  "aliases": []
  }
 ];
