@@ -2681,6 +2681,16 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "leaderboardcard",
+  "category": "PremiumFun",
+  "description": "A shareable image of your server's top 5 members (premium)",
+  "syntax": ",leaderboardcard",
+  "permissions": "None",
+  "aliases": [
+   "lbcard"
+  ]
+ },
+ {
   "name": "quote",
   "category": "PremiumFun",
   "description": "Turn a message into a quote card (premium). Reply to it, or give its link",
