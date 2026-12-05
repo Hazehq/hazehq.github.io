@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=d834f7e0">
+<link rel="stylesheet" href="style.css?v=3150a6e9">
 <script src="config.js?v=303fd7dc"></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
 <script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
@@ -25,7 +25,7 @@
 </head>
 <body>
 <div class="bar"><div class="wrap">
-  <div class="dot">✦</div><span>haze, per server is out</span>
+  <div class="dot">✦</div><span>New update: Per-server plans</span>
   <a href="changelog.html">Patch notes ›</a>
 </div></div>
 <header class="wrap top">
@@ -65,11 +65,11 @@
       <li><b>Giveaways</b>: the giveaway details and the IDs of members who entered.</li>
       <li><b>Booster roles and temporary voice channels</b>: which custom role or voice channel belongs to which member.</li>
       <li><b>Economy</b>: each member's wallet and bank balance, daily streak and when they last claimed, worked or robbed, plus the server's shop items.</li>
-      <li><b>Server backups</b>: a copy of the server's roles, channels and their permissions, and which member IDs had which role, so deleted roles can be given back after a nuke. haze keeps the two newest daily backups and five manual ones per server (14 daily and 25 manual with premium); owners can delete them with <code>,backup delete</code> or turn daily backups off with <code>,backup auto off</code>.</li>
+      <li><b>Server backups</b>: a copy of the server's roles, channels and their permissions, and which member IDs had which role, so deleted roles can be given back after a nuke. haze keeps the two newest daily backups and five manual ones per server (14 daily and 25 manual with Premium); owners can delete them with <code>,backup delete</code> or turn daily backups off on the dashboard.</li>
     </ul>
 
-    <h2>Premium payments</h2>
-    <p>If a server buys a haze plan or premium, the payment is handled by <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>. Your card details and the email you give at checkout go to Stripe, not to us. haze stores only the server's ID, the Discord user ID of whoever bought it, the plan's type, status and end date, and Stripe's customer and subscription IDs, so haze or premium can be turned on and billing can be managed. This record is kept after haze leaves a server, for accounting and in case it's added back.</p>
+    <h2>Payments</h2>
+    <p>If a server buys a haze plan or Premium, the payment is handled by <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>. Your card details and the email you give at checkout go to Stripe, not to us. haze stores only the server's ID, the Discord user ID of whoever bought it, the plan's type, status and end date, and Stripe's customer and subscription IDs, so the plan can be turned on and billing can be managed. This record is kept after haze leaves a server, for accounting and in case it's added back.</p>
 
     <h2>Messages</h2>
     <p>haze reads messages in channels it can see so it can respond to commands, run automod, award XP and handle AFK. Message content is processed as it arrives and is <b>not saved</b> to our database, except ticket transcripts, time capsules and text you ask haze to save (tags, embeds and similar). For the <code>snipe</code> and <code>editsnipe</code> commands, haze keeps only the most recently deleted or edited message in each channel in temporary memory. It's never written to disk and is gone whenever the bot restarts.</p>
@@ -80,7 +80,7 @@
     <ul>
       <li>We don't sell, rent or share your data with anyone.</li>
       <li>We don't use your data for advertising or to train AI.</li>
-      <li>We never collect emails, IP addresses or anything outside Discord. (If you buy premium, Stripe collects what it needs to take the payment; see above.)</li>
+      <li>We never collect emails, IP addresses or anything outside Discord. (If you buy a plan or Premium, Stripe collects what it needs to take the payment; see above.)</li>
     </ul>
 
     <h2>Where it's kept</h2>
@@ -89,7 +89,7 @@
     <h2>How long we keep it, and deleting it</h2>
     <ul>
       <li>When haze is <b>removed from a server</b>, that server's settings, warnings, cases, XP, level roles, jail records, temporary bans, trusted lists, tickets, giveaways, booster roles, economy balances and every other record for it are <b>deleted automatically</b>.</li>
-      <li>Moderators can delete warnings with <code>,delwarn</code> or <code>,clearwarns</code>, and reset XP with <code>,levels reset</code>. Jail records are removed when someone is unjailed.</li>
+      <li>Moderators can delete warnings with <code>,unwarn</code>, and reset XP with <code>,levels reset</code>. Jail records are removed when someone is unjailed.</li>
       <li>Your AFK status is removed the next time you send a message.</li>
       <li>To ask for any other data about you to be deleted<span data-support-wrap>, contact us in our <a data-support href="#" target="_blank" rel="noopener">support server</a></span>. We'll handle it within 30 days.</li>
     </ul>
