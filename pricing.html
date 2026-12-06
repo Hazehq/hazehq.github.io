@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing · haze</title>
+<meta name="description" content="Monthly $3.99/month, lifetime $9.99 once per server, plus Premium. Try it free.">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:site_name" content="haze">
+<meta property="og:title" content="Pricing · haze">
+<meta property="og:description" content="Monthly $3.99/month, lifetime $9.99 once per server, plus Premium. Try it free.">
+<meta property="og:url" content="https://hazebot.xyz/pricing.html">
+<meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css?v=16d0717a">
+<script src="config.js?v=303fd7dc"></script>
+<script src="vendor/gsap.min.js?v=3.15.1" defer></script>
+<script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
+<script src="vendor/SplitText.min.js?v=3.15.1" defer></script>
+<script src="vendor/lenis.min.js?v=1.3.30" defer></script>
+<script src="motion.js?v=c6759521" defer></script>
+<script src="site.js?v=cecd54b0" defer></script>
+<script src="assistant.js?v=ab25e701" defer></script>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <div class="dot">✦</div><span>New update: Help in tickets</span>
+  <a href="changelog.html">Patch notes ›</a>
+</div></div>
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="">haze</a>
+  <nav class="pill-nav" id="main-nav" aria-label="Main">
+    <a href="commands.html">Commands</a>
+    <a href="features.html">Features</a>
+    <a href="pricing.html" class="on">Pricing</a>
+    <a href="changelog.html">Updates</a>
+    <a data-support href="#" target="_blank" rel="noopener">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <div class="cta">
+    <a class="btn dash-btn" data-dashboard href="https://dash.hazebot.xyz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
+    <a class="btn gold invite-btn" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+  </div>
+</header>
+<main class="p">
+<section class="wrap p-pagehead"><h1 class="enter" style="--n:1">Simple pricing.</h1><p class="p-lede enter" style="--n:2">One price per server. Every feature and the dashboard are included, and Premium adds more on top.</p></section>
+<section class="wrap p-sec p-pricing" id="pricing">
+  <div class="p-tiers">
+    <div class="p-plan reveal"><h3>Monthly</h3><div class="p-amt">$3.99<span>/ month</span></div>
+      <p>All of haze for one server. Cancel any time.</p><a class="p-btn" href="https://dash.hazebot.xyz/buy/monthly">Buy monthly</a></div>
+    <div class="p-plan best reveal"><h3>Lifetime <small>Launch price</small></h3><div class="p-amt">$9.99<span>once</span></div>
+      <p>Pay once, keep haze in that server for good. Less than 3 months of monthly.</p><a class="p-btn gold" href="https://dash.hazebot.xyz/buy/lifetime">Buy lifetime</a></div>
+    <div class="p-plan premium reveal" id="premium"><h3><span class="p-word">haze</span> Premium <small>Add-on</small></h3>
+      <div class="p-amt">+$3.99<span>/ month</span></div>
+      <p class="p-year">or $29.99 a year, 37% off</p>
+      <ul class="p-perks"><li title="haze gets its own avatar, banner, bio and nickname in your server."><i data-lucide="sparkles" aria-hidden="true"></i>Your own bot</li><li title="Messages per day, busiest hours, top channels and members, joins and leaves."><i data-lucide="activity" aria-hidden="true"></i>Insights</li><li title="Cards with the new member's avatar, and your own color on rank cards."><i data-lucide="image" aria-hidden="true"></i>Welcome and rank cards</li><li title="A recap every Monday and a shareable leaderboard card."><i data-lucide="calendar-check" aria-hidden="true"></i>Weekly recaps</li><li title="Quote cards from any message, your server's yearly Wrapped and time capsules."><i data-lucide="party-popper" aria-hidden="true"></i>Fun extras</li><li title="Your questions go first in the support server."><i data-lucide="life-buoy" aria-hidden="true"></i>Priority help</li></ul>
+      <div class="p-actions"><a class="p-btn gold" href="https://dash.hazebot.xyz/buy/premium"><i data-lucide="crown" aria-hidden="true"></i>Get Premium</a>
+        <a class="p-btn" href="https://dash.hazebot.xyz/buy/premium_year">Pay yearly</a></div></div>
+  </div>
+  <div class="p-actions center p-trial reveal"><a class="p-btn" href="https://dash.hazebot.xyz/buy/trial"><i data-lucide="gift" aria-hidden="true"></i>Try it free for 7 days</a></div>
+  <p class="p-note reveal">Buying adds haze to the server you pick on Discord, then takes you to a secure Stripe checkout. Premium goes on top of a plan or trial. Servers that had haze before plans started keep it for free.</p>
+  <details class="p-compare reveal"><summary>Compare Basic and Premium limits<i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+    <table><thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Basic</th><th scope="col">Premium</th></tr></thead>
+    <tbody><tr><th scope="row">Manual backups kept</th><td>5</td><td>25</td></tr><tr><th scope="row">Scheduled messages</th><td>1</td><td>15</td></tr><tr><th scope="row">Sticky messages</th><td>3</td><td>25</td></tr><tr><th scope="row">Saved embeds</th><td>5</td><td>50</td></tr><tr><th scope="row">Auto-responders</th><td>10</td><td>50</td></tr><tr><th scope="row">Role panels</th><td>3</td><td>25</td></tr><tr><th scope="row">Tags</th><td>25</td><td>100</td></tr><tr><th scope="row">Giveaways running at once</th><td>2</td><td>20</td></tr><tr><th scope="row">Reaction roles</th><td>15</td><td>250</td></tr><tr><th scope="row">Ticket panels</th><td>5</td><td>15</td></tr></tbody></table></details>
+</section>
+
+<section class="wrap p-close reveal">
+  <h2>Give your server the <span class="p-word">haze</span> treatment.</h2>
+  <div class="p-actions center">
+    <a class="p-btn gold" data-invite href="#" target="_blank" rel="noopener"><i data-lucide="plus" aria-hidden="true"></i>Add to Discord</a>
+    <a class="p-btn" href="https://dash.hazebot.xyz"><i data-lucide="layout-dashboard" aria-hidden="true"></i>Open dashboard</a>
+  </div>
+</section>
+</main>
+<script src="commands.js?v=1f7d60cb"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+  if (window.lucide) lucide.createIcons();
+  if (window.FLED_COMMANDS) document.querySelectorAll("#stat-cmds").forEach((e) => e.textContent = window.FLED_COMMANDS.length);
+  fetch("https://dash.hazebot.xyz/api/stats").then((r) => r.ok ? r.json() : null).then((s) => {
+    if (!s || !s.servers) return;
+    const box = document.getElementById("powering"); if (!box) return; box.hidden = false;
+    box.querySelectorAll("[data-n]").forEach((b) => b.textContent = (s[b.dataset.n] || 0).toLocaleString());
+  }).catch(() => {});
+</script>
+<footer>
+  <div class="wrap foot">
+    <div><a class="logo" href="index.html"><img src="img/logo.png" alt="">haze</a>
+      <small>© <span data-year></span> haze. Not affiliated with Discord.</small></div>
+    <div><h5>Bot</h5><a data-invite href="#" target="_blank" rel="noopener">Invite</a><a href="commands.html">Commands</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a></div>
+    <div><h5>Help</h5><a href="commands.html">Command list</a><a href="changelog.html">Patch notes</a><a data-support href="#" target="_blank" rel="noopener">Support server</a></div>
+    <div><h5>Legal</h5><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div>
+  </div>
+</footer>
+<a class="totop" href="#" aria-label="Back to top">↑</a>
+<script>
+  (function () {
+    var b = document.querySelector(".menu-toggle"), top = document.querySelector(".top"); if (!b) return;
+    b.addEventListener("click", function () { var o = top.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
+    document.querySelectorAll("#main-nav a").forEach(function (a) { a.addEventListener("click", function () { top.classList.remove("open"); b.setAttribute("aria-expanded", "false"); }); });
+  })();
+</script>
+</body>
+</html>
