@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=a6b9aa2c">
+<link rel="stylesheet" href="style.css?v=6c3978b3">
 <script src="config.js?v=303fd7dc"></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
 <script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
@@ -43,139 +43,80 @@
     <a class="btn gold invite-btn" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a>
   </div>
 </header>
-<main class="x">
-<!-- hero: left-aligned, floating chips on the right (layout like other big bots, haze's own words and art) -->
-<section class="wrap x-hero">
-  <div class="x-hero-text">
-    <h1 class="enter" style="--n:1"><span class="x-word">haze</span> keeps your server <span class="tint">safe, organized</span> and active</h1>
-    <p class="enter" style="--n:2">Antinuke, antiraid, automod, logs, tickets, levels and more in one bot. Set everything up from the dashboard, no commands to remember.</p>
-    <div class="x-actions enter" style="--n:3">
-      <a class="pbtn" data-invite href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg> Add to Discord</a>
-      <a class="pbtn" href="https://dash.hazebot.xyz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg> Dashboard <i data-lucide="chevron-right"></i></a>
+<main class="p">
+<section class="wrap p-hero">
+  <div class="p-hero-copy">
+    <h1 class="enter" style="--n:1"><span class="p-word">Premium</span> protection for your Discord server.</h1>
+    <p class="p-lede enter" style="--n:2">haze stops nukes, raids and scams on its own, then runs the rest: tickets, logs, levels and 300+ commands, all set up from one dashboard.</p>
+    <div class="p-actions enter" style="--n:3">
+      <a class="p-btn gold" data-invite href="#" target="_blank" rel="noopener"><i data-lucide="plus" aria-hidden="true"></i>Add to Discord</a>
+      <a class="p-btn" href="#premium">See Premium<i data-lucide="arrow-down" aria-hidden="true"></i></a>
+    </div>
+    <p class="p-fine enter" style="--n:4">From $3.99/month or $9.99 once per server. 7-day free trial, no card needed.</p>
+  </div>
+  <figure class="p-log enter" style="--n:3" aria-label="Example of the haze mod log">
+    <figcaption><span class="p-hash">#</span>mod-log <small>example</small></figcaption>
+    <ol><li style="--i:0"><span class="p-ico"><i data-lucide="shield-alert" aria-hidden="true"></i></span><div><b class="p-src">Antinuke</b><p>Stopped <b>@helper2</b> after 6 bans in 10 seconds. Their roles were removed.</p></div><time>just now</time></li><li style="--i:1"><span class="p-ico"><i data-lucide="users" aria-hidden="true"></i></span><div><b class="p-src">Antiraid</b><p><b>14 new accounts</b> joined in 30 seconds. All were kicked.</p></div><time>2m</time></li><li style="--i:2"><span class="p-ico"><i data-lucide="filter" aria-hidden="true"></i></span><div><b class="p-src">Automod</b><p>Deleted <b>“fr33 n1tro, claim here”</b> from the scams list.</p></div><time>9m</time></li><li style="--i:3"><span class="p-ico"><i data-lucide="archive" aria-hidden="true"></i></span><div><b class="p-src">Backup</b><p>Daily snapshot saved: <b>42 roles, 18 channels</b>.</p></div><time>1h</time></li></ol>
+  </figure>
+</section>
+<p class="wrap p-proof" id="powering" hidden>Protecting <b data-n="members">0</b> members across <b data-n="servers">0</b> servers</p>
+
+<section class="wrap p-sec" id="features">
+  <div class="p-split">
+    <div class="p-intro reveal">
+      <h2>Security that runs while you sleep.</h2>
+      <p>Raids and nukes happen fast, usually when your staff are offline. haze watches every join, ban and message and acts in seconds.</p>
+      <a class="p-link" href="commands.html#security">Security commands<i data-lucide="arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <ul class="p-ledger"><li class="reveal"><span class="p-ico"><i data-lucide="shield-check" aria-hidden="true"></i></span><div><h3>Antinuke</h3><p>Catches anyone mass banning, kicking or deleting channels, removes their roles and tells you who it was.</p></div></li><li class="reveal"><span class="p-ico"><i data-lucide="radar" aria-hidden="true"></i></span><div><h3>Antiraid</h3><p>Spots join floods, brand-new accounts and default avatars, then kicks, bans or jails them.</p></div></li><li class="reveal"><span class="p-ico"><i data-lucide="filter" aria-hidden="true"></i></span><div><h3>Automod</h3><p>Spam, invite links, mass pings and ready-made word lists that see through tricks like sh1t and f u c k. Mirrored into Discord's own AutoMod.</p></div></li><li class="reveal"><span class="p-ico"><i data-lucide="archive-restore" aria-hidden="true"></i></span><div><h3>Backups</h3><p>Daily snapshots of your roles and channels. If the worst happens, haze rebuilds the server.</p></div></li></ul>
+  </div>
+</section>
+
+<section class="wrap p-sec" id="premium">
+  <div class="p-vault reveal">
+    <div class="p-vault-head">
+      <h2><span class="p-word">haze</span> Premium</h2>
+      <p>For servers that want haze to look like their own and do more. Add it on top of either plan.</p>
+      <div class="p-vault-price"><b>$3.99</b><span>a month</span><em>or $29.99 a year, 37% off</em></div>
+      <div class="p-actions">
+        <a class="p-btn gold" href="https://dash.hazebot.xyz/buy/premium"><i data-lucide="crown" aria-hidden="true"></i>Get Premium</a>
+        <a class="p-btn" href="https://dash.hazebot.xyz/buy/premium_year">Pay yearly</a>
+      </div>
+      <p class="p-fine">Pick your server on Discord, then pay. Premium goes on top of a haze plan or trial.</p>
+    </div>
+    <ul class="p-perks"><li><span class="p-ico"><i data-lucide="sparkles" aria-hidden="true"></i></span><div><h3>Your own bot</h3><p>haze gets its own avatar, banner, bio and nickname in your server.</p></div></li><li><span class="p-ico"><i data-lucide="activity" aria-hidden="true"></i></span><div><h3>Insights</h3><p>Messages per day, busiest hours, top channels and members, joins and leaves.</p></div></li><li><span class="p-ico"><i data-lucide="image" aria-hidden="true"></i></span><div><h3>Welcome and rank cards</h3><p>Cards with the new member's avatar, and your own color on rank cards.</p></div></li><li><span class="p-ico"><i data-lucide="calendar-check" aria-hidden="true"></i></span><div><h3>Weekly recaps</h3><p>A recap every Monday and a shareable leaderboard card.</p></div></li><li><span class="p-ico"><i data-lucide="party-popper" aria-hidden="true"></i></span><div><h3>Fun extras</h3><p>Quote cards from any message, your server's yearly Wrapped and time capsules.</p></div></li><li><span class="p-ico"><i data-lucide="life-buoy" aria-hidden="true"></i></span><div><h3>Priority help</h3><p>Your questions go first in the support server.</p></div></li></ul>
+    <div class="p-limits">
+      <h3>Room to grow</h3>
+      <table><thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Basic</th><th scope="col">Premium</th></tr></thead>
+      <tbody><tr><th scope="row">Manual backups kept</th><td>5</td><td>25</td></tr><tr><th scope="row">Scheduled messages</th><td>1</td><td>15</td></tr><tr><th scope="row">Sticky messages</th><td>3</td><td>25</td></tr><tr><th scope="row">Saved embeds</th><td>5</td><td>50</td></tr><tr><th scope="row">Auto-responders</th><td>10</td><td>50</td></tr><tr><th scope="row">Role panels</th><td>3</td><td>25</td></tr><tr><th scope="row">Tags</th><td>25</td><td>100</td></tr><tr><th scope="row">Giveaways running at once</th><td>2</td><td>20</td></tr><tr><th scope="row">Reaction roles</th><td>15</td><td>250</td></tr><tr><th scope="row">Ticket panels</th><td>5</td><td>15</td></tr></tbody></table>
     </div>
   </div>
-  <div class="x-chips" aria-hidden="true">
-    <span class="x-chip" style="--x:8%;--y:6%;--d:0s"><i data-lucide="shield"></i> antinuke</span>
-    <span class="x-chip" style="--x:46%;--y:22%;--d:.8s"><i data-lucide="layout-dashboard"></i> dashboard</span>
-    <span class="x-chip" style="--x:2%;--y:42%;--d:1.6s"><i data-lucide="ticket"></i> smart tickets</span>
-    <span class="x-chip" style="--x:40%;--y:62%;--d:2.4s"><i data-lucide="trending-up"></i> levels</span>
-    <span class="x-chip" style="--x:10%;--y:80%;--d:3.2s"><i data-lucide="archive"></i> backups</span>
-    <img class="x-cloud" src="img/haze-happy.png" alt="">
-  </div>
-</section>
-<p class="x-powering reveal" id="powering" hidden>Protecting <b data-n="members">0</b> members across <b data-n="servers">0</b> servers</p>
-
-<a class="x-scroll" href="#pricing" aria-label="See pricing">See pricing <i data-lucide="chevron-down"></i></a>
-
-<!-- pricing -->
-<section class="wrap x-sec" id="pricing">
-  <div class="x-head reveal"><span class="x-badge"><i data-lucide="tag"></i></span>
-    <h2>Simple <span class="tint">pricing</span></h2><p>One price per server. Every feature is included, and Premium adds extras.</p></div>
-  <div class="x-price">
-    <div class="x-card x-plan reveal"><small>Monthly</small><div class="x-amt">$3.99<span>/ month</span></div>
-      <p>All of haze for one server. Cancel anytime.</p>
-      <div class="x-steps"><span><i data-lucide="check"></i> Every feature and command</span><span><i data-lucide="check"></i> The dashboard</span><span><i data-lucide="check"></i> Support server help</span></div>
-      <a class="pbtn sm" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a></div>
-    <div class="x-card x-plan best reveal"><span class="x-ribbon">Launch price</span><small>Lifetime</small><div class="x-amt">$9.99<span>once</span></div>
-      <p>Pay once and haze stays in that server for good.</p>
-      <div class="x-steps"><span><i data-lucide="check"></i> Everything in monthly</span><span><i data-lucide="check"></i> No renewals, ever</span><span><i data-lucide="check"></i> Costs less than 3 months</span></div>
-      <a class="pbtn sm white" data-invite href="#" target="_blank" rel="noopener">Add to Discord</a></div>
-    <div class="x-card x-plan reveal"><small>Premium add-on</small><div class="x-amt">+$3.99<span>/ month</span></div>
-      <p>For servers that want more, on top of either plan. Or $29.99 a year (37% off).</p>
-      <div class="x-steps"><span><i data-lucide="activity"></i> Insights on the dashboard</span><span><i data-lucide="image"></i> Welcome cards and rank colors</span><span><i data-lucide="calendar"></i> Weekly recaps</span><span><i data-lucide="palette"></i> A custom bot look and bigger limits</span></div>
-      <a class="pbtn sm" href="https://dash.hazebot.xyz">See on the dashboard <i data-lucide="chevron-right"></i></a></div>
-  </div>
-  <p class="x-note reveal">Every server gets a 7-day free trial. Add haze, then pick a plan on the dashboard. Servers that had haze before plans started keep it for free.</p>
 </section>
 
-<!-- security -->
-<section class="wrap x-sec" id="features">
-  <div class="x-head reveal"><span class="x-badge"><i data-lucide="lock"></i></span>
-    <h2><span class="tint">Security</span> that runs itself</h2><p>Raids, nukes and spam are stopped before your staff have to step in.</p></div>
-  <div class="x-bento">
-    <div class="x-card reveal"><div class="x-art x-filters"><span>invites</span><span>spam</span><span>mass pings</span><span>bad words</span></div>
-      <h3>Automod</h3><p>Deletes invite links, spam, mass pings and blocked words. Staff are never touched.</p></div>
-    <div class="x-card reveal"><div class="x-art"><span class="x-glyph"><i data-lucide="shield-check"></i></span></div>
-      <h3>Antinuke</h3><p>Catches anyone mass banning, kicking or deleting channels and strips them before the damage spreads.</p></div>
-    <div class="x-card reveal"><div class="x-art x-radar"><i></i><i></i><i></i></div>
-      <h3>Antiraid</h3><p>Spots join floods, brand-new accounts and default avatars, then kicks, bans or jails them automatically.</p></div>
-    <div class="x-card reveal"><div class="x-art"><span class="x-glyph"><i data-lucide="archive-restore"></i></span></div>
-      <h3>Backups</h3><p>Daily snapshots of your roles and channels. If your server gets nuked, haze rebuilds it.</p></div>
+<section class="wrap p-sec" id="pricing">
+  <div class="p-intro center reveal"><h2>One server, one simple price.</h2>
+    <p>Every feature and the dashboard are included in both plans. Try it free for 7 days first.</p></div>
+  <div class="p-plans">
+    <div class="p-plan reveal"><h3>Monthly</h3><div class="p-amt">$3.99<span>/ month</span></div>
+      <p>Cancel any time.</p><a class="p-btn" href="https://dash.hazebot.xyz/buy/monthly">Buy monthly</a></div>
+    <div class="p-plan best reveal"><h3>Lifetime <small>Launch price</small></h3><div class="p-amt">$9.99<span>once</span></div>
+      <p>Pay once, keep haze in that server for good. Less than 3 months of monthly.</p><a class="p-btn gold" href="https://dash.hazebot.xyz/buy/lifetime">Buy lifetime</a></div>
   </div>
-  <div class="x-more reveal"><a class="pbtn sm" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> Security commands <i data-lucide="chevron-right"></i></a></div>
+  <div class="p-actions center p-trial reveal"><a class="p-btn" href="https://dash.hazebot.xyz/buy/trial"><i data-lucide="gift" aria-hidden="true"></i>Try it free for 7 days</a></div>
+  <p class="p-note reveal">Buying adds haze to the server you pick on Discord, then takes you to a secure Stripe checkout. Servers that had haze before plans started keep it for free.</p>
 </section>
 
-<!-- dashboard -->
-<section class="wrap x-sec">
-  <div class="x-head reveal"><span class="x-badge"><i data-lucide="layout-dashboard"></i></span>
-    <h2>Set it all up <span class="tint">from your browser</span></h2><p>Sign in with Discord, pick a server, flip switches. Every change is saved and logged.</p></div>
-  <div class="x-wide x-card reveal">
-    <div class="x-wide-text"><h3>The dashboard</h3><p>Every feature has its own page with plain-English settings, a live preview for embeds, and a security score that tells you what to turn on next.</p>
-      <a class="pbtn sm" href="https://dash.hazebot.xyz">Open dashboard <i data-lucide="chevron-right"></i></a></div>
-    <div class="x-mock" aria-hidden="true">
-      <div class="x-mock-row"><i data-lucide="shield"></i><b>Antinuke</b><span class="x-sw on"></span></div>
-      <div class="x-mock-row"><i data-lucide="users"></i><b>Antiraid</b><span class="x-sw on"></span></div>
-      <div class="x-mock-row"><i data-lucide="filter"></i><b>Automod</b><span class="x-sw on"></span></div>
-      <div class="x-mock-row"><i data-lucide="hand"></i><b>Welcome</b><span class="x-sw"></span></div>
-    </div>
-  </div>
-  <div class="x-two">
-    <div class="x-card reveal"><h3>Quick setup</h3><p>One button turns on the recommended protection, makes a private log channel and saves a first backup.</p>
-      <div class="x-steps"><span><i data-lucide="check"></i> Antiraid on</span><span><i data-lucide="check"></i> Automod on</span><span><i data-lucide="check"></i> Logs channel made</span><span><i data-lucide="check"></i> Backup saved</span></div></div>
-    <div class="x-card reveal"><h3>History</h3><p>See every settings change, who made it and when, whether it was made on the dashboard or in Discord.</p>
-      <div class="x-steps"><span><i data-lucide="monitor"></i> Antiraid: on · 2m ago</span><span><i data-lucide="message-square"></i> Leveling: 2x for boosters · 1h ago</span></div></div>
-  </div>
+<section class="wrap p-sec">
+  <div class="p-intro reveal"><h2>Everything else, already built in.</h2><p>Stop stacking bots for the basics.</p></div>
+  <ul class="p-more"><li class="reveal"><i data-lucide="ticket" aria-hidden="true"></i><div><h3>Smart tickets</h3><p>A short form that answers common questions before a ticket opens.</p></div></li><li class="reveal"><i data-lucide="trending-up" aria-hidden="true"></i><div><h3>Levels</h3><p>XP, level roles and boosts for boosters or channels.</p></div></li><li class="reveal"><i data-lucide="scroll-text" aria-hidden="true"></i><div><h3>Logs</h3><p>Joins, leaves, edits, deletes and every mod action.</p></div></li><li class="reveal"><i data-lucide="mic" aria-hidden="true"></i><div><h3>VoiceMaster</h3><p>Personal voice channels members control with buttons.</p></div></li><li class="reveal"><i data-lucide="mail-plus" aria-hidden="true"></i><div><h3>Invite tracking</h3><p>Who invited who, with a leaderboard.</p></div></li><li class="reveal"><i data-lucide="gift" aria-hidden="true"></i><div><h3>Giveaways</h3><p>A button to enter and winners picked for you.</p></div></li><li class="reveal"><i data-lucide="star" aria-hidden="true"></i><div><h3>Starboard</h3><p>The messages your members love, in one channel.</p></div></li><li class="reveal"><i data-lucide="layers" aria-hidden="true"></i><div><h3>Role panels</h3><p>Buttons, menus or reactions for roles.</p></div></li><li class="reveal"><i data-lucide="palette" aria-hidden="true"></i><div><h3>Embed builder</h3><p>Design embeds with a live preview.</p></div></li><li class="reveal"><i data-lucide="coins" aria-hidden="true"></i><div><h3>Economy</h3><p>Daily rewards, a shop and games.</p></div></li><li class="reveal"><i data-lucide="cake" aria-hidden="true"></i><div><h3>Birthdays</h3><p>A role and a message on the day.</p></div></li><li class="reveal"><i data-lucide="key-round" aria-hidden="true"></i><div><h3>Fake permissions</h3><p>Mod powers without real Discord permissions.</p></div></li></ul>
+  <a class="p-link" href="commands.html">All <span id="stat-cmds">303</span> commands<i data-lucide="arrow-right" aria-hidden="true"></i></a>
 </section>
 
-<!-- support + voice -->
-<section class="wrap x-sec">
-  <div class="x-head reveal"><span class="x-badge"><i data-lucide="ticket"></i></span>
-    <h2>Support and voice, <span class="tint">handled</span></h2><p>Smart tickets for your members and personal voice channels they control themselves.</p></div>
-  <div class="x-wide x-card reveal">
-    <div class="x-wide-text"><h3>Smart tickets</h3><p>The ticket button opens a short form. haze answers common questions instantly, and anything else opens a private ticket with the question already in it.</p></div>
-    <div class="x-form" aria-hidden="true"><small>What's it about?</small><div>❓ Question</div><small>What do you need help with?</small><div class="x-q">how do I set up logs?</div><div class="x-answer"><i data-lucide="sparkles"></i> This might answer it…</div></div>
-  </div>
-  <div class="x-two">
-    <div class="x-card reveal"><h3>VoiceMaster</h3><p>Join one channel to get your own. Lock it, rename it, set a limit or hand it over, all with buttons.</p>
-      <div class="x-vc"><i data-lucide="lock"></i><i data-lucide="lock-open"></i><i data-lucide="eye-off"></i><i data-lucide="user-plus"></i><i data-lucide="pencil"></i><i data-lucide="crown"></i></div></div>
-    <div class="x-card reveal"><h3>Invite tracking</h3><p>See who invited each new member, with a leaderboard and a join log. Raids are skipped so the counts stay honest.</p>
-      <div class="x-steps"><span><i data-lucide="mail-plus"></i> sam joined, invited by alex (12 invites)</span></div></div>
-  </div>
-</section>
-
-<!-- everything else -->
-<section class="wrap x-sec">
-  <div class="x-head reveal"><span class="x-badge"><i data-lucide="sparkles"></i></span>
-    <h2>Plus <span class="tint">much more</span></h2><p>Never add another bot for the basics. haze covers them.</p></div>
-  <div class="x-grid">
-    <div class="x-feat reveal"><i data-lucide="trending-up"></i><h3>Levels</h3><p>XP for chatting, level roles and multipliers for boosters or channels.</p></div>
-    <div class="x-feat reveal"><i data-lucide="gift"></i><h3>Giveaways</h3><p>Run giveaways with a button to enter and automatic winners.</p></div>
-    <div class="x-feat reveal"><i data-lucide="star"></i><h3>Starboard</h3><p>Repost the messages your members love to a highlights channel.</p></div>
-    <div class="x-feat reveal"><i data-lucide="alarm-clock"></i><h3>Reminders</h3><p>,remind 2h and haze DMs you when it's time.</p></div>
-    <div class="x-feat reveal"><i data-lucide="tag"></i><h3>Tags</h3><p>Saved replies anyone can send, good for rules and FAQs.</p></div>
-    <div class="x-feat reveal"><i data-lucide="bar-chart-3"></i><h3>Counters</h3><p>Live stat channels like Members: 1,024.</p></div>
-    <div class="x-feat reveal"><i data-lucide="megaphone"></i><h3>Bump reminder</h3><p>A ping when it's time to /bump on Disboard again.</p></div>
-    <div class="x-feat reveal"><i data-lucide="smile-plus"></i><h3>Reaction triggers</h3><p>haze reacts with emojis when someone says a word.</p></div>
-    <div class="x-feat reveal"><i data-lucide="palette"></i><h3>Embed builder</h3><p>Design embeds with a live preview, then use them as welcome messages.</p></div>
-    <div class="x-feat reveal"><i data-lucide="hand-coins"></i><h3>Steal</h3><p>Grab emojis and stickers from any message into your server.</p></div>
-    <div class="x-feat reveal"><i data-lucide="message-square-dashed"></i><h3>Snipe</h3><p>See the last deleted or edited message in a channel.</p></div>
-    <div class="x-feat reveal"><i data-lucide="layers"></i><h3>Role panels</h3><p>Buttons, dropdowns or reactions for color and ping roles.</p></div>
-    <div class="x-feat reveal"><i data-lucide="coins"></i><h3>Economy</h3><p>Daily rewards, work, a shop and games like blackjack.</p></div>
-    <div class="x-feat reveal"><i data-lucide="cake"></i><h3>Birthdays</h3><p>A birthday role and message on the day.</p></div>
-    <div class="x-feat reveal"><i data-lucide="key-round"></i><h3>Fake permissions</h3><p>Mod powers for a role without real Discord permissions.</p></div>
-  </div>
-  <div class="x-count reveal">Over <span class="tint" id="stat-cmds">150</span> commands</div>
-  <div class="x-more reveal"><a class="pbtn sm" href="commands.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg> All commands <i data-lucide="chevron-right"></i></a></div>
-</section>
-
-<!-- call to action -->
-<section class="wrap">
-  <div class="x-cta reveal">
-    <img src="img/haze-happy.png" alt="" class="x-cta-cloud">
-    <p>Ready to try it?</p>
-    <h2>Add haze to your server.</h2>
-    <div class="x-actions center"><a class="pbtn white" data-invite href="#" target="_blank" rel="noopener">Get started <i data-lucide="chevron-right"></i></a>
-      <a class="pbtn" href="https://hazebot.xyz/support">Support server</a></div>
+<section class="wrap p-close reveal">
+  <h2>Give your server the <span class="p-word">haze</span> treatment.</h2>
+  <div class="p-actions center">
+    <a class="p-btn gold" data-invite href="#" target="_blank" rel="noopener"><i data-lucide="plus" aria-hidden="true"></i>Add to Discord</a>
+    <a class="p-btn" href="https://dash.hazebot.xyz"><i data-lucide="layout-dashboard" aria-hidden="true"></i>Open dashboard</a>
   </div>
 </section>
 </main>
@@ -183,19 +124,11 @@
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
   if (window.lucide) lucide.createIcons();
-  // the "see what haze can do" hint fades once someone starts scrolling
-  const hint = document.querySelector(".x-scroll");
-  if (hint) addEventListener("scroll", () => hint.classList.toggle("gone", scrollY > 120), { passive: true });
-  if (window.FLED_COMMANDS) document.getElementById("stat-cmds").textContent = window.FLED_COMMANDS.length;
-  // live member and server counts from the dashboard (hidden if it can't be reached)
+  if (window.FLED_COMMANDS) document.querySelectorAll("#stat-cmds").forEach((e) => e.textContent = window.FLED_COMMANDS.length);
   fetch("https://dash.hazebot.xyz/api/stats").then((r) => r.ok ? r.json() : null).then((s) => {
     if (!s || !s.servers) return;
     const box = document.getElementById("powering"); box.hidden = false;
-    box.querySelectorAll("[data-n]").forEach((b) => {
-      const to = s[b.dataset.n] || 0, t0 = performance.now();
-      (function step(t) { const k = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString();
-        if (k < 1) requestAnimationFrame(step); })(t0);
-    });
+    box.querySelectorAll("[data-n]").forEach((b) => b.textContent = (s[b.dataset.n] || 0).toLocaleString());
   }).catch(() => {});
 </script>
 <footer>
