@@ -13,7 +13,8 @@
 <meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=ee32d035">
+<script>try{if(!sessionStorage.getItem("hz-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro");sessionStorage.setItem("hz-intro","1")}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=46215613">
 <script src="config.js?v=303fd7dc"></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
 <script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
@@ -24,6 +25,7 @@
 <script src="assistant.js?v=ab25e701" defer></script>
 </head>
 <body>
+<div class="intro-screen" aria-hidden="true"><img src="img/haze-happy.png" alt=""></div>
 <div class="bar"><div class="wrap">
   <div class="dot">✦</div><span>New update: A new look, and moving haze</span>
   <a href="changelog.html">Patch notes ›</a>
@@ -44,15 +46,17 @@
     <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
   </div>
 </header>
-<main class="wrap">
-  <div class="cmd-layout">
-    <aside class="side" id="side" aria-label="Categories"></aside>
-    <div>
-      <input class="search" id="q" type="search" placeholder="Search commands…" aria-label="Search commands">
-      <div id="list"></div>
-      <p class="empty" id="empty" hidden>No commands match that.</p>
-    </div>
+<main class="wrap cp">
+  <div class="cp-head">
+    <div class="cp-title"><span class="cp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></span><h1>Commands</h1></div>
+    <button class="cp-find" id="find" type="button" aria-label="Search commands" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
   </div>
+  <input class="cp-search" id="q" type="search" placeholder="Search commands…" aria-label="Search commands" hidden>
+  <nav class="cp-chips" id="side" aria-label="Categories"></nav>
+  <div class="cp-list" id="list"></div>
+  <p class="empty" id="empty" hidden>No commands match that.</p>
 </main>
 <script src="commands.js?v=1f7d60cb"></script>
 <script>
@@ -60,25 +64,36 @@
   const all = window.FLED_COMMANDS || [];
   const cats = [...new Set(all.map((c) => c.category))];
   const side = document.getElementById("side"), list = document.getElementById("list");
-  const q = document.getElementById("q"), empty = document.getElementById("empty");
+  const q = document.getElementById("q"), empty = document.getElementById("empty"), find = document.getElementById("find");
   let cat = (location.hash.slice(1) || "").toLowerCase();
   if (!cats.some((c) => c.toLowerCase() === cat)) cat = "";
   const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+  const COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+  const TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+  const perm = (p) => p === "None" ? "" : String(p).replace(/_/g, " ").replace("manage guild", "manage server").replace(/\b\w/g, (m) => m.toUpperCase());
+  const args = (syn) => [...syn.matchAll(/([\[<])([^\]>]+)[\]>]/g)].map((m) => [m[2], m[1] === "<"]);
   function drawSide() {
-    side.innerHTML = [["", "All", all.length], ...cats.map((c) => [c.toLowerCase(), c, all.filter((x) => x.category === c).length])]
+    side.innerHTML = [["", "all", all.length], ...cats.map((c) => [c.toLowerCase(), c.toLowerCase(), all.filter((x) => x.category === c).length])]
       .map(([key, label, n]) => `<button data-cat="${esc(key)}" class="${key === cat ? "on" : ""}">${esc(label)} <small>${n}</small></button>`).join("");
+    const on = side.querySelector(".on"); if (on) side.scrollLeft = Math.max(0, on.offsetLeft - 24);
   }
   function draw() {
     const term = q.value.trim().toLowerCase();
     const shown = all.filter((c) => (!cat || c.category.toLowerCase() === cat) &&
       (!term || (c.name + " " + c.description + " " + c.aliases.join(" ")).toLowerCase().includes(term)));
-    list.innerHTML = shown.map((c) => `
-      <div class="row">
-        <div class="t"><span class="n">${esc(c.name)}</span><span class="c">${esc(c.category)}</span>${c.permissions !== "None" ? `<span class="p">${esc(c.permissions)}</span>` : ""}</div>
-        <div class="d">${esc(c.description)}</div>
-        <code>${esc(c.syntax)}</code>
-        ${c.aliases.length ? `<div class="a">Aliases: ${esc(c.aliases.join(", "))}</div>` : ""}
-      </div>`).join("");
+    list.innerHTML = shown.map((c, i) => {
+      const a = args(c.syntax), p = perm(c.permissions);
+      return `<article class="cc">
+        <header><h2>${esc(c.syntax.replace(/^\S/, "").split(/\s[\[<]/)[0] || c.name)}</h2><button class="cc-copy" data-i="${i}" type="button" aria-label="Copy ${esc(c.name)}">${COPY}</button></header>
+        <p>${esc(c.description)}</p>
+        <h3>arguments</h3>
+        <div class="cc-tags">${a.length ? a.map(([n, req]) => `<code>${esc(n)} <i>${req ? "required" : "optional"}</i></code>`).join("") : '<span class="cc-none">none</span>'}</div>
+        <h3>permissions</h3>
+        <div class="cc-tags">${p ? `<span class="cc-perm">${esc(p)}</span>` : '<span class="cc-none">none</span>'}</div>
+        ${c.aliases.length ? `<h3>aliases</h3><div class="cc-tags">${c.aliases.map((x) => `<code>${esc(x)}</code>`).join("")}</div>` : ""}
+      </article>`;
+    }).join("");
+    list._shown = shown;
     empty.hidden = shown.length > 0;
   }
   side.addEventListener("click", (e) => {
@@ -86,8 +101,20 @@
     cat = b.dataset.cat; history.replaceState(null, "", cat ? "#" + cat : location.pathname);
     drawSide(); draw();
   });
+  list.addEventListener("click", (e) => {
+    const b = e.target.closest(".cc-copy"); if (!b) return;
+    const c = list._shown[+b.dataset.i];
+    (navigator.clipboard ? navigator.clipboard.writeText(c.syntax) : Promise.reject()).catch(() => {});
+    b.innerHTML = TICK; b.classList.add("done");
+    setTimeout(() => { b.innerHTML = COPY; b.classList.remove("done"); }, 1200);
+  });
+  find.addEventListener("click", () => {
+    q.hidden = !q.hidden; find.setAttribute("aria-expanded", String(!q.hidden));
+    if (!q.hidden) q.focus(); else { q.value = ""; draw(); }
+  });
   q.addEventListener("input", draw);
   q.value = new URLSearchParams(location.search).get("q") || "";   // links like commands.html?q=logs
+  if (q.value) { q.hidden = false; find.setAttribute("aria-expanded", "true"); }
   drawSide(); draw();
 })();
 </script>

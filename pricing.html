@@ -13,7 +13,8 @@
 <meta property="og:image" content="https://hazebot.xyz/img/banner.png?v=280e42a4">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=ee32d035">
+<script>try{if(!sessionStorage.getItem("hz-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro");sessionStorage.setItem("hz-intro","1")}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=46215613">
 <script src="config.js?v=303fd7dc"></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
 <script src="vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
@@ -24,6 +25,7 @@
 <script src="assistant.js?v=ab25e701" defer></script>
 </head>
 <body>
+<div class="intro-screen" aria-hidden="true"><img src="img/haze-happy.png" alt=""></div>
 <div class="bar"><div class="wrap">
   <div class="dot">✦</div><span>New update: A new look, and moving haze</span>
   <a href="changelog.html">Patch notes ›</a>
