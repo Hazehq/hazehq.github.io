@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
 (function () {
   const wheel = document.getElementById("wheel");
   if (!wheel) return;
-  if (matchMedia("(max-width: 700px)").matches) return;   // on a phone the notes are a plain list you scroll, at full size
   const stage = wheel.querySelector(".wheel-stage"), ring = wheel.querySelector(".wheel-ring");
   const cards = [...wheel.querySelectorAll(".update")];
   if (cards.length < 2) return;

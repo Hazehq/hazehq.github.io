@@ -444,6 +444,7 @@ body:has(#wheel.wheel-on) .wheel-stage { flex: 1; height: auto; min-height: 0; }
   .wheel-on .titles h2 { font-size: 21px; } .wheel-on .titles p { font-size: 15px; }
   .wheel-on .group li { font-size: 16px; line-height: 1.45; padding: 6px 0; }
   .wheel-on .group li:nth-child(n+4) { display: none; }
+  .wheel-on .titles p { display: none; }
 }
 .notes-legal { text-align: center; margin: 8px 0 0; font-size: 12px; color: var(--dim); }
 .notes-legal a { color: var(--dim); text-decoration: none; } .notes-legal a:hover { color: var(--text); }
