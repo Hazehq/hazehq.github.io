@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
 (function () {
   const wheel = document.getElementById("wheel");
   if (!wheel) return;
+  if (matchMedia("(max-width: 700px)").matches) return;   // on a phone the notes are a plain list you scroll, at full size
   const stage = wheel.querySelector(".wheel-stage"), ring = wheel.querySelector(".wheel-ring");
   const cards = [...wheel.querySelectorAll(".update")];
   if (cards.length < 2) return;
@@ -23,10 +24,9 @@ document.addEventListener("DOMContentLoaded", () => {
   let pos = 0, R = 500, anim = null;
 
   function radius() { const w = stage.clientWidth; R = w < 700 ? 460 : 520; }
-  let fit = 1;                                         // shrink the cards if the screen is short
+  let fits = cards.map(() => 1);                       // shrink a card only if it is taller than the screen allows
   function measure() {
-    const tallest = Math.max(...cards.map((c) => c.offsetHeight));
-    fit = Math.min(1, (stage.clientHeight * 0.78) / tallest);
+    fits = cards.map((c) => Math.min(1, (stage.clientHeight * 0.84) / c.offsetHeight));
   }
   function render() {
     const cx = stage.clientWidth / 2, cy = stage.clientHeight / 2;
@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const d = i - pos, a = d * STEP, ad = Math.abs(d);
       c.style.setProperty("--x", (-(1 - Math.cos(a)) * R) + "px");
       c.style.setProperty("--y", (Math.sin(a) * R) + "px");
-      c.style.setProperty("--s", Math.max(0.6, 1 - ad * 0.14) * fit);
+      c.style.setProperty("--s", Math.max(0.6, 1 - ad * 0.14) * fits[i]);
       c.style.setProperty("--o", Math.max(0, 1 - ad * 0.35));
       c.style.setProperty("--z", Math.round(100 - ad * 10));
       c.style.visibility = ad > 2.6 ? "hidden" : "visible";
