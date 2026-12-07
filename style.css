@@ -312,7 +312,7 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 .x-hero p { color: var(--muted); font-size: 17.5px; max-width: 48ch; margin: 0 0 28px; }
 .x-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .x-actions.center { justify-content: center; }
-.tint { background: linear-gradient(90deg, #fbf1d8, #c2ad7e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tint { color: var(--accent); }
 .x-chips { position: relative; height: 400px; }
 .x-chip { position: absolute; left: var(--x); top: var(--y); display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px;
   border-radius: 12px; background: rgba(26, 26, 26, .9); border: 1px solid var(--line); font: 600 13.5px var(--mono); color: #d4d4d8;
@@ -472,7 +472,7 @@ html.lenis, html.lenis body { height: auto; }
 .x-ribbon { position: absolute; top: 22px; right: 22px; padding: 4px 10px; border-radius: 999px; background: var(--accent); color: #111; font: 700 12px var(--mono); }
 .x-note { text-align: center; color: var(--dim); font-size: 14px; margin: 22px 0 0; }
 @media (max-width: 900px) { .x-price { grid-template-columns: 1fr; } }
-.tint .hw { background: linear-gradient(90deg, #fbf1d8, #c2ad7e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tint .hw { color: var(--accent); }
 .top .cta .btn { white-space: nowrap; }
 .motion .x-head h2 .tint { text-shadow: none; }
 /* phones: the hint sits under the hero instead of floating over the feature chips and the assistant button */
