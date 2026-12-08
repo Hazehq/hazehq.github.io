@@ -1324,14 +1324,28 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "forceverify",
+  "category": "Verification",
+  "description": "Verify a member by hand, for someone who can't use the button",
+  "syntax": ",forceverify <member>",
+  "permissions": "manage_roles",
+  "aliases": []
+ },
+ {
   "name": "verification",
   "category": "Verification",
   "description": "Set up member verification",
   "syntax": ",verification [change]",
   "permissions": "None",
-  "aliases": [
-   "verify"
-  ]
+  "aliases": []
+ },
+ {
+  "name": "verify",
+  "category": "Verification",
+  "description": "Verify yourself without pressing the button",
+  "syntax": ",verify [code]",
+  "permissions": "None",
+  "aliases": []
  },
  {
   "name": "embed",
