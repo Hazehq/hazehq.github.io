@@ -669,7 +669,7 @@ window.FLED_COMMANDS = [
   "name": "tickets",
   "category": "Tickets",
   "description": "Tickets: panels members open private channels with staff from",
-  "syntax": ",tickets",
+  "syntax": ",tickets [change]",
   "permissions": "None",
   "aliases": [
    "ticket",
@@ -1327,7 +1327,7 @@ window.FLED_COMMANDS = [
   "name": "verification",
   "category": "Verification",
   "description": "Set up member verification",
-  "syntax": ",verification",
+  "syntax": ",verification [change]",
   "permissions": "None",
   "aliases": [
    "verify"
@@ -1429,7 +1429,7 @@ window.FLED_COMMANDS = [
   "name": "automation",
   "category": "Automation",
   "description": "Set up the help desk, suggestions and update posts",
-  "syntax": ",automation",
+  "syntax": ",automation [change]",
   "permissions": "None",
   "aliases": [
    "automations",
