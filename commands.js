@@ -362,62 +362,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "antinuke config",
-  "category": "Security",
-  "description": "Shows the antinuke settings and what to type to change each one",
-  "syntax": ",antinuke config",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "antinuke disable",
-  "category": "Security",
-  "description": "Turns antinuke off",
-  "syntax": ",antinuke disable",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "antinuke enable",
-  "category": "Security",
-  "description": "Turns antinuke on",
-  "syntax": ",antinuke enable",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "antinuke limit",
-  "category": "Security",
-  "description": "How many bans, kicks or deletes a minute counts as a nuke (2-10)",
-  "syntax": ",antinuke limit [value]",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": []
- },
- {
-  "name": "antinuke menu",
-  "category": "Security",
-  "description": "Opens the antinuke settings as a menu",
-  "syntax": ",antinuke menu",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": []
- },
- {
-  "name": "antinuke punishment",
-  "category": "Security",
-  "description": "What happens to someone caught nuking (strip / kick / ban)",
-  "syntax": ",antinuke punishment [value]",
-  "permissions": "Server Owner / Antinuke Admin",
-  "aliases": []
- },
- {
   "name": "antinuke trust",
   "category": "Security",
   "description": "Make someone an antinuke admin, or remove them (owner only)",
@@ -436,101 +380,11 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "antiraid action",
-  "category": "Security",
-  "description": "What happens to accounts caught by antiraid (kick / ban / jail)",
-  "syntax": ",antiraid action [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "punishment"
-  ]
- },
- {
-  "name": "antiraid age",
-  "category": "Security",
-  "description": "Punish accounts younger than this many days (0-365 / off)",
-  "syntax": ",antiraid age [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "new-accounts"
-  ]
- },
- {
-  "name": "antiraid avatar",
-  "category": "Security",
-  "description": "Punish new joins with no profile picture (on / off)",
-  "syntax": ",antiraid avatar [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "default-avatars"
-  ]
- },
- {
-  "name": "antiraid channel",
-  "category": "Security",
-  "description": "Trap channel: anyone who talks here gets removed (#channel / off)",
-  "syntax": ",antiraid channel [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "honeypot"
-  ]
- },
- {
   "name": "antiraid clean",
   "category": "Security",
   "description": "Kick or ban everyone who joined recently (e.g. 10m)",
   "syntax": ",antiraid clean <within> [action]",
   "permissions": "administrator",
-  "aliases": []
- },
- {
-  "name": "antiraid config",
-  "category": "Security",
-  "description": "Shows the antiraid settings and what to type to change each one",
-  "syntax": ",antiraid config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "antiraid disable",
-  "category": "Security",
-  "description": "Turns antiraid off",
-  "syntax": ",antiraid disable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "antiraid enable",
-  "category": "Security",
-  "description": "Turns antiraid on",
-  "syntax": ",antiraid enable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "antiraid joins",
-  "category": "Security",
-  "description": "How many joins in 10 seconds counts as a raid (3-50)",
-  "syntax": ",antiraid joins [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "mass-joins"
-  ]
- },
- {
-  "name": "antiraid menu",
-  "category": "Security",
-  "description": "Opens the antiraid settings as a menu",
-  "syntax": ",antiraid menu",
-  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -624,62 +478,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "goodbye channel",
-  "category": "Settings",
-  "description": "Where goodbye messages are posted (#channel / off)",
-  "syntax": ",goodbye channel [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye config",
-  "category": "Settings",
-  "description": "Shows the goodbye settings and what to type to change each one",
-  "syntax": ",goodbye config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "goodbye disable",
-  "category": "Settings",
-  "description": "Turns goodbye off",
-  "syntax": ",goodbye disable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "goodbye enable",
-  "category": "Settings",
-  "description": "Turns goodbye on",
-  "syntax": ",goodbye enable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "goodbye menu",
-  "category": "Settings",
-  "description": "Opens the goodbye settings as a menu",
-  "syntax": ",goodbye menu",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "goodbye message",
-  "category": "Settings",
-  "description": "What the goodbye message says (text / reset)",
-  "syntax": ",goodbye message [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "goodbye test",
   "category": "Settings",
   "description": "Preview the goodbye message",
@@ -709,72 +507,6 @@ window.FLED_COMMANDS = [
   "description": "Set up welcome messages for new members",
   "syntax": ",welcome",
   "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "welcome card",
-  "category": "Settings",
-  "description": "Add an image card with their avatar and member number (on / off)",
-  "syntax": ",welcome card [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "welcome-card"
-  ]
- },
- {
-  "name": "welcome channel",
-  "category": "Settings",
-  "description": "Where welcome messages are posted (#channel / off)",
-  "syntax": ",welcome channel [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome config",
-  "category": "Settings",
-  "description": "Shows the welcome settings and what to type to change each one",
-  "syntax": ",welcome config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "welcome disable",
-  "category": "Settings",
-  "description": "Turns welcome off",
-  "syntax": ",welcome disable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "welcome enable",
-  "category": "Settings",
-  "description": "Turns welcome on",
-  "syntax": ",welcome enable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "welcome menu",
-  "category": "Settings",
-  "description": "Opens the welcome settings as a menu",
-  "syntax": ",welcome menu",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "welcome message",
-  "category": "Settings",
-  "description": "What the welcome message says (text / reset)",
-  "syntax": ",welcome message [value]",
-  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -1161,72 +893,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "boost channel",
-  "category": "Community",
-  "description": "Where boost thank-yous are posted (#channel / off)",
-  "syntax": ",boost channel [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "boost config",
-  "category": "Community",
-  "description": "Shows the boosts settings and what to type to change each one",
-  "syntax": ",boost config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "boost disable",
-  "category": "Community",
-  "description": "Turns boosts off",
-  "syntax": ",boost disable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "boost enable",
-  "category": "Community",
-  "description": "Turns boosts on",
-  "syntax": ",boost enable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "boost enabled",
-  "category": "Community",
-  "description": "Let boosters make their own colored role (on / off)",
-  "syntax": ",boost enabled [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "booster-roles"
-  ]
- },
- {
-  "name": "boost menu",
-  "category": "Community",
-  "description": "Opens the boosts settings as a menu",
-  "syntax": ",boost menu",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "boost message",
-  "category": "Community",
-  "description": "What the boost thank-you says (text / reset)",
-  "syntax": ",boost message [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
   "name": "boost test",
   "category": "Community",
   "description": "Preview the boost message",
@@ -1595,96 +1261,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "levels channel",
-  "category": "Levels",
-  "description": "Where level-up messages are posted (#channel / off)",
-  "syntax": ",levels channel [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "level-up-channel"
-  ]
- },
- {
-  "name": "levels config",
-  "category": "Levels",
-  "description": "Shows the leveling settings and what to type to change each one",
-  "syntax": ",levels config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
-  "name": "levels cooldown",
-  "category": "Levels",
-  "description": "Seconds between messages that earn XP (0-600)",
-  "syntax": ",levels cooldown [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "xp-cooldown"
-  ]
- },
- {
-  "name": "levels disable",
-  "category": "Levels",
-  "description": "Turns leveling off",
-  "syntax": ",levels disable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "off"
-  ]
- },
- {
-  "name": "levels enable",
-  "category": "Levels",
-  "description": "Turns leveling on",
-  "syntax": ",levels enable",
-  "permissions": "manage_guild",
-  "aliases": [
-   "on"
-  ]
- },
- {
-  "name": "levels max",
-  "category": "Levels",
-  "description": "The most XP one message can give (1-100)",
-  "syntax": ",levels max [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "max-xp-per-message"
-  ]
- },
- {
-  "name": "levels menu",
-  "category": "Levels",
-  "description": "Opens the leveling settings as a menu",
-  "syntax": ",levels menu",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "levels message",
-  "category": "Levels",
-  "description": "What the level-up message says. Use embed:name for a saved embed, or an embed script (text / reset)",
-  "syntax": ",levels message [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "level-up-message"
-  ]
- },
- {
-  "name": "levels min",
-  "category": "Levels",
-  "description": "The least XP one message can give (1-100)",
-  "syntax": ",levels min [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "min-xp-per-message"
-  ]
- },
- {
   "name": "levels multiplier",
   "category": "Levels",
   "description": "Make a role or channel earn more (or no) XP",
@@ -1720,16 +1296,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "levels stack",
-  "category": "Levels",
-  "description": "Off: members only keep their highest level role (on / off)",
-  "syntax": ",levels stack [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "keep-old-level-roles"
-  ]
- },
- {
   "name": "rank",
   "category": "Levels",
   "description": "Show your rank card",
@@ -1750,91 +1316,11 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "logs bans",
-  "category": "Logging",
-  "description": "Bans and unbans (#channel / off)",
-  "syntax": ",logs bans [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs channels",
-  "category": "Logging",
-  "description": "Channels created and deleted (#channel / off)",
-  "syntax": ",logs channels [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs config",
-  "category": "Logging",
-  "description": "Shows the server logs settings and what to type to change each one",
-  "syntax": ",logs config",
-  "permissions": "manage_guild",
-  "aliases": [
-   "view",
-   "settings",
-   "status"
-  ]
- },
- {
   "name": "logs ignore",
   "category": "Logging",
   "description": "Stop or start logging a channel, category or member",
   "syntax": ",logs ignore [channel] [member]",
   "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "logs members",
-  "category": "Logging",
-  "description": "Members joining and leaving (#channel / off)",
-  "syntax": ",logs members [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "joins-leaves"
-  ]
- },
- {
-  "name": "logs menu",
-  "category": "Logging",
-  "description": "Opens the server logs settings as a menu",
-  "syntax": ",logs menu",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs messages",
-  "category": "Logging",
-  "description": "Deleted, edited and purged messages (#channel / off)",
-  "syntax": ",logs messages [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs roles",
-  "category": "Logging",
-  "description": "Roles created and deleted (#channel / off)",
-  "syntax": ",logs roles [value]",
-  "permissions": "manage_guild",
-  "aliases": []
- },
- {
-  "name": "logs updates",
-  "category": "Logging",
-  "description": "Role, nickname and timeout changes (#channel / off)",
-  "syntax": ",logs updates [value]",
-  "permissions": "manage_guild",
-  "aliases": [
-   "member-updates"
-  ]
- },
- {
-  "name": "logs voice",
-  "category": "Logging",
-  "description": "Joining, leaving and moving voice channels (#channel / off)",
-  "syntax": ",logs voice [value]",
-  "permissions": "manage_guild",
   "aliases": []
  },
  {
