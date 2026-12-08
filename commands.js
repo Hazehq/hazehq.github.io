@@ -357,7 +357,7 @@ window.FLED_COMMANDS = [
   "name": "antinuke",
   "category": "Security",
   "description": "Stop rogue admins and bots from wrecking the server",
-  "syntax": ",antinuke",
+  "syntax": ",antinuke [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -375,7 +375,7 @@ window.FLED_COMMANDS = [
   "name": "antiraid",
   "category": "Security",
   "description": "Stop raids: mass joins, new accounts and bait channels",
-  "syntax": ",antiraid",
+  "syntax": ",antiraid [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -473,7 +473,7 @@ window.FLED_COMMANDS = [
   "name": "goodbye",
   "category": "Settings",
   "description": "Set up goodbye messages for members who leave",
-  "syntax": ",goodbye",
+  "syntax": ",goodbye [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -489,7 +489,7 @@ window.FLED_COMMANDS = [
   "name": "modlog",
   "category": "Settings",
   "description": "Log moderation actions to a channel",
-  "syntax": ",modlog",
+  "syntax": ",modlog [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -505,7 +505,7 @@ window.FLED_COMMANDS = [
   "name": "welcome",
   "category": "Settings",
   "description": "Set up welcome messages for new members",
-  "syntax": ",welcome",
+  "syntax": ",welcome [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -888,7 +888,7 @@ window.FLED_COMMANDS = [
   "name": "boost",
   "category": "Community",
   "description": "Thank members when they boost the server",
-  "syntax": ",boost",
+  "syntax": ",boost [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -930,7 +930,7 @@ window.FLED_COMMANDS = [
   "name": "starboard",
   "category": "Community",
   "description": "Repost popular messages to a highlights channel",
-  "syntax": ",starboard",
+  "syntax": ",starboard [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -1248,7 +1248,7 @@ window.FLED_COMMANDS = [
   "name": "levels",
   "category": "Levels",
   "description": "Set up the leveling system",
-  "syntax": ",levels",
+  "syntax": ",levels [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -1311,7 +1311,7 @@ window.FLED_COMMANDS = [
   "name": "logs",
   "category": "Logging",
   "description": "Log messages, members, roles, channels and voice",
-  "syntax": ",logs",
+  "syntax": ",logs [change]",
   "permissions": "None",
   "aliases": []
  },
@@ -1440,7 +1440,7 @@ window.FLED_COMMANDS = [
   "name": "vanity",
   "category": "Vanity",
   "description": "Set up vanity roles for repping the server",
-  "syntax": ",vanity",
+  "syntax": ",vanity [change]",
   "permissions": "None",
   "aliases": [
    "rep",
