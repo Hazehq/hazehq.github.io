@@ -192,7 +192,7 @@ window.FLED_COMMANDS = [
   "category": "Moderation",
   "description": "Lock or unlock a channel (,lock / ,unlock)",
   "syntax": ",lock [channel]",
-  "permissions": "manage_channels",
+  "permissions": "manage_roles",
   "aliases": [
    "l",
    "unlock",
@@ -2452,7 +2452,7 @@ window.FLED_COMMANDS = [
   "category": "Tools",
   "description": "Hide a channel from everyone",
   "syntax": ",hide [channel]",
-  "permissions": "manage_channels",
+  "permissions": "manage_roles",
   "aliases": []
  },
  {
@@ -2511,7 +2511,7 @@ window.FLED_COMMANDS = [
   "category": "Tools",
   "description": "Show a hidden channel to everyone again",
   "syntax": ",unhide [channel]",
-  "permissions": "manage_channels",
+  "permissions": "manage_roles",
   "aliases": []
  },
  {

@@ -30,12 +30,12 @@
     });
   }
 
-  // ---------- hero: words blur in one by one (BlurText) ----------
+  // ---------- hero: words rise in one by one (move and fade only: blur drops frames on phones) ----------
   const h1 = document.querySelector(".x-hero h1");
   if (h1 && window.SplitText) {
     h1.classList.remove("enter");
     const split = SplitText.create(h1, { type: "words", wordsClass: "hw" });
-    gsap.from(split.words, { opacity: 0, filter: "blur(14px)", y: 26, duration: 1, ease: "power3.out", stagger: 0.07, delay: 0.1 });
+    gsap.from(split.words, { opacity: 0, y: 26, duration: 1, ease: "power3.out", stagger: 0.07, delay: 0.1 });
   }
   const hero = document.querySelector(".x-hero");
   if (hero) {                                          // the art drifts at a different speed than the page
@@ -55,7 +55,7 @@
 
   // ---------- everything else fades up in small batches ----------
   ScrollTrigger.batch(".reveal", { start: "top 92%", once: true,
-    onEnter: (els) => gsap.to(els, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.9, ease: "power3.out", stagger: 0.08, overwrite: true,
+    onEnter: (els) => gsap.to(els, { opacity: 1, y: 0, duration: 0.9, ease: "power3.out", stagger: 0.08, overwrite: true,
                                      onComplete() { els.forEach((el) => { el.classList.add("in"); gsap.set(el, { clearProps: "all" }); }); } }) });
 
   // ---------- numbers count up when they come into view (CountUp) ----------
