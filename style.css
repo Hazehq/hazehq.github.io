@@ -1006,3 +1006,12 @@ footer { background: #07080b; border-top: 3px double var(--line-2); }
 @media (prefers-reduced-motion: reduce) { body::before, body::after, .p-art img, .p-log li, .p-ledger li, .p-more li, .p-art li, .p-tiles li, .p-pair > div { animation: none !important; } .p-switch::before, .p-card { transition: none; } }
 .p-deck { touch-action: pan-y; } .p-card img { pointer-events: none; }
 .p .p-fine { font-family: "Jakarta", system-ui, sans-serif; }
+
+/* patch notes list on a phone: less air above the first card, and one border instead of two */
+@media (max-width: 700px) {
+  .notes-hero { padding: 22px 0 16px; }
+  .notes-hero p { display: none; }
+  body:has(#wheel:not(.wheel-on)) main section.notes-hero { padding: 22px 0 16px; }
+  .wheel:not(.wheel-on) .update, .wheel:not(.wheel-on) .update.first { box-shadow: none; outline: 0; }
+  .wheel:not(.wheel-on) .update::before, .wheel:not(.wheel-on) .update::after { display: none; }
+}

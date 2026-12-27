@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const stage = wheel.querySelector(".wheel-stage"), ring = wheel.querySelector(".wheel-ring");
   const cards = [...wheel.querySelectorAll(".update")];
   if (cards.length < 2) return;
+  if (window.matchMedia("(max-width: 700px)").matches) return;   // phones get a plain list at full size
   wheel.classList.add("wheel-on");
   stage.prepend(ring);
   const STEP = 0.62;                                   // radians between cards
