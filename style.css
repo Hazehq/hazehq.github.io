@@ -224,6 +224,9 @@ footer { margin-top: 90px; border-top: 1px solid var(--line); background: rgba(2
 .group ul { list-style: none; margin: 0; padding: 0; }
 .group li { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; color: #d7d7d7; font-size: 15px; border-top: 1px solid rgba(255,255,255,.04); }
 .group li:first-child { border-top: 0; }
+.update .group li::before { content: "•"; color: var(--dim); }
+.update .intro { margin: 0 0 10px; font-size: 15.5px; }
+.update .more { margin: 12px 0 0; color: var(--muted); text-align: left; }
 .group li span { flex: none; font: 800 10.5px var(--mono); letter-spacing: .06em; padding: 2px 7px; border-radius: 6px; min-width: 74px; text-align: center; }
 .tag-new { color: #a7f3d0; background: rgba(52,211,153,.12); border: 1px solid rgba(52,211,153,.25); }
 .tag-improved { color: var(--accent-soft); background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); }
