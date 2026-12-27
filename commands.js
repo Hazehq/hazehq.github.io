@@ -1120,10 +1120,26 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "crime",
+  "category": "Economy",
+  "description": "Pull a job: bigger pay, bigger risk",
+  "syntax": ",crime",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "daily",
   "category": "Economy",
   "description": "Claim your daily reward (streaks pay more)",
   "syntax": ",daily",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "dig",
+  "category": "Economy",
+  "description": "Dig three holes. Watch for the cave-in",
+  "syntax": ",dig",
   "permissions": "None",
   "aliases": []
  },
@@ -1164,6 +1180,24 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "fish",
+  "category": "Economy",
+  "description": "Cast a line and reel in when it bites",
+  "syntax": ",fish",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "highlow",
+  "category": "Economy",
+  "description": "Bet on whether the next number is higher or lower",
+  "syntax": ",highlow <amount>",
+  "permissions": "None",
+  "aliases": [
+   "high-low"
+  ]
+ },
+ {
   "name": "pay",
   "category": "Economy",
   "description": "Give someone money from your wallet",
@@ -1190,6 +1224,14 @@ window.FLED_COMMANDS = [
   "category": "Economy",
   "description": "Try to rob someone's wallet (risky, every 2 hours)",
   "syntax": ",rob <member>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "search",
+  "category": "Economy",
+  "description": "Pick a place to search for money",
+  "syntax": ",search",
   "permissions": "None",
   "aliases": []
  },
@@ -1234,7 +1276,7 @@ window.FLED_COMMANDS = [
  {
   "name": "work",
   "category": "Economy",
-  "description": "Work a shift for some cash (once an hour)",
+  "description": "Play a short shift for cash (once an hour)",
   "syntax": ",work",
   "permissions": "None",
   "aliases": []
