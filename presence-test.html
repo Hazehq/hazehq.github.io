@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Haze presence test</title>
+<style>
+body{margin:0;background:#0b0b0a;color:#fff;font:17px/1.5 system-ui,sans-serif;padding:32px 20px;max-width:460px}
+button{display:block;width:100%;margin:12px 0;padding:14px;font:600 17px system-ui,sans-serif;background:#fff;color:#000;border:0}
+button[hidden]{display:none}
+pre{white-space:pre-wrap;word-break:break-word;color:#cfcdc6;font-size:14px}
+</style>
+<h1>Presence test</h1>
+<p>Puts a “Testing Haze presence” status on your Discord profile. Discord removes it after 20 minutes.</p>
+<button id="start">Authorize with Discord</button>
+<button id="stop" hidden>Remove the status</button>
+<pre id="log"></pre>
+<script>
+const APP = "1586532960734285980", API = "https://discord.com/api/v10", BACK = "https://hazebot.xyz/presence-test";
+const $ = id => document.getElementById(id), say = t => $("log").textContent += t + "\n";
+const b64 = bytes => btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const random = () => b64(crypto.getRandomValues(new Uint8Array(48)));
+
+$("start").onclick = async () => {
+  const verifier = random(), state = random();
+  sessionStorage.setItem("verifier", verifier); sessionStorage.setItem("state", state);
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier));
+  location.href = "https://discord.com/oauth2/authorize?" + new URLSearchParams({client_id: APP, response_type: "code",
+    redirect_uri: BACK, scope: "openid sdk.social_layer_presence", state, code_challenge: b64(new Uint8Array(hash)),
+    code_challenge_method: "S256"});
+};
+
+async function send(step, path, options) {
+  const r = await fetch(API + path, {method: "POST", ...options});
+  const text = await r.text();
+  if (!r.ok) throw new Error(step + " failed (" + r.status + "): " + text);
+  say(step + ": ok");
+  return text ? JSON.parse(text) : {};
+}
+
+async function run() {
+  const q = new URLSearchParams(location.search);
+  if (!q.has("code") && !q.has("error")) return;
+  history.replaceState(null, "", location.pathname);
+  if (q.has("error")) return say("Discord said: " + (q.get("error_description") || q.get("error")));
+  if (q.get("state") !== sessionStorage.getItem("state")) return say("This link is old. Tap Authorize again.");
+  $("start").hidden = true;
+  const auth = await send("Sign in", "/oauth2/token", {body: new URLSearchParams({client_id: APP,
+    grant_type: "authorization_code", code: q.get("code"), redirect_uri: BACK, code_verifier: sessionStorage.getItem("verifier")})});
+  say("Granted: " + auth.scope);
+  const headers = {Authorization: "Bearer " + auth.access_token, "Content-Type": "application/json"};
+  const session = await send("Set status", "/users/@me/headless-sessions", {headers, body: JSON.stringify({activities: [
+    {application_id: APP, name: "Haze", type: 0, platform: "desktop", details: "Testing Haze presence",
+     state: "set from hazebot.xyz", timestamps: {start: Date.now()}}]})});
+  say("\nCheck your Discord profile now.");
+  $("stop").hidden = false;
+  $("stop").onclick = () => send("Remove status", "/users/@me/headless-sessions/delete",
+    {headers, body: JSON.stringify({token: session.token})}).then(() => $("stop").hidden = true).catch(e => say(e.message));
+}
+run().catch(e => say(e.message));
+</script>
