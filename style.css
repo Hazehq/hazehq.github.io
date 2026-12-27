@@ -922,3 +922,22 @@ h1, h2, h3, h5, .p-amt, .logo, .cc h2 { color: var(--text); }
   .p-card.left { transform: translateX(-82%) rotate(-6deg); } .p-card.right { transform: translateX(-18%) rotate(6deg); }
   .p-card.left[aria-pressed="true"] { transform: translateX(-72%) rotate(-3deg) scale(1.03); } .p-card.right[aria-pressed="true"] { transform: translateX(-28%) rotate(3deg) scale(1.03); } }
 @media (prefers-reduced-motion: reduce) { .p-card { animation: none; transition: none; } }
+
+/* softer: nothing is pure white */
+:root { --text: #d3cec3; --muted: #a39e94; --dim: #817d75; --accent: #cbc5b8; --accent-soft: #cbc5b8; --gold: #cbc5b8; }
+body, .p, .p h1, .p h2, .p h3, .p b, .logo { color: var(--text); }
+.btn.gold, .p-btn.gold { background: var(--accent); border-color: var(--accent); }
+.btn.gold:hover, .p-btn.gold:hover { background: #d9d3c6; border-color: #d9d3c6; }
+.logo { text-shadow: 0 0 14px rgba(236,231,220,.2); }
+.p-duo img, .p-art img, .p-shots img { filter: brightness(.9); }
+/* on a phone the things you make come straight after the buttons; the mod log follows them */
+@media (max-width: 700px) {
+  main.p:has(.p-hero) { display: flex; flex-direction: column; }
+  main.p:has(.p-hero) > * { order: 4; }
+  main.p:has(.p-hero) > .p-hero { display: contents; }
+  .p-hero > .p-hero-copy { order: 1; width: min(1120px, 100% - 32px); margin: 48px auto 0; }
+  main.p > .p-duo { order: 2; }
+  .p-hero > .p-log { order: 3; width: min(1120px, 100% - 32px); margin: 24px auto 0; }
+}
+.p .p-word, .p .p-btn:not(.gold), .btn:not(.gold) { color: var(--text); }
+@media (max-width: 700px) { main.p > .p-duo .p-sticker { top: 10px; } main.p > .p-duo { margin-top: 24px; } }
