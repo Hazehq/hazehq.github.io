@@ -747,7 +747,9 @@ window.FLED_COMMANDS = [
   "description": "Make forms asked before a ticket opens",
   "syntax": ",tickets forms",
   "permissions": "manage_guild",
-  "aliases": []
+  "aliases": [
+   "form"
+  ]
  },
  {
   "name": "tickets notes",
@@ -763,7 +765,9 @@ window.FLED_COMMANDS = [
   "description": "Edit the options on a ticket panel",
   "syntax": ",tickets options [panel]",
   "permissions": "manage_guild",
-  "aliases": []
+  "aliases": [
+   "option"
+  ]
  },
  {
   "name": "tickets panels",
@@ -771,7 +775,9 @@ window.FLED_COMMANDS = [
   "description": "Make and edit ticket panels",
   "syntax": ",tickets panels",
   "permissions": "manage_guild",
-  "aliases": []
+  "aliases": [
+   "panel"
+  ]
  },
  {
   "name": "tickets rename",
