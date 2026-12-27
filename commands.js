@@ -1091,7 +1091,7 @@ window.FLED_COMMANDS = [
   "name": "bank",
   "category": "Economy",
   "description": "Move money between wallet and bank: ,dep 500 or ,with all",
-  "syntax": ",bank <action> [amount]",
+  "syntax": ",bank [action] [amount]",
   "permissions": "None",
   "aliases": [
    "deposit",
