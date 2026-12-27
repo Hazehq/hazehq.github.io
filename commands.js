@@ -555,7 +555,7 @@ window.FLED_COMMANDS = [
   "name": "reactionrole add",
   "category": "Roles",
   "description": "Add a reaction role to a message",
-  "syntax": ",reactionrole add <link> <emoji> <role>",
+  "syntax": ",reactionrole add [link] [emoji] [role]",
   "permissions": "manage_roles",
   "aliases": []
  },
@@ -878,7 +878,7 @@ window.FLED_COMMANDS = [
   "name": "autoresponder add",
   "category": "Community",
   "description": "Add an auto-reply. Put multi-word triggers in quotes",
-  "syntax": ",autoresponder add <trigger> <response>",
+  "syntax": ",autoresponder add [trigger] [response]",
   "permissions": "manage_guild",
   "aliases": []
  },
@@ -1209,7 +1209,7 @@ window.FLED_COMMANDS = [
   "name": "shop add",
   "category": "Economy",
   "description": "Sell a role in the shop",
-  "syntax": ",shop add <price> <role> [description]",
+  "syntax": ",shop add [price] [role] [description]",
   "permissions": "None",
   "aliases": []
  },
@@ -2670,7 +2670,7 @@ window.FLED_COMMANDS = [
   "name": "scheduled add",
   "category": "Premium",
   "description": "Post something in a channel on repeat, e.g. every 6h",
-  "syntax": ",scheduled add <channel> <every> <message>",
+  "syntax": ",scheduled add [channel] [every] [message]",
   "permissions": "Manage Messages",
   "aliases": []
  },
