@@ -2803,6 +2803,14 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "refer",
+  "category": "Plans",
+  "description": "Get your referral code, or enter the one that sent you",
+  "syntax": ",refer [code]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "trial",
   "category": "Plans",
   "description": "Start the free haze trial for this server",
