@@ -51,16 +51,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "membercount",
-  "category": "Information",
-  "description": "Show the server's member count",
-  "syntax": ",membercount",
-  "permissions": "None",
-  "aliases": [
-   "mc"
-  ]
- },
- {
   "name": "ping",
   "category": "Information",
   "description": "Check the bot's latency",
@@ -87,17 +77,6 @@ window.FLED_COMMANDS = [
   "permissions": "None",
   "aliases": [
    "ri"
-  ]
- },
- {
-  "name": "servericon",
-  "category": "Information",
-  "description": "Show the server's icon",
-  "syntax": ",servericon",
-  "permissions": "None",
-  "aliases": [
-   "icon",
-   "sicon"
   ]
  },
  {
@@ -242,22 +221,6 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "purge embeds",
-  "category": "Moderation",
-  "description": "Delete messages with embeds",
-  "syntax": ",purge embeds [amount]",
-  "permissions": "manage_messages",
-  "aliases": []
- },
- {
-  "name": "purge humans",
-  "category": "Moderation",
-  "description": "Delete messages from people (not bots)",
-  "syntax": ",purge humans [amount]",
-  "permissions": "manage_messages",
-  "aliases": []
- },
- {
   "name": "purge images",
   "category": "Moderation",
   "description": "Delete messages with images or files",
@@ -388,14 +351,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "antiraid whitelist",
-  "category": "Security",
-  "description": "Let someone join once without antiraid catching them",
-  "syntax": ",antiraid whitelist <user>",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "automod",
   "category": "Security",
   "description": "Automatically catch spam, invites, bad words and more",
@@ -440,7 +395,7 @@ window.FLED_COMMANDS = [
  {
   "name": "command disable",
   "category": "Settings",
-  "description": "Turn a command off for everyone but admins",
+  "description": "Turn a command off for everyone but admins. gamble, earn or play turns off that whole set",
   "syntax": ",command disable <name>",
   "permissions": "None",
   "aliases": []
@@ -448,7 +403,7 @@ window.FLED_COMMANDS = [
  {
   "name": "command enable",
   "category": "Settings",
-  "description": "Turn a command back on",
+  "description": "Turn a command back on. Takes gamble, earn and play too",
   "syntax": ",command enable <name>",
   "permissions": "None",
   "aliases": []
@@ -1120,6 +1075,28 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "coinflip",
+  "category": "Economy",
+  "description": "Flip a coin, or bet money on it",
+  "syntax": ",coinflip [amount] [side]",
+  "permissions": "None",
+  "aliases": [
+   "flip",
+   "cf"
+  ]
+ },
+ {
+  "name": "cooldowns",
+  "category": "Economy",
+  "description": "See what you can do now and when the rest is ready",
+  "syntax": ",cooldowns",
+  "permissions": "None",
+  "aliases": [
+   "cd",
+   "ready"
+  ]
+ },
+ {
   "name": "crime",
   "category": "Economy",
   "description": "Pull a job: bigger pay, bigger risk",
@@ -1138,7 +1115,7 @@ window.FLED_COMMANDS = [
  {
   "name": "dig",
   "category": "Economy",
-  "description": "Dig three holes. Watch for the cave-in",
+  "description": "Dig for money and read the ground before it caves in",
   "syntax": ",dig",
   "permissions": "None",
   "aliases": []
@@ -1148,7 +1125,7 @@ window.FLED_COMMANDS = [
   "category": "Economy",
   "description": "Economy settings and admin tools",
   "syntax": ",economy",
-  "permissions": "manage_guild",
+  "permissions": "None",
   "aliases": [
    "eco"
   ]
@@ -1156,7 +1133,7 @@ window.FLED_COMMANDS = [
  {
   "name": "economy currency",
   "category": "Economy",
-  "description": "Change the currency symbol or name (e.g. 💎 or coins)",
+  "description": "Change the currency symbol or name (e.g. 💎 or coins), or reset it",
   "syntax": ",economy currency <symbol>",
   "permissions": "manage_guild",
   "aliases": []
@@ -1174,7 +1151,7 @@ window.FLED_COMMANDS = [
  {
   "name": "economy reset",
   "category": "Economy",
-  "description": "Reset someone's wallet, bank and streak to zero",
+  "description": "Reset someone's money, streak and everything they own",
   "syntax": ",economy reset <member>",
   "permissions": "manage_guild",
   "aliases": []
@@ -1182,7 +1159,7 @@ window.FLED_COMMANDS = [
  {
   "name": "fish",
   "category": "Economy",
-  "description": "Cast a line and reel in when it bites",
+  "description": "Pick a water, cast a line and fight what bites",
   "syntax": ",fish",
   "permissions": "None",
   "aliases": []
@@ -1191,7 +1168,7 @@ window.FLED_COMMANDS = [
   "name": "highlow",
   "category": "Economy",
   "description": "Bet on whether the next number is higher or lower",
-  "syntax": ",highlow <amount>",
+  "syntax": ",highlow <amount> [level]",
   "permissions": "None",
   "aliases": [
    "high-low"
@@ -1238,7 +1215,7 @@ window.FLED_COMMANDS = [
  {
   "name": "shop",
   "category": "Economy",
-  "description": "See the roles you can buy, or buy one: ,buy 2",
+  "description": "Gear, pets, homes, clothes, cars and server roles",
   "syntax": ",shop [item]",
   "permissions": "None",
   "aliases": [
@@ -1250,7 +1227,7 @@ window.FLED_COMMANDS = [
  {
   "name": "shop add",
   "category": "Economy",
-  "description": "Sell a role in the shop",
+  "description": "Sell a role in the shop, or change its price",
   "syntax": ",shop add [price] [role] [description]",
   "permissions": "None",
   "aliases": []
@@ -1278,6 +1255,71 @@ window.FLED_COMMANDS = [
   "category": "Economy",
   "description": "Play a short shift for cash (once an hour)",
   "syntax": ",work",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "me",
+  "category": "Gear",
+  "description": "Your place: home, car, pet and clothes in one picture",
+  "syntax": ",me [member]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "race",
+  "category": "Gear",
+  "description": "Race a friend for money",
+  "syntax": ",race [member] [amount]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "goals",
+  "category": "Goals",
+  "description": "Three small goals a day, and a chest when they're done",
+  "syntax": ",goals",
+  "permissions": "None",
+  "aliases": [
+   "goal",
+   "quests",
+   "quest"
+  ]
+ },
+ {
+  "name": "book",
+  "category": "Collection",
+  "description": "Everything you've caught, dug up and found",
+  "syntax": ",book [member]",
+  "permissions": "None",
+  "aliases": [
+   "collection"
+  ]
+ },
+ {
+  "name": "inventory",
+  "category": "Bag",
+  "description": "What you caught, dug up and found, and what it sells for",
+  "syntax": ",inventory [member]",
+  "permissions": "None",
+  "aliases": [
+   "items",
+   "bag"
+  ]
+ },
+ {
+  "name": "sell",
+  "category": "Bag",
+  "description": "Sell what's in your bag: all of it, or just what you name",
+  "syntax": ",sell [what]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "heist",
+  "category": "Heist",
+  "description": "Fill the bar together, then rob the vault and split the take",
+  "syntax": ",heist",
   "permissions": "None",
   "aliases": []
  },
@@ -1442,7 +1484,7 @@ window.FLED_COMMANDS = [
   "category": "Embeds",
   "description": "Load one of my embeds back into the builder to change it",
   "syntax": ",embed edit <link>",
-  "permissions": "manage_messages",
+  "permissions": "Manage Server",
   "aliases": []
  },
  {
@@ -1696,58 +1738,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "bite",
-  "category": "Roleplay",
-  "description": "Bite someone",
-  "syntax": ",bite [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "blush",
-  "category": "Roleplay",
-  "description": "Blush",
-  "syntax": ",blush [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "cry",
-  "category": "Roleplay",
-  "description": "Cry",
-  "syntax": ",cry [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "cuddle",
   "category": "Roleplay",
   "description": "Cuddle someone",
   "syntax": ",cuddle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "dance",
-  "category": "Roleplay",
-  "description": "Dance",
-  "syntax": ",dance [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "facepalm",
-  "category": "Roleplay",
-  "description": "Facepalm",
-  "syntax": ",facepalm [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "handhold",
-  "category": "Roleplay",
-  "description": "Handhold someone",
-  "syntax": ",handhold [member]",
   "permissions": "None",
   "aliases": []
  },
@@ -1768,50 +1762,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "laugh",
-  "category": "Roleplay",
-  "description": "Laugh",
-  "syntax": ",laugh [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "nuzzle",
-  "category": "Roleplay",
-  "description": "Nuzzle someone",
-  "syntax": ",nuzzle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "pat",
   "category": "Roleplay",
   "description": "Pat someone",
   "syntax": ",pat [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "pinch",
-  "category": "Roleplay",
-  "description": "Pinch someone",
-  "syntax": ",pinch [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "poke",
-  "category": "Roleplay",
-  "description": "Poke someone",
-  "syntax": ",poke [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "punch",
-  "category": "Roleplay",
-  "description": "Punch someone",
-  "syntax": ",punch [member]",
   "permissions": "None",
   "aliases": []
  },
@@ -1824,58 +1778,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "roleplay bite",
-  "category": "Roleplay",
-  "description": "Bite someone",
-  "syntax": ",roleplay bite [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay blush",
-  "category": "Roleplay",
-  "description": "Blush",
-  "syntax": ",roleplay blush [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay cry",
-  "category": "Roleplay",
-  "description": "Cry",
-  "syntax": ",roleplay cry [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "roleplay cuddle",
   "category": "Roleplay",
   "description": "Cuddle someone",
   "syntax": ",roleplay cuddle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay dance",
-  "category": "Roleplay",
-  "description": "Dance",
-  "syntax": ",roleplay dance [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay facepalm",
-  "category": "Roleplay",
-  "description": "Facepalm",
-  "syntax": ",roleplay facepalm [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay handhold",
-  "category": "Roleplay",
-  "description": "Handhold someone",
-  "syntax": ",roleplay handhold [member]",
   "permissions": "None",
   "aliases": []
  },
@@ -1896,58 +1802,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "roleplay laugh",
-  "category": "Roleplay",
-  "description": "Laugh",
-  "syntax": ",roleplay laugh [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay nuzzle",
-  "category": "Roleplay",
-  "description": "Nuzzle someone",
-  "syntax": ",roleplay nuzzle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "roleplay pat",
   "category": "Roleplay",
   "description": "Pat someone",
   "syntax": ",roleplay pat [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay pinch",
-  "category": "Roleplay",
-  "description": "Pinch someone",
-  "syntax": ",roleplay pinch [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay poke",
-  "category": "Roleplay",
-  "description": "Poke someone",
-  "syntax": ",roleplay poke [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay punch",
-  "category": "Roleplay",
-  "description": "Punch someone",
-  "syntax": ",roleplay punch [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay shrug",
-  "category": "Roleplay",
-  "description": "Shrug",
-  "syntax": ",roleplay shrug [member]",
   "permissions": "None",
   "aliases": []
  },
@@ -1960,66 +1818,10 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "roleplay tickle",
-  "category": "Roleplay",
-  "description": "Tickle someone",
-  "syntax": ",roleplay tickle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay wave",
-  "category": "Roleplay",
-  "description": "Wave",
-  "syntax": ",roleplay wave [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "roleplay wink",
-  "category": "Roleplay",
-  "description": "Wink",
-  "syntax": ",roleplay wink [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "shrug",
-  "category": "Roleplay",
-  "description": "Shrug",
-  "syntax": ",shrug [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "slap",
   "category": "Roleplay",
   "description": "Slap someone",
   "syntax": ",slap [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "tickle",
-  "category": "Roleplay",
-  "description": "Tickle someone",
-  "syntax": ",tickle [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "wave",
-  "category": "Roleplay",
-  "description": "Wave",
-  "syntax": ",wave [member]",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "wink",
-  "category": "Roleplay",
-  "description": "Wink",
-  "syntax": ",wink [member]",
   "permissions": "None",
   "aliases": []
  },
@@ -2275,7 +2077,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Voice moderation: move, mute, deafen, kick",
   "syntax": ",voice",
-  "permissions": "None",
+  "permissions": "Move, Mute or Deafen Members",
   "aliases": [
    "vcmod"
   ]
@@ -2285,7 +2087,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Server-deafen someone in voice",
   "syntax": ",voice deafen <member>",
-  "permissions": "None",
+  "permissions": "Deafen Members",
   "aliases": []
  },
  {
@@ -2293,7 +2095,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Disconnect someone from voice",
   "syntax": ",voice kick <member>",
-  "permissions": "None",
+  "permissions": "move_members",
   "aliases": []
  },
  {
@@ -2301,7 +2103,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Move everyone from your voice channel to another",
   "syntax": ",voice moveall <channel>",
-  "permissions": "None",
+  "permissions": "move_members",
   "aliases": []
  },
  {
@@ -2309,7 +2111,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Server-mute someone in voice",
   "syntax": ",voice mute <member>",
-  "permissions": "None",
+  "permissions": "Mute Members",
   "aliases": []
  },
  {
@@ -2317,7 +2119,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Undo a server deafen",
   "syntax": ",voice undeafen <member>",
-  "permissions": "None",
+  "permissions": "Deafen Members",
   "aliases": []
  },
  {
@@ -2325,7 +2127,7 @@ window.FLED_COMMANDS = [
   "category": "VoiceMod",
   "description": "Undo a server mute",
   "syntax": ",voice unmute <member>",
-  "permissions": "None",
+  "permissions": "Mute Members",
   "aliases": []
  },
  {
@@ -2380,17 +2182,6 @@ window.FLED_COMMANDS = [
   ]
  },
  {
-  "name": "firstmessage",
-  "category": "Lookup",
-  "description": "Jump to the first message in a channel",
-  "syntax": ",firstmessage [channel]",
-  "permissions": "None",
-  "aliases": [
-   "fm",
-   "firstmsg"
-  ]
- },
- {
   "name": "inrole",
   "category": "Lookup",
   "description": "List everyone who has a role",
@@ -2406,27 +2197,6 @@ window.FLED_COMMANDS = [
   "permissions": "None",
   "aliases": [
    "invitelinks"
-  ]
- },
- {
-  "name": "inviteinfo",
-  "category": "Lookup",
-  "description": "Info about a server invite",
-  "syntax": ",inviteinfo <invite>",
-  "permissions": "None",
-  "aliases": [
-   "ii"
-  ]
- },
- {
-  "name": "joinposition",
-  "category": "Lookup",
-  "description": "See what number someone joined the server",
-  "syntax": ",joinposition [member]",
-  "permissions": "None",
-  "aliases": [
-   "jp",
-   "joinpos"
   ]
  },
  {
@@ -2451,25 +2221,6 @@ window.FLED_COMMANDS = [
   "category": "Lookup",
   "description": "List every role and how many members have it",
   "syntax": ",roles",
-  "permissions": "None",
-  "aliases": []
- },
- {
-  "name": "serverbanner",
-  "category": "Lookup",
-  "description": "Show the server's banner",
-  "syntax": ",serverbanner",
-  "permissions": "None",
-  "aliases": [
-   "sbanner",
-   "guildbanner"
-  ]
- },
- {
-  "name": "stickers",
-  "category": "Lookup",
-  "description": "List the server's stickers",
-  "syntax": ",stickers",
   "permissions": "None",
   "aliases": []
  },
@@ -2627,17 +2378,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "coinflip",
-  "category": "Fun",
-  "description": "Flip a coin",
-  "syntax": ",coinflip",
-  "permissions": "None",
-  "aliases": [
-   "flip",
-   "cf"
-  ]
- },
- {
   "name": "roll",
   "category": "Fun",
   "description": "Roll dice, e.g. 2d6",
@@ -2725,24 +2465,6 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
-  "name": "capsule",
-  "category": "Premium Fun",
-  "description": "Seal a message that opens here later, from 1 day to 2 years (premium)",
-  "syntax": ",capsule [when] [message]",
-  "permissions": "None",
-  "aliases": [
-   "timecapsule"
-  ]
- },
- {
-  "name": "capsule list",
-  "category": "Premium Fun",
-  "description": "See the time capsules waiting to open",
-  "syntax": ",capsule list",
-  "permissions": "None",
-  "aliases": []
- },
- {
   "name": "leaderboardcard",
   "category": "Premium Fun",
   "description": "A shareable image of your server's top 5 members (premium)",
@@ -2791,7 +2513,7 @@ window.FLED_COMMANDS = [
   "category": "Premium Fun",
   "description": "See this week's recap now",
   "syntax": ",recap preview",
-  "permissions": "None",
+  "permissions": "manage_guild",
   "aliases": []
  },
  {
@@ -2815,7 +2537,7 @@ window.FLED_COMMANDS = [
   "category": "Plans",
   "description": "Start the free haze trial for this server",
   "syntax": ",trial",
-  "permissions": "None",
+  "permissions": "manage_guild",
   "aliases": []
  }
 ];
