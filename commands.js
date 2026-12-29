@@ -449,6 +449,41 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "pingonjoin",
+  "category": "Settings",
+  "description": "Ping new members in channels they should see, then delete the ping",
+  "syntax": ",pingonjoin",
+  "permissions": "None",
+  "aliases": [
+   "poj",
+   "joinping"
+  ]
+ },
+ {
+  "name": "pingonjoin add",
+  "category": "Settings",
+  "description": "Ping new members in a channel",
+  "syntax": ",pingonjoin add <channel>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "pingonjoin off",
+  "category": "Settings",
+  "description": "Stop pinging new members",
+  "syntax": ",pingonjoin off",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "pingonjoin remove",
+  "category": "Settings",
+  "description": "Stop pinging new members in a channel",
+  "syntax": ",pingonjoin remove <channel>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "prefix",
   "category": "Settings",
   "description": "See or change the prefix (,prefix ! to change it, ,prefix reset to go back)",
