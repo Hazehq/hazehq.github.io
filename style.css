@@ -635,7 +635,6 @@ body { background-image: none; }
 .top.open .menu-toggle span:first-child { top: 19px; transform: rotate(45deg); } .top.open .menu-toggle span:last-child { top: 19px; transform: rotate(-45deg); }
 @media (max-width: 880px) {
   .menu-toggle { display: block; }
-  .top .dash-btn { display: none; }
   .pill-nav { display: none; position: absolute; left: 0; right: 0; top: calc(100% - 4px); flex-direction: column; border-radius: 18px; padding: 8px; gap: 2px;
     background: #0d0d0d; box-shadow: 0 30px 60px -20px #000; }
   .top.open .pill-nav { display: flex; }
@@ -1015,3 +1014,10 @@ footer { background: #07080b; border-top: 3px double var(--line-2); }
   .wheel:not(.wheel-on) .update, .wheel:not(.wheel-on) .update.first { box-shadow: none; outline: 0; }
   .wheel:not(.wheel-on) .update::before, .wheel:not(.wheel-on) .update::after { display: none; }
 }
+
+/* phones: a solid menu, since it opens over the page; Dashboard in the top bar; the member count clear of the mod log above it */
+@media (max-width: 880px) {
+  .pill-nav { background: #0b0c12; }
+  .top .cta .dash-btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
+}
+@media (max-width: 700px) { main.p:has(.p-hero) > .p-proof { order: 3; margin-top: 20px; } }
