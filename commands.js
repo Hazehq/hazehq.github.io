@@ -508,6 +508,95 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "joindm",
+  "category": "Join DM",
+  "description": "DM new members a welcome message",
+  "syntax": ",joindm",
+  "permissions": "None",
+  "aliases": [
+   "jdm",
+   "welcomedm"
+  ]
+ },
+ {
+  "name": "joindm message",
+  "category": "Join DM",
+  "description": "Set the DM new members get, and turn it on",
+  "syntax": ",joindm message <text>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "joindm off",
+  "category": "Join DM",
+  "description": "Stop DMing new members",
+  "syntax": ",joindm off",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "joindm on",
+  "category": "Join DM",
+  "description": "Turn the join DM back on",
+  "syntax": ",joindm on",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "joindm remove",
+  "category": "Join DM",
+  "description": "Delete the join DM and turn it off",
+  "syntax": ",joindm remove",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "joindm test",
+  "category": "Join DM",
+  "description": "Send the join DM to yourself",
+  "syntax": ",joindm test",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "alias",
+  "category": "Aliases",
+  "description": "Make your own shortcuts for commands, like ,boom for ban",
+  "syntax": ",alias",
+  "permissions": "None",
+  "aliases": [
+   "aliases",
+   "shortcut"
+  ]
+ },
+ {
+  "name": "alias add",
+  "category": "Aliases",
+  "description": "Make a shortcut for a command",
+  "syntax": ",alias add <shortcut> <command>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "alias clear",
+  "category": "Aliases",
+  "description": "Remove every shortcut",
+  "syntax": ",alias clear",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "alias remove",
+  "category": "Aliases",
+  "description": "Remove a shortcut",
+  "syntax": ",alias remove <shortcut>",
+  "permissions": "None",
+  "aliases": [
+   "delete",
+   "del"
+  ]
+ },
+ {
   "name": "autorole",
   "category": "Roles",
   "description": "Give every new member a role automatically",
@@ -1773,6 +1862,51 @@ window.FLED_COMMANDS = [
   "aliases": []
  },
  {
+  "name": "alerts",
+  "category": "Alerts",
+  "description": "Post when creators go live on Twitch or Kick, or upload to YouTube",
+  "syntax": ",alerts",
+  "permissions": "None",
+  "aliases": [
+   "notifications",
+   "socials"
+  ]
+ },
+ {
+  "name": "alerts add",
+  "category": "Alerts",
+  "description": "Post in a channel when someone goes live or uploads",
+  "syntax": ",alerts add <platform> <account> [channel]",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "alerts message",
+  "category": "Alerts",
+  "description": "Change the line posted above an alert",
+  "syntax": ",alerts message <platform> <account> <text>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "alerts remove",
+  "category": "Alerts",
+  "description": "Stop an alert",
+  "syntax": ",alerts remove <platform> <account>",
+  "permissions": "None",
+  "aliases": [
+   "delete"
+  ]
+ },
+ {
+  "name": "alerts test",
+  "category": "Alerts",
+  "description": "Post an alert now, to see how it looks",
+  "syntax": ",alerts test <platform> <account>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "cuddle",
   "category": "Roleplay",
   "description": "Cuddle someone",
@@ -2395,6 +2529,42 @@ window.FLED_COMMANDS = [
   ]
  },
  {
+  "name": "mediaonly",
+  "category": "MediaOnly",
+  "description": "Channels where only pictures and videos can be posted",
+  "syntax": ",mediaonly",
+  "permissions": "None",
+  "aliases": [
+   "imageonly",
+   "imgonly",
+   "mediachannel"
+  ]
+ },
+ {
+  "name": "mediaonly add",
+  "category": "MediaOnly",
+  "description": "Make a channel pictures and videos only",
+  "syntax": ",mediaonly add <channel>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "mediaonly off",
+  "category": "MediaOnly",
+  "description": "Turn off every media-only channel",
+  "syntax": ",mediaonly off",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
+  "name": "mediaonly remove",
+  "category": "MediaOnly",
+  "description": "Let people talk in a media-only channel again",
+  "syntax": ",mediaonly remove <channel>",
+  "permissions": "None",
+  "aliases": []
+ },
+ {
   "name": "8ball",
   "category": "Fun",
   "description": "Ask the magic 8-ball",
@@ -2498,6 +2668,16 @@ window.FLED_COMMANDS = [
   "syntax": ",scheduled remove <number>",
   "permissions": "Manage Messages",
   "aliases": []
+ },
+ {
+  "name": "reposts",
+  "category": "Reposts",
+  "description": "Post the video when someone pastes a TikTok, Instagram or X link",
+  "syntax": ",reposts",
+  "permissions": "None",
+  "aliases": [
+   "repost"
+  ]
  },
  {
   "name": "leaderboardcard",
