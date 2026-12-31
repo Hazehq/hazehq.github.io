@@ -96,5 +96,18 @@
       btn.addEventListener("pointerleave", () => { x(0); y(0); });
     });
   }
-  addEventListener("load", () => ScrollTrigger.refresh());
+  // ---------- arriving at a section from another page (index.html#bio) ----------
+  // The browser jumps there early, and measuring the page again afterwards can put it back at the top. So go there once more.
+  let moved = false;                                   // unless the visitor has already started looking around
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach((n) => addEventListener(n, () => { moved = true; }, { once: true, passive: true }));
+  addEventListener("load", () => {
+    ScrollTrigger.refresh();
+    const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const visit = performance.getEntriesByType("navigation")[0];
+    if (!target || moved || (visit && visit.type !== "navigate")) return;   // Back and reload keep the place they had
+    requestAnimationFrame(() => {
+      if (window.hazeLenis) window.hazeLenis.scrollTo(target, { offset: -20, immediate: true, force: true });
+      else target.scrollIntoView();
+    });
+  });
 })();
